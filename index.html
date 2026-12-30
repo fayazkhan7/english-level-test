@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f5f0" />
+    <title>Lingua — English Proficiency Assessment</title>
+    <meta
+      name="description"
+      content="Lingua is a 50-question CEFR English assessment with difficulty-aware level estimation, an indicative IELTS range, answer review, and local learning recommendations."
+    />
+    <meta property="og:title" content="Lingua — English Proficiency Assessment" />
+    <meta
+      property="og:description"
+      content="A transparent 50-question CEFR assessment with an indicative IELTS range and data-driven learning recommendations."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <script>
+      (function () {
+        try {
+          var base = '%BASE_URL%';
+          var params = new URLSearchParams(window.location.search);
+          var redirect = params.get('redirect');
+          if (redirect && redirect.charAt(0) === '/' && window.history.replaceState) {
+            var cleaned = redirect.replace(/^\/+/, '');
+            window.history.replaceState(null, '', base.replace(/\/$/, '') + '/' + cleaned);
+          }
+        } catch (error) {
+          // Ignore malformed redirect parameters.
+        }
+      })();
+      (function () {
+        try {
+          var raw = window.localStorage.getItem('lingua:settings:v1');
+          var settings = raw ? JSON.parse(raw) : null;
+          var theme = settings && settings.theme ? settings.theme : 'system';
+          var animations = !settings || settings.animations !== false;
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var resolved = theme === 'dark' || (theme === 'system' && prefersDark) ? 'dark' : 'light';
+          document.documentElement.dataset.theme = resolved === 'dark' ? 'midnight' : 'daylight';
+          document.documentElement.dataset.motion = animations ? 'full' : 'reduced';
+          document.documentElement.style.colorScheme = resolved;
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', resolved === 'dark' ? '#080b1a' : '#f7f5f0');
+        } catch (error) {
+          // Keep default light theme if storage access is blocked.
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

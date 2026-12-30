@@ -1,0 +1,1664 @@
+[
+  {
+    "id": "A2-001",
+    "level": "A2",
+    "category": "grammar",
+    "type": "fill-in-the-blank",
+    "difficulty": "easy",
+    "question": "She ___ to school every day.",
+    "options": [
+      "go",
+      "goes",
+      "going",
+      "gone"
+    ],
+    "correctIndex": 1,
+    "explanation": "Third-person singular present simple takes -s. 'go' is base, 'going' participle, 'gone' past participle.",
+    "difficultyParameter": -1.55,
+    "active": true
+  },
+  {
+    "id": "A2-002",
+    "level": "A2",
+    "category": "grammar",
+    "type": "articles",
+    "difficulty": "easy",
+    "question": "I saw ___ elephant at the zoo yesterday.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "-"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Elephant' starts with a vowel sound, so 'an'. 'a' for consonants, 'the' specific, omitting ungrammatical.",
+    "difficultyParameter": -1.55,
+    "active": true
+  },
+  {
+    "id": "A2-003",
+    "level": "A2",
+    "category": "grammar",
+    "type": "prepositions",
+    "difficulty": "easy",
+    "question": "The book is ___ the table.",
+    "options": [
+      "on",
+      "in",
+      "at",
+      "under"
+    ],
+    "correctIndex": 0,
+    "explanation": "'On' indicates surface. 'In' enclosed, 'at' point, 'under' beneath.",
+    "difficultyParameter": -1.55,
+    "active": true
+  },
+  {
+    "id": "A2-004",
+    "level": "A2",
+    "category": "grammar",
+    "type": "tense-identification",
+    "difficulty": "medium",
+    "question": "Identify: 'They have lived here since 2010.'",
+    "options": [
+      "Present simple",
+      "Present perfect",
+      "Past simple",
+      "Present continuous"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Have lived' with 'since' is present perfect. Others use different forms.",
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-005",
+    "level": "A2",
+    "category": "grammar",
+    "type": "modal-verbs",
+    "difficulty": "medium",
+    "question": "You ___ smoke in the hospital because it is forbidden.",
+    "options": [
+      "must",
+      "mustn't",
+      "can",
+      "should"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Mustn't' prohibits. 'Must' obligates, 'can' ability/permission, 'should' advice.",
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-006",
+    "level": "A2",
+    "category": "grammar",
+    "type": "conditionals",
+    "difficulty": "medium",
+    "question": "If it rains, we ___ at home.",
+    "options": [
+      "stay",
+      "will stay",
+      "would stay",
+      "stayed"
+    ],
+    "correctIndex": 1,
+    "explanation": "First conditional: if + present, will + base. Others mismatch tense.",
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-007",
+    "level": "A2",
+    "category": "grammar",
+    "type": "passive-voice",
+    "difficulty": "medium",
+    "question": "The cake ___ by my mother yesterday.",
+    "options": [
+      "baked",
+      "was baked",
+      "is baked",
+      "has baked"
+    ],
+    "correctIndex": 1,
+    "explanation": "Past passive: was + participle. Others active or wrong tense.",
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-008",
+    "level": "A2",
+    "category": "grammar",
+    "type": "reported-speech",
+    "difficulty": "medium",
+    "question": "Complete the reported speech: 'I am tired' becomes 'He said that he ___ tired.'",
+    "options": [
+      "is",
+      "was",
+      "were",
+      "had been"
+    ],
+    "correctIndex": 1,
+    "explanation": "Present becomes past in reported speech. 'Were' mismatches singular, 'had been' too far.",
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-009",
+    "level": "A2",
+    "category": "grammar",
+    "type": "sentence-comparison",
+    "difficulty": "medium",
+    "question": "What is the main difference?",
+    "options": [
+      "Tense",
+      "Subject",
+      "Meaning",
+      "No difference"
+    ],
+    "correctIndex": 0,
+    "explanation": "A uses present simple, B past simple; only time changes.",
+    "comparison": {
+      "sentenceA": "She walks to school.",
+      "sentenceB": "She walked to school.",
+      "changedA": "walks",
+      "changedB": "walked",
+      "focus": "Tenses"
+    },
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-010",
+    "level": "A2",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "easy",
+    "question": "Which word means 'to stop doing something'?",
+    "options": [
+      "Quit",
+      "Begin",
+      "Continue",
+      "Repeat"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Quit' means to stop doing something. 'Begin' and 'continue' mean the opposite, and 'repeat' means to do something again.",
+    "difficultyParameter": -1.55,
+    "active": true
+  },
+  {
+    "id": "A2-011",
+    "level": "A2",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "easy",
+    "question": "Choose word meaning 'happy'.",
+    "options": [
+      "sad",
+      "angry",
+      "joyful",
+      "tired"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Joyful' means happy; others are different emotions or states.",
+    "difficultyParameter": -1.55,
+    "active": true
+  },
+  {
+    "id": "A2-012",
+    "level": "A2",
+    "category": "sentence-structure",
+    "type": "sentence-completion",
+    "difficulty": "easy",
+    "question": "If you heat water, it ___.",
+    "options": [
+      "boil",
+      "boils",
+      "boiled",
+      "will boil"
+    ],
+    "correctIndex": 3,
+    "explanation": "First conditional result uses will + base.",
+    "difficultyParameter": -1.55,
+    "active": true
+  },
+  {
+    "id": "A2-013",
+    "level": "A2",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "medium",
+    "question": "What does the idiom 'It's raining cats and dogs' mean?",
+    "options": [
+      "animals fall",
+      "raining heavily",
+      "sunny",
+      "snowing"
+    ],
+    "correctIndex": 1,
+    "explanation": "Idiom for heavy rain.",
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-014",
+    "level": "A2",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "medium",
+    "question": "Which is correct?",
+    "options": [
+      "She don't like apples.",
+      "She doesn't likes apples.",
+      "She doesn't like apples.",
+      "She not like apples."
+    ],
+    "correctIndex": 2,
+    "explanation": "'Doesn't' + base verb.",
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-015",
+    "level": "A2",
+    "category": "grammar",
+    "type": "advanced-structures",
+    "difficulty": "hard",
+    "question": "By the time we arrived, the train ___.",
+    "options": [
+      "left",
+      "had left",
+      "has left",
+      "was leaving"
+    ],
+    "correctIndex": 1,
+    "explanation": "Past perfect for earlier past action.",
+    "difficultyParameter": -0.85,
+    "active": true
+  },
+  {
+    "id": "A2-016",
+    "level": "A2",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "easy",
+    "question": "A person who cooks in a restaurant is a ___.",
+    "options": [
+      "teacher",
+      "doctor",
+      "chef",
+      "driver"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Chef' is the person who cooks in a restaurant; the other options are different jobs.",
+    "difficultyParameter": -1.55,
+    "active": true
+  },
+  {
+    "id": "A2-017",
+    "level": "A2",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "medium",
+    "question": "A person who flies an aircraft is called a ___.",
+    "options": [
+      "Pilot",
+      "Driver",
+      "Sailor",
+      "Chef"
+    ],
+    "correctIndex": 0,
+    "explanation": "A pilot flies an aircraft. A driver operates a road vehicle, a sailor works on a ship, and a chef cooks professionally.",
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-018",
+    "level": "A2",
+    "category": "sentence-structure",
+    "type": "sentence-completion",
+    "difficulty": "medium",
+    "question": "She has worked here ___ three years.",
+    "options": [
+      "for",
+      "since",
+      "during",
+      "in"
+    ],
+    "correctIndex": 0,
+    "explanation": "'For' with duration.",
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-019",
+    "level": "A2",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "easy",
+    "question": "'Break a leg!' means:",
+    "options": [
+      "hurt yourself",
+      "good luck",
+      "stop working",
+      "go home"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Break a leg!' is an idiom used to wish someone good luck before an event.",
+    "difficultyParameter": -1.55,
+    "active": true
+  },
+  {
+    "id": "A2-020",
+    "level": "A2",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "easy",
+    "question": "Which is correct?",
+    "options": [
+      "I have 25 years old.",
+      "I am 25 years old.",
+      "I am 25 years.",
+      "I have 25 years."
+    ],
+    "correctIndex": 1,
+    "explanation": "English uses 'be' + age.",
+    "difficultyParameter": -1.55,
+    "active": true
+  },
+  {
+    "id": "A2-021",
+    "level": "A2",
+    "category": "grammar",
+    "type": "fill-in-the-blank",
+    "difficulty": "easy",
+    "question": "They ___ playing football now.",
+    "options": [
+      "is",
+      "are",
+      "was",
+      "were"
+    ],
+    "correctIndex": 1,
+    "explanation": "'They' takes 'are' present continuous.",
+    "difficultyParameter": -1.55,
+    "active": true
+  },
+  {
+    "id": "A2-022",
+    "level": "A2",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "medium",
+    "question": "Opposite of 'expensive' is ___.",
+    "options": [
+      "cheap",
+      "costly",
+      "valuable",
+      "pricey"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Cheap' opposite; others synonyms.",
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-023",
+    "level": "A2",
+    "category": "grammar",
+    "type": "tense-identification",
+    "difficulty": "easy",
+    "question": "Identify: 'I was reading when she called.'",
+    "options": [
+      "Past simple",
+      "Past continuous",
+      "Present perfect",
+      "Past perfect"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Was reading' past continuous.",
+    "difficultyParameter": -1.55,
+    "active": true
+  },
+  {
+    "id": "A2-024",
+    "level": "A2",
+    "category": "grammar",
+    "type": "articles",
+    "difficulty": "medium",
+    "question": "She plays ___ piano beautifully.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "-"
+    ],
+    "correctIndex": 2,
+    "explanation": "Musical instruments take 'the'.",
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-025",
+    "level": "A2",
+    "category": "grammar",
+    "type": "prepositions",
+    "difficulty": "medium",
+    "question": "We arrived ___ London at 6 pm.",
+    "options": [
+      "to",
+      "in",
+      "at",
+      "on"
+    ],
+    "correctIndex": 1,
+    "explanation": "We use 'in' after 'arrive' when going to a city or large place, as with London.",
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-026",
+    "level": "A2",
+    "category": "grammar",
+    "type": "modal-verbs",
+    "difficulty": "easy",
+    "question": "You ___ wear a seatbelt because it is the law.",
+    "options": [
+      "must",
+      "can",
+      "may",
+      "might"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Must' for obligation/law.",
+    "difficultyParameter": -1.55,
+    "active": true
+  },
+  {
+    "id": "A2-027",
+    "level": "A2",
+    "category": "grammar",
+    "type": "conditionals",
+    "difficulty": "easy",
+    "question": "If I were you, I ___ harder.",
+    "options": [
+      "study",
+      "studied",
+      "would study",
+      "will study"
+    ],
+    "correctIndex": 2,
+    "explanation": "Second conditional: would + base.",
+    "difficultyParameter": -1.55,
+    "active": true
+  },
+  {
+    "id": "A2-028",
+    "level": "A2",
+    "category": "grammar",
+    "type": "passive-voice",
+    "difficulty": "easy",
+    "question": "English ___ in many countries.",
+    "options": [
+      "speaks",
+      "is spoken",
+      "was spoken",
+      "has spoken"
+    ],
+    "correctIndex": 1,
+    "explanation": "Present passive: is + participle.",
+    "difficultyParameter": -1.55,
+    "active": true
+  },
+  {
+    "id": "A2-029",
+    "level": "A2",
+    "category": "grammar",
+    "type": "reported-speech",
+    "difficulty": "easy",
+    "question": "Complete the reported speech: 'I will help' becomes 'She said she ___ help.'",
+    "options": [
+      "will",
+      "would",
+      "can",
+      "could"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Will' becomes 'would' in reported speech.",
+    "difficultyParameter": -1.55,
+    "active": true
+  },
+  {
+    "id": "A2-030",
+    "level": "A2",
+    "category": "grammar",
+    "type": "sentence-comparison",
+    "difficulty": "medium",
+    "question": "What is the main difference?",
+    "options": [
+      "Modal verb",
+      "Tense",
+      "Subject",
+      "Meaning"
+    ],
+    "correctIndex": 0,
+    "explanation": "A uses 'can', B uses 'must', changing obligation level.",
+    "comparison": {
+      "sentenceA": "You can enter.",
+      "sentenceB": "You must enter.",
+      "changedA": "can",
+      "changedB": "must",
+      "focus": "Modal verbs"
+    },
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-031",
+    "level": "A2",
+    "category": "grammar",
+    "type": "prepositions",
+    "difficulty": "medium",
+    "question": "Choose the correct preposition: 'We have lived in this town ___ 2018.'",
+    "options": [
+      "since",
+      "for",
+      "from",
+      "during"
+    ],
+    "correctIndex": 0,
+    "explanation": "Use 'since' with a specific starting point such as a year: 'since 2018'. 'For' is used with a period of time, while 'from' and 'during' do not fit this present perfect sentence.",
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-032",
+    "level": "A2",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "easy",
+    "question": "A place where you buy medicine is a ___.",
+    "options": [
+      "bakery",
+      "pharmacy",
+      "library",
+      "gym"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Pharmacy' sells medicine.",
+    "difficultyParameter": -1.55,
+    "active": true
+  },
+  {
+    "id": "A2-033",
+    "level": "A2",
+    "category": "sentence-structure",
+    "type": "sentence-completion",
+    "difficulty": "easy",
+    "question": "He is taller ___ his brother.",
+    "options": [
+      "than",
+      "then",
+      "as",
+      "so"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Than' for comparisons.",
+    "difficultyParameter": -1.55,
+    "active": true
+  },
+  {
+    "id": "A2-034",
+    "level": "A2",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "medium",
+    "question": "'Piece of cake' means:",
+    "options": [
+      "difficult",
+      "easy",
+      "sweet",
+      "expensive"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Piece of cake' is an idiom meaning something is very easy to do.",
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-035",
+    "level": "A2",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "easy",
+    "question": "Which is correct?",
+    "options": [
+      "He go to work.",
+      "He goes to work.",
+      "He going to work.",
+      "He gone to work."
+    ],
+    "correctIndex": 1,
+    "explanation": "Third person singular -s.",
+    "difficultyParameter": -1.55,
+    "active": true
+  },
+  {
+    "id": "A2-036",
+    "level": "A2",
+    "category": "grammar",
+    "type": "fill-in-the-blank",
+    "difficulty": "medium",
+    "question": "I ___ never been to Japan.",
+    "options": [
+      "have",
+      "has",
+      "had",
+      "am"
+    ],
+    "correctIndex": 0,
+    "explanation": "'I' takes 'have' present perfect.",
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-037",
+    "level": "A2",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "medium",
+    "question": "To 'postpone' means to ___.",
+    "options": [
+      "cancel",
+      "delay",
+      "finish",
+      "start"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Postpone' means delay.",
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-038",
+    "level": "A2",
+    "category": "grammar",
+    "type": "tense-identification",
+    "difficulty": "medium",
+    "question": "Identify: 'She had finished before he arrived.'",
+    "options": [
+      "Past simple",
+      "Past continuous",
+      "Past perfect",
+      "Present perfect"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Had finished' past perfect.",
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-039",
+    "level": "A2",
+    "category": "grammar",
+    "type": "articles",
+    "difficulty": "hard",
+    "question": "___ sun rises in the east.",
+    "options": [
+      "A",
+      "An",
+      "The",
+      "-"
+    ],
+    "correctIndex": 2,
+    "explanation": "Unique celestial body uses 'the'.",
+    "difficultyParameter": -0.85,
+    "active": true
+  },
+  {
+    "id": "A2-040",
+    "level": "A2",
+    "category": "grammar",
+    "type": "prepositions",
+    "difficulty": "easy",
+    "question": "The meeting is ___ Monday.",
+    "options": [
+      "on",
+      "in",
+      "at",
+      "by"
+    ],
+    "correctIndex": 0,
+    "explanation": "Use 'on' with days and dates, as in 'on Monday'.",
+    "difficultyParameter": -1.55,
+    "active": true
+  },
+  {
+    "id": "A2-041",
+    "level": "A2",
+    "category": "grammar",
+    "type": "modal-verbs",
+    "difficulty": "medium",
+    "question": "She ___ be at home; the lights are on.",
+    "options": [
+      "must",
+      "can't",
+      "shouldn't",
+      "mightn't"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Must' for logical deduction.",
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-042",
+    "level": "A2",
+    "category": "grammar",
+    "type": "conditionals",
+    "difficulty": "hard",
+    "question": "If she had studied, she ___ passed.",
+    "options": [
+      "would",
+      "would have",
+      "will",
+      "had"
+    ],
+    "correctIndex": 1,
+    "explanation": "Third conditional: would have + participle.",
+    "difficultyParameter": -0.85,
+    "active": true
+  },
+  {
+    "id": "A2-043",
+    "level": "A2",
+    "category": "grammar",
+    "type": "passive-voice",
+    "difficulty": "medium",
+    "question": "The window ___ broken by the storm.",
+    "options": [
+      "is",
+      "was",
+      "has",
+      "had"
+    ],
+    "correctIndex": 1,
+    "explanation": "Past passive: was + participle (window was broken).",
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-044",
+    "level": "A2",
+    "category": "grammar",
+    "type": "reported-speech",
+    "difficulty": "medium",
+    "question": "Complete the reported speech: 'I can swim' becomes 'He said he ___ swim.'",
+    "options": [
+      "can",
+      "could",
+      "may",
+      "might"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Can' becomes 'could' in reported speech.",
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-045",
+    "level": "A2",
+    "category": "grammar",
+    "type": "sentence-comparison",
+    "difficulty": "medium",
+    "question": "What is the main difference?",
+    "options": [
+      "Condition",
+      "Tense",
+      "Subject",
+      "Meaning"
+    ],
+    "correctIndex": 0,
+    "explanation": "A is zero conditional, B first conditional; conditionality differs.",
+    "comparison": {
+      "sentenceA": "If water freezes, it becomes ice.",
+      "sentenceB": "If it rains, we will stay home.",
+      "changedA": "freezes",
+      "changedB": "rains",
+      "focus": "Conditionals"
+    },
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-046",
+    "level": "A2",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "easy",
+    "question": "Which word means 'very small in size'?",
+    "options": [
+      "Tiny",
+      "Huge",
+      "Wide",
+      "Deep"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Tiny' means very small. 'Huge' means very large, while 'wide' and 'deep' describe dimensions rather than small size.",
+    "difficultyParameter": -1.55,
+    "active": true
+  },
+  {
+    "id": "A2-047",
+    "level": "A2",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "easy",
+    "question": "A 'schedule' is a ___.",
+    "options": [
+      "list of times",
+      "type of food",
+      "kind of animal",
+      "piece of clothing"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Schedule' is timetable/list of times.",
+    "difficultyParameter": -1.55,
+    "active": true
+  },
+  {
+    "id": "A2-048",
+    "level": "A2",
+    "category": "sentence-structure",
+    "type": "sentence-completion",
+    "difficulty": "medium",
+    "question": "Neither John ___ Mary came.",
+    "options": [
+      "or",
+      "nor",
+      "and",
+      "but"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Neither...nor' pairing.",
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-049",
+    "level": "A2",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "hard",
+    "question": "'Under the weather' means:",
+    "options": [
+      "outside",
+      "ill",
+      "happy",
+      "angry"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Under the weather' is an idiom meaning feeling sick or unwell.",
+    "difficultyParameter": -0.85,
+    "active": true
+  },
+  {
+    "id": "A2-050",
+    "level": "A2",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "medium",
+    "question": "Which is correct?",
+    "options": [
+      "There is many people.",
+      "There are many people.",
+      "There is much people.",
+      "There are much people."
+    ],
+    "correctIndex": 1,
+    "explanation": "'People' plural countable takes 'are' + many.",
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-051",
+    "level": "A2",
+    "category": "grammar",
+    "type": "fill-in-the-blank",
+    "difficulty": "easy",
+    "question": "She ___ to the radio while cooking.",
+    "options": [
+      "listens",
+      "is listening",
+      "listened",
+      "has listened"
+    ],
+    "correctIndex": 1,
+    "explanation": "Present continuous for ongoing action.",
+    "difficultyParameter": -1.55,
+    "active": true
+  },
+  {
+    "id": "A2-052",
+    "level": "A2",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "hard",
+    "question": "'Reluctant' most nearly means:",
+    "options": [
+      "eager",
+      "unwilling",
+      "happy",
+      "fast"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Reluctant' means unwilling.",
+    "difficultyParameter": -0.85,
+    "active": true
+  },
+  {
+    "id": "A2-053",
+    "level": "A2",
+    "category": "grammar",
+    "type": "tense-identification",
+    "difficulty": "hard",
+    "question": "Identify: 'I have been waiting for an hour.'",
+    "options": [
+      "Present perfect",
+      "Present perfect continuous",
+      "Past continuous",
+      "Past perfect"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Have been waiting' present perfect continuous.",
+    "difficultyParameter": -0.85,
+    "active": true
+  },
+  {
+    "id": "A2-054",
+    "level": "A2",
+    "category": "grammar",
+    "type": "articles",
+    "difficulty": "medium",
+    "question": "He is ___ honest man.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "-"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Honest' starts with vowel sound, so 'an'.",
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-055",
+    "level": "A2",
+    "category": "grammar",
+    "type": "prepositions",
+    "difficulty": "medium",
+    "question": "The picture hangs ___ the wall.",
+    "options": [
+      "on",
+      "in",
+      "at",
+      "over"
+    ],
+    "correctIndex": 0,
+    "explanation": "Use 'on' for something attached to or supported by a surface, such as a picture on a wall.",
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-056",
+    "level": "A2",
+    "category": "grammar",
+    "type": "modal-verbs",
+    "difficulty": "easy",
+    "question": "___ I open the window?",
+    "options": [
+      "Must",
+      "Can",
+      "Should",
+      "Need"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Can' for permission request.",
+    "difficultyParameter": -1.55,
+    "active": true
+  },
+  {
+    "id": "A2-057",
+    "level": "A2",
+    "category": "grammar",
+    "type": "conditionals",
+    "difficulty": "medium",
+    "question": "Unless you hurry, you ___ miss the train.",
+    "options": [
+      "will",
+      "would",
+      "can",
+      "may"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Unless' = if not; first conditional uses will.",
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-058",
+    "level": "A2",
+    "category": "grammar",
+    "type": "passive-voice",
+    "difficulty": "hard",
+    "question": "The letter ___ by the secretary yesterday.",
+    "options": [
+      "wrote",
+      "was written",
+      "is written",
+      "has written"
+    ],
+    "correctIndex": 1,
+    "explanation": "The sentence is past passive: was plus past participle 'written' for a completed action yesterday.",
+    "difficultyParameter": -0.85,
+    "active": true
+  },
+  {
+    "id": "A2-059",
+    "level": "A2",
+    "category": "grammar",
+    "type": "reported-speech",
+    "difficulty": "hard",
+    "question": "Complete the reported speech: 'Where do you live' becomes 'She asked where I ___.'",
+    "options": [
+      "live",
+      "lived",
+      "had lived",
+      "was living"
+    ],
+    "correctIndex": 1,
+    "explanation": "Present simple becomes past simple in reported question.",
+    "difficultyParameter": -0.85,
+    "active": true
+  },
+  {
+    "id": "A2-060",
+    "level": "A2",
+    "category": "grammar",
+    "type": "sentence-comparison",
+    "difficulty": "medium",
+    "question": "What is the main difference?",
+    "options": [
+      "Article",
+      "Tense",
+      "Subject",
+      "Meaning"
+    ],
+    "correctIndex": 0,
+    "explanation": "A has 'a', B has 'the', changing definiteness.",
+    "comparison": {
+      "sentenceA": "I saw a dog.",
+      "sentenceB": "I saw the dog.",
+      "changedA": "a",
+      "changedB": "the",
+      "focus": "Articles"
+    },
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-061",
+    "level": "A2",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "medium",
+    "question": "Which sentence uses the past simple correctly?",
+    "options": [
+      "They visited their grandparents last weekend.",
+      "They visit their grandparents last weekend.",
+      "They visiting their grandparents last weekend.",
+      "They visits their grandparents last weekend."
+    ],
+    "correctIndex": 0,
+    "explanation": "With a finished past time expression like 'last weekend', use the past simple form 'visited'. The other options use present or continuous forms that do not match.",
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-062",
+    "level": "A2",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "easy",
+    "question": "'Borrow' means to ___.",
+    "options": [
+      "give",
+      "take temporarily",
+      "buy",
+      "sell"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Borrow' = take temporarily.",
+    "difficultyParameter": -1.55,
+    "active": true
+  },
+  {
+    "id": "A2-063",
+    "level": "A2",
+    "category": "sentence-structure",
+    "type": "sentence-completion",
+    "difficulty": "medium",
+    "question": "She is not only smart ___ also kind.",
+    "options": [
+      "but",
+      "and",
+      "or",
+      "so"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Not only...but also' pairing.",
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-064",
+    "level": "A2",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "medium",
+    "question": "'Hit the sack' means:",
+    "options": [
+      "go to bed",
+      "hit someone",
+      "carry a bag",
+      "work hard"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Hit the sack' is an idiom meaning to go to bed or sleep.",
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-065",
+    "level": "A2",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "easy",
+    "question": "Which is correct?",
+    "options": [
+      "I didn't went.",
+      "I didn't go.",
+      "I didn't goes.",
+      "I not go."
+    ],
+    "correctIndex": 1,
+    "explanation": "'Didn't' + base verb.",
+    "difficultyParameter": -1.55,
+    "active": true
+  },
+  {
+    "id": "A2-066",
+    "level": "A2",
+    "category": "grammar",
+    "type": "fill-in-the-blank",
+    "difficulty": "medium",
+    "question": "The children ___ playing in the garden when it started to rain.",
+    "options": [
+      "were",
+      "was",
+      "are",
+      "have been"
+    ],
+    "correctIndex": 0,
+    "explanation": "Past continuous plural 'were'.",
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-067",
+    "level": "A2",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "medium",
+    "question": "Opposite of 'borrow' is ___.",
+    "options": [
+      "lend",
+      "take",
+      "keep",
+      "steal"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Lend' is opposite of borrow.",
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-068",
+    "level": "A2",
+    "category": "grammar",
+    "type": "tense-identification",
+    "difficulty": "easy",
+    "question": "Identify: 'She goes to work by bus.'",
+    "options": [
+      "Present simple",
+      "Present continuous",
+      "Past simple",
+      "Future simple"
+    ],
+    "correctIndex": 0,
+    "explanation": "Routine action present simple.",
+    "difficultyParameter": -1.55,
+    "active": true
+  },
+  {
+    "id": "A2-069",
+    "level": "A2",
+    "category": "grammar",
+    "type": "articles",
+    "difficulty": "easy",
+    "question": "I need ___ umbrella; it's raining.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "-"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Umbrella' vowel sound -> 'an'.",
+    "difficultyParameter": -1.55,
+    "active": true
+  },
+  {
+    "id": "A2-070",
+    "level": "A2",
+    "category": "grammar",
+    "type": "prepositions",
+    "difficulty": "hard",
+    "question": "She is interested ___ learning French.",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "for"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Interested in' collocation.",
+    "difficultyParameter": -0.85,
+    "active": true
+  },
+  {
+    "id": "A2-071",
+    "level": "A2",
+    "category": "grammar",
+    "type": "modal-verbs",
+    "difficulty": "medium",
+    "question": "You ___ see a doctor; you look ill.",
+    "options": [
+      "should",
+      "can",
+      "may",
+      "must"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Should' for advice.",
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-072",
+    "level": "A2",
+    "category": "grammar",
+    "type": "conditionals",
+    "difficulty": "easy",
+    "question": "If you study, you ___ pass.",
+    "options": [
+      "will",
+      "would",
+      "can",
+      "may"
+    ],
+    "correctIndex": 0,
+    "explanation": "First conditional will.",
+    "difficultyParameter": -1.55,
+    "active": true
+  },
+  {
+    "id": "A2-073",
+    "level": "A2",
+    "category": "grammar",
+    "type": "passive-voice",
+    "difficulty": "easy",
+    "question": "The house ___ built in 1990.",
+    "options": [
+      "is",
+      "was",
+      "has",
+      "had"
+    ],
+    "correctIndex": 1,
+    "explanation": "The sentence is past passive: was plus past participle 'built' for a completed action in 1990.",
+    "difficultyParameter": -1.55,
+    "active": true
+  },
+  {
+    "id": "A2-074",
+    "level": "A2",
+    "category": "grammar",
+    "type": "reported-speech",
+    "difficulty": "medium",
+    "question": "Complete the reported speech: 'I am happy' becomes 'He said he ___ happy.'",
+    "options": [
+      "is",
+      "was",
+      "were",
+      "had been"
+    ],
+    "correctIndex": 1,
+    "explanation": "In reported speech, the present tense 'am' shifts to the past tense 'was'.",
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-075",
+    "level": "A2",
+    "category": "grammar",
+    "type": "sentence-comparison",
+    "difficulty": "medium",
+    "question": "What is the main difference?",
+    "options": [
+      "Preposition",
+      "Tense",
+      "Subject",
+      "Meaning"
+    ],
+    "correctIndex": 0,
+    "explanation": "A uses 'in', B uses 'on', changing location relation.",
+    "comparison": {
+      "sentenceA": "The cat is in the box.",
+      "sentenceB": "The cat is on the box.",
+      "changedA": "in",
+      "changedB": "on",
+      "focus": "Prepositions"
+    },
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-076",
+    "level": "A2",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "hard",
+    "question": "What does 'It's on the house' mean in a restaurant?",
+    "options": [
+      "The item is free",
+      "The item is expensive",
+      "The restaurant is closed",
+      "The bill is incorrect"
+    ],
+    "correctIndex": 0,
+    "explanation": "'On the house' means the restaurant will not charge for that item. It does not mean expensive, closed, or a billing error.",
+    "difficultyParameter": -0.85,
+    "active": true
+  },
+  {
+    "id": "A2-077",
+    "level": "A2",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "easy",
+    "question": "'Delicious' means ___.",
+    "options": [
+      "tasty",
+      "ugly",
+      "fast",
+      "cold"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Delicious' = tasty.",
+    "difficultyParameter": -1.55,
+    "active": true
+  },
+  {
+    "id": "A2-078",
+    "level": "A2",
+    "category": "sentence-structure",
+    "type": "sentence-completion",
+    "difficulty": "hard",
+    "question": "Not until he arrived ___ the truth.",
+    "options": [
+      "did he know",
+      "he knew",
+      "he did know",
+      "knew he"
+    ],
+    "correctIndex": 0,
+    "explanation": "Inversion after 'Not until'.",
+    "difficultyParameter": -0.85,
+    "active": true
+  },
+  {
+    "id": "A2-079",
+    "level": "A2",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "easy",
+    "question": "'Cost an arm and a leg' means:",
+    "options": [
+      "cheap",
+      "very expensive",
+      "painful",
+      "free"
+    ],
+    "correctIndex": 1,
+    "explanation": "Means very expensive.",
+    "difficultyParameter": -1.55,
+    "active": true
+  },
+  {
+    "id": "A2-080",
+    "level": "A2",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "medium",
+    "question": "Which is correct?",
+    "options": [
+      "She have a car.",
+      "She has a car.",
+      "She having a car.",
+      "She haves a car."
+    ],
+    "correctIndex": 1,
+    "explanation": "Third person singular 'has'.",
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-081",
+    "level": "A2",
+    "category": "grammar",
+    "type": "fill-in-the-blank",
+    "difficulty": "easy",
+    "question": "He ___ in London since 2015.",
+    "options": [
+      "lives",
+      "has lived",
+      "lived",
+      "is living"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Since' with present perfect.",
+    "difficultyParameter": -1.55,
+    "active": true
+  },
+  {
+    "id": "A2-082",
+    "level": "A2",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "medium",
+    "question": "'Reliable' means ___.",
+    "options": [
+      "trustworthy",
+      "broken",
+      "slow",
+      "cheap"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Reliable' = trustworthy.",
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-083",
+    "level": "A2",
+    "category": "grammar",
+    "type": "tense-identification",
+    "difficulty": "medium",
+    "question": "Identify: 'They were playing when I arrived.'",
+    "options": [
+      "Past simple",
+      "Past continuous",
+      "Present perfect",
+      "Past perfect"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Were playing' past continuous.",
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-084",
+    "level": "A2",
+    "category": "grammar",
+    "type": "articles",
+    "difficulty": "medium",
+    "question": "She wants to be ___ engineer.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "-"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Engineer' vowel sound -> 'an'.",
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-085",
+    "level": "A2",
+    "category": "grammar",
+    "type": "prepositions",
+    "difficulty": "easy",
+    "question": "The train leaves ___ 9 o'clock.",
+    "options": [
+      "at",
+      "on",
+      "in",
+      "by"
+    ],
+    "correctIndex": 0,
+    "explanation": "'At' for exact time.",
+    "difficultyParameter": -1.55,
+    "active": true
+  },
+  {
+    "id": "A2-086",
+    "level": "A2",
+    "category": "grammar",
+    "type": "modal-verbs",
+    "difficulty": "hard",
+    "question": "He ___ have taken the wrong bus.",
+    "options": [
+      "must",
+      "can't",
+      "shouldn't",
+      "may"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Must have' for past deduction.",
+    "difficultyParameter": -0.85,
+    "active": true
+  },
+  {
+    "id": "A2-087",
+    "level": "A2",
+    "category": "grammar",
+    "type": "conditionals",
+    "difficulty": "medium",
+    "question": "If I had money, I ___ travel.",
+    "options": [
+      "will",
+      "would",
+      "can",
+      "may"
+    ],
+    "correctIndex": 1,
+    "explanation": "Second conditional would.",
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-088",
+    "level": "A2",
+    "category": "grammar",
+    "type": "passive-voice",
+    "difficulty": "medium",
+    "question": "The room ___ cleaned every day.",
+    "options": [
+      "is",
+      "was",
+      "has",
+      "had"
+    ],
+    "correctIndex": 0,
+    "explanation": "Present passive routine.",
+    "difficultyParameter": -1.2,
+    "active": true
+  },
+  {
+    "id": "A2-089",
+    "level": "A2",
+    "category": "grammar",
+    "type": "reported-speech",
+    "difficulty": "easy",
+    "question": "Complete the reported speech: 'I like pizza' becomes 'He said he ___ pizza.'",
+    "options": [
+      "like",
+      "likes",
+      "liked",
+      "had liked"
+    ],
+    "correctIndex": 2,
+    "explanation": "In reported speech, the present tense 'like' shifts to the past tense 'liked'.",
+    "difficultyParameter": -1.55,
+    "active": true
+  },
+  {
+    "id": "A2-090",
+    "level": "A2",
+    "category": "grammar",
+    "type": "sentence-comparison",
+    "difficulty": "medium",
+    "question": "What is the main difference?",
+    "options": [
+      "Subject-verb agreement",
+      "Tense",
+      "Meaning",
+      "No difference"
+    ],
+    "correctIndex": 0,
+    "explanation": "A has singular verb, B plural, changing agreement.",
+    "comparison": {
+      "sentenceA": "The dog runs fast.",
+      "sentenceB": "The dogs run fast.",
+      "changedA": "runs",
+      "changedB": "run",
+      "focus": "Subject-verb agreement"
+    },
+    "difficultyParameter": -1.2,
+    "active": true
+  }
+]

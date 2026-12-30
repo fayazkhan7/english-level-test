@@ -1,0 +1,1720 @@
+[
+  {
+    "id": "C1-001",
+    "level": "C1",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "medium",
+    "question": "Which sentence is grammatically correct?",
+    "options": [
+      "She has been living in Paris since three years.",
+      "She has lived in Paris for three years.",
+      "She is living in Paris since three years.",
+      "She lives in Paris for three years."
+    ],
+    "correctIndex": 1,
+    "explanation": "Present perfect with 'for' expresses an unfinished period up to now; 'since' requires a point in time, not a duration. Option A/C misuse 'since' with a duration; D uses present simple with a duration phrase that implies incompletion.",
+    "difficultyParameter": 1.7,
+    "active": true
+  },
+  {
+    "id": "C1-002",
+    "level": "C1",
+    "category": "grammar",
+    "type": "tense-identification",
+    "difficulty": "hard",
+    "question": "In 'By the time we arrived, the train had already left,' which tense is used for the train's departure?",
+    "options": [
+      "Past simple",
+      "Past perfect",
+      "Present perfect",
+      "Past continuous"
+    ],
+    "correctIndex": 1,
+    "explanation": "The train's departure precedes the arrival, so past perfect marks the earlier completed action. Past simple would wrongly suggest both events happened at the same time.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-003",
+    "level": "C1",
+    "category": "grammar",
+    "type": "conditionals",
+    "difficulty": "hard",
+    "question": "Choose the correct mixed conditional: 'If she had taken the earlier train, she ___ here by now.'",
+    "options": [
+      "would be",
+      "would have been",
+      "had been",
+      "would have arrive"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mixed conditional: past condition (had taken) with present result (would be), because the consequence is still relevant now. 'Would have been' would imply a past result.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-004",
+    "level": "C1",
+    "category": "grammar",
+    "type": "modal-verbs",
+    "difficulty": "hard",
+    "question": "Which modal best expresses that an event was possible but did not happen?",
+    "options": [
+      "must have happened",
+      "could have happened",
+      "should happen",
+      "might happen"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Could have' + past participle describes a past possibility that was not realized. 'Must have' asserts likelihood; 'should happen' refers to future expectation.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-005",
+    "level": "C1",
+    "category": "grammar",
+    "type": "passive-voice",
+    "difficulty": "medium",
+    "question": "Transform to passive: 'The committee approved the proposal.'",
+    "options": [
+      "The proposal was approved by the committee.",
+      "The proposal is approved by the committee.",
+      "The proposal has approved by the committee.",
+      "The proposal approved by the committee."
+    ],
+    "correctIndex": 0,
+    "explanation": "Past simple passive: was/were + past participle. Option B changes tense; C uses wrong auxiliary; D omits the auxiliary entirely.",
+    "difficultyParameter": 1.7,
+    "active": true
+  },
+  {
+    "id": "C1-006",
+    "level": "C1",
+    "category": "grammar",
+    "type": "reported-speech",
+    "difficulty": "hard",
+    "question": "Complete the reported speech: 'I will finish the report tomorrow' becomes 'She said she ___ the report the next day.'",
+    "options": [
+      "will finish",
+      "would finish",
+      "finished",
+      "had finished"
+    ],
+    "correctIndex": 1,
+    "explanation": "In reported speech, 'will' becomes 'would' and 'tomorrow' becomes 'the next day'. Other options fail to backshift the modal or tense.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-007",
+    "level": "C1",
+    "category": "grammar",
+    "type": "prepositions",
+    "difficulty": "medium",
+    "question": "She is accountable ___ the board for the quarterly results.",
+    "options": [
+      "to",
+      "for",
+      "with",
+      "about"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Accountable to' a person/body; 'accountable for' a thing. The blank precedes 'the board', a body, so 'to' is correct.",
+    "difficultyParameter": 1.7,
+    "active": true
+  },
+  {
+    "id": "C1-008",
+    "level": "C1",
+    "category": "grammar",
+    "type": "articles",
+    "difficulty": "hard",
+    "question": "Choose the correct article: '___ more you practice, ___ better you become.'",
+    "options": [
+      "The / the",
+      "A / a",
+      "The / a",
+      "No article / no article"
+    ],
+    "correctIndex": 0,
+    "explanation": "Comparative correlative structure requires 'the' before both comparative adjectives: 'the more... the better'. Other articles break the fixed pattern.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-009",
+    "level": "C1",
+    "category": "sentence-structure",
+    "type": "sentence-comparison",
+    "difficulty": "hard",
+    "question": "What is the main difference between the two sentences?",
+    "options": [
+      "Sentence A states a completed past action; Sentence B emphasizes an ongoing process leading up to a past point.",
+      "Sentence A is present; Sentence B is past.",
+      "Sentence A is passive; Sentence B is active.",
+      "Sentence A uses a modal; Sentence B does not."
+    ],
+    "correctIndex": 0,
+    "comparison": {
+      "sentenceA": "She wrote the article in two hours.",
+      "sentenceB": "She had been writing the article for two hours when the editor called.",
+      "changedA": "wrote",
+      "changedB": "had been writing",
+      "focus": "Tenses"
+    },
+    "explanation": "A uses past simple for a completed action; B uses past perfect continuous to stress duration before a past interruption.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-010",
+    "level": "C1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "medium",
+    "question": "The manager's decision was ___ by the entire team.",
+    "options": [
+      "acclaimed",
+      "condemned",
+      "acquitted",
+      "undermined"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Acclaimed' means praised enthusiastically; fits a positive team reaction. 'Condemned'/'undermined' are negative; 'acquitted' applies to legal exoneration.",
+    "difficultyParameter": 1.7,
+    "active": true
+  },
+  {
+    "id": "C1-011",
+    "level": "C1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "hard",
+    "question": "Which word is closest in meaning to 'pervasive'?",
+    "options": [
+      "Widespread",
+      "Rare",
+      "Deliberate",
+      "Temporary"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Pervasive' means spreading widely throughout an area or group, so 'widespread' is the closest synonym. 'Rare' is the opposite, while 'deliberate' and 'temporary' describe intent or duration.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-012",
+    "level": "C1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "hard",
+    "question": "In 'Despite the setback, she pressed on, undeterred,' what does 'pressed on' mean?",
+    "options": [
+      "stopped working",
+      "continued despite difficulty",
+      "complained loudly",
+      "changed direction"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Pressed on' means continued despite obstacles; 'undeterred' reinforces this. The other options contradict 'undeterred'.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-013",
+    "level": "C1",
+    "category": "grammar",
+    "type": "fill-in-the-blank",
+    "difficulty": "hard",
+    "question": "Had she known about the delay, she ___ the meeting.",
+    "options": [
+      "would cancel",
+      "would have cancelled",
+      "had cancelled",
+      "would cancelling"
+    ],
+    "correctIndex": 1,
+    "explanation": "Third conditional inverted: 'Had she known' + 'would have cancelled'. Option A is a present/future form; C is past perfect (wrong modal); D is ungrammatical.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-014",
+    "level": "C1",
+    "category": "sentence-structure",
+    "type": "advanced-structures",
+    "difficulty": "hard",
+    "question": "Which is the most natural inversion?",
+    "options": [
+      "Seldom have I seen such dedication.",
+      "Seldom I have seen such dedication.",
+      "Seldom seen I have such dedication.",
+      "I seldom have seen such dedication."
+    ],
+    "correctIndex": 0,
+    "explanation": "Negative adverb 'seldom' at the start triggers subject-auxiliary inversion. Option B lacks inversion; C misorders; D is grammatical but not the requested inversion.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-015",
+    "level": "C1",
+    "category": "grammar",
+    "type": "sentence-comparison",
+    "difficulty": "hard",
+    "question": "What is the main difference between the two sentences?",
+    "options": [
+      "Sentence A uses a modal of deduction; Sentence B uses a modal of advice.",
+      "Sentence A is past; Sentence B is present.",
+      "Sentence A is passive; Sentence B is active.",
+      "Sentence A uses a conditional; Sentence B does not."
+    ],
+    "correctIndex": 0,
+    "comparison": {
+      "sentenceA": "He must have missed the train.",
+      "sentenceB": "He should have caught an earlier train.",
+      "changedA": "must have missed",
+      "changedB": "should have caught",
+      "focus": "Modal verbs"
+    },
+    "explanation": "'Must have' expresses deduction about the past; 'should have' expresses advice/regret about a past action not taken.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-016",
+    "level": "C1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "hard",
+    "question": "The novel's ending is deliberately ___; readers must infer the protagonist's fate.",
+    "options": [
+      "ambiguous",
+      "explicit",
+      "trivial",
+      "redundant"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Ambiguous' means open to multiple interpretations, matching the need to infer. 'Explicit' contradicts; 'trivial'/'redundant' are unrelated.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-017",
+    "level": "C1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "medium",
+    "question": "In the sentence 'The reforms were piecemeal rather than comprehensive', what does 'piecemeal' mean?",
+    "options": [
+      "Done in isolated parts",
+      "Completed all at once",
+      "Carefully planned",
+      "Widely praised"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Piecemeal' describes something done in separate stages or fragments rather than as a coherent whole, contrasting with 'comprehensive'. The other options suggest completeness or evaluation.",
+    "difficultyParameter": 1.7,
+    "active": true
+  },
+  {
+    "id": "C1-018",
+    "level": "C1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "medium",
+    "question": "In 'The evidence is compelling, if not conclusive,' the phrase 'if not' means:",
+    "options": [
+      "and certainly",
+      "but not quite",
+      "because of",
+      "in spite of"
+    ],
+    "correctIndex": 1,
+    "explanation": "'If not conclusive' concedes the evidence falls short of full proof while still being strong. 'And certainly' would overstate; others misread the concessive structure.",
+    "difficultyParameter": 1.7,
+    "active": true
+  },
+  {
+    "id": "C1-019",
+    "level": "C1",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "hard",
+    "question": "Which sentence is correct?",
+    "options": [
+      "Neither the students nor the teacher were ready.",
+      "Neither the students nor the teacher was ready.",
+      "Neither the teacher nor the students was ready.",
+      "Neither the students nor the teacher are ready."
+    ],
+    "correctIndex": 1,
+    "explanation": "With 'neither...nor', the verb agrees with the nearer subject ('the teacher' = singular), so 'was'. Option C should be 'were' (nearer plural); A/D disagree with the nearer subject.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-020",
+    "level": "C1",
+    "category": "sentence-structure",
+    "type": "sentence-comparison",
+    "difficulty": "hard",
+    "question": "What is the main difference between the two sentences?",
+    "options": [
+      "Sentence A is active; Sentence B is passive, shifting focus to the recipient.",
+      "Sentence A is past; Sentence B is present.",
+      "Sentence A uses a modal; Sentence B does not.",
+      "Sentence A is a question; Sentence B is a statement."
+    ],
+    "correctIndex": 0,
+    "comparison": {
+      "sentenceA": "The board approved the budget.",
+      "sentenceB": "The budget was approved by the board.",
+      "changedA": "The board approved",
+      "changedB": "was approved by the board",
+      "focus": "Passive voice"
+    },
+    "explanation": "A is active (board as agent); B is passive, foregrounding 'the budget'. Tense and modality are unchanged.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-021",
+    "level": "C1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "medium",
+    "question": "His argument was so ___ that even skeptics were persuaded.",
+    "options": [
+      "cogent",
+      "verbose",
+      "ambiguous",
+      "fallacious"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Cogent' means clear and convincing. 'Verbose' (wordy), 'ambiguous' (unclear), 'fallacious' (flawed) do not fit the positive persuasive effect.",
+    "difficultyParameter": 1.7,
+    "active": true
+  },
+  {
+    "id": "C1-022",
+    "level": "C1",
+    "category": "grammar",
+    "type": "conditionals",
+    "difficulty": "hard",
+    "question": "Choose the correct option: 'If only I ___ more carefully before investing.'",
+    "options": [
+      "had thought",
+      "would think",
+      "think",
+      "had been thinking"
+    ],
+    "correctIndex": 0,
+    "explanation": "'If only' + past perfect expresses regret about a past unrealized action. 'Would think' implies future; 'think' is present; 'had been thinking' stresses process but is less natural for a decisive choice.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-023",
+    "level": "C1",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "hard",
+    "question": "Which sentence uses the inversion after a negative adverbial correctly?",
+    "options": [
+      "Under no circumstances should employees share their passwords.",
+      "Under no circumstances employees should share their passwords.",
+      "Under no circumstances sharing employees their passwords.",
+      "Under no circumstances do employees should share their passwords."
+    ],
+    "correctIndex": 0,
+    "explanation": "When a negative adverbial begins the sentence, the subject and auxiliary invert: 'Under no circumstances should employees share...'. The other options fail to invert or combine auxiliaries incorrectly.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-024",
+    "level": "C1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "easy",
+    "question": "In 'She is, to put it mildly, frustrated,' the phrase 'to put it mildly' signals:",
+    "options": [
+      "the statement is an exaggeration",
+      " the true feeling is stronger than stated",
+      " the speaker is uncertain",
+      " the statement is literal"
+    ],
+    "correctIndex": 1,
+    "explanation": "'To put it mildly' understates the actual intensity; the real frustration is stronger. It does not indicate exaggeration or uncertainty.",
+    "difficultyParameter": 1.35,
+    "active": true
+  },
+  {
+    "id": "C1-025",
+    "level": "C1",
+    "category": "grammar",
+    "type": "fill-in-the-blank",
+    "difficulty": "medium",
+    "question": "The report, ___ was published yesterday, contains several errors.",
+    "options": [
+      "which",
+      "that",
+      "what",
+      "who"
+    ],
+    "correctIndex": 0,
+    "explanation": "Non-restrictive relative clause with commas takes 'which'. 'That' is not used in non-restrictive clauses; 'what'/'who' are inappropriate here.",
+    "difficultyParameter": 1.7,
+    "active": true
+  },
+  {
+    "id": "C1-026",
+    "level": "C1",
+    "category": "sentence-structure",
+    "type": "advanced-structures",
+    "difficulty": "hard",
+    "question": "Which sentence uses a cleft construction correctly?",
+    "options": [
+      "It was John who broke the vase.",
+      "It was John that broke the vase by John.",
+      "What John broke the vase.",
+      "It is John broken the vase."
+    ],
+    "correctIndex": 0,
+    "explanation": "'It was X who/that...' is the standard cleft. Option B is redundant; C/D are ungrammatical cleft attempts.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-027",
+    "level": "C1",
+    "category": "grammar",
+    "type": "sentence-comparison",
+    "difficulty": "hard",
+    "question": "What is the main difference between the two sentences?",
+    "options": [
+      "Sentence A reports a past fact; Sentence B reports someone's claim about a past fact.",
+      "Sentence A is passive; Sentence B is active.",
+      "Sentence A is present; Sentence B is past.",
+      "Sentence A uses a modal; Sentence B does not."
+    ],
+    "correctIndex": 0,
+    "comparison": {
+      "sentenceA": "He stole the money.",
+      "sentenceB": "He is alleged to have stolen the money.",
+      "changedA": "stole",
+      "changedB": "is alleged to have stolen",
+      "focus": "Reported speech"
+    },
+    "explanation": "A asserts the theft directly; B distances the claim via 'is alleged to have', marking it as reported/unverified.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-028",
+    "level": "C1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "hard",
+    "question": "The diplomat's remarks were carefully ___ to avoid offending either side.",
+    "options": [
+      "calibrated",
+      "inflammatory",
+      "cavalier",
+      "incoherent"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Calibrated' implies deliberate adjustment for effect, fitting careful wording. 'Inflammatory'/'cavalier' contradict care; 'incoherent' contradicts skill.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-029",
+    "level": "C1",
+    "category": "grammar",
+    "type": "prepositions",
+    "difficulty": "hard",
+    "question": "The new regulations come ___ effect next month.",
+    "options": [
+      "into",
+      "in",
+      "to",
+      "on"
+    ],
+    "correctIndex": 0,
+    "explanation": "The fixed collocation is 'come into effect'. 'Come in effect'/'come to effect'/'come on effect' are not standard.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-030",
+    "level": "C1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "medium",
+    "question": "Which word best completes the sentence: 'The report was criticized for its ___ language, which obscured rather than clarified the key findings.'",
+    "options": [
+      "opaque",
+      "lucid",
+      "succinct",
+      "candid"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Opaque' describes language that is difficult to understand, which fits the contrast with 'clarified'. 'Lucid', 'succinct', and 'candid' would suggest clarity, brevity, or honesty.",
+    "difficultyParameter": 1.7,
+    "active": true
+  },
+  {
+    "id": "C1-031",
+    "level": "C1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "hard",
+    "question": "In 'The decision, while controversial, was not without merit,' the phrase 'not without merit' means:",
+    "options": [
+      "completely without value",
+      " having some value",
+      " purely negative",
+      " ambiguous in value"
+    ],
+    "correctIndex": 1,
+    "explanation": "Double negative 'not without' = 'has some'. It concedes partial value despite controversy. 'Completely without value' is the opposite.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-032",
+    "level": "C1",
+    "category": "grammar",
+    "type": "modal-verbs",
+    "difficulty": "hard",
+    "question": "Which sentence expresses strong criticism of a past action?",
+    "options": [
+      "You should have checked the figures.",
+      "You might have checked the figures.",
+      "You could check the figures.",
+      "You may have checked the figures."
+    ],
+    "correctIndex": 0,
+    "explanation": "'Should have' + past participle conveys criticism/regret about a past unfulfilled obligation. 'Might have'/'may have' express possibility; 'could check' is present/future ability.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-033",
+    "level": "C1",
+    "category": "sentence-structure",
+    "type": "sentence-comparison",
+    "difficulty": "hard",
+    "question": "What is the main difference between the two sentences?",
+    "options": [
+      "Sentence A uses an article before a singular countable noun; Sentence B omits it, changing meaning.",
+      "Sentence A is plural; Sentence B is singular.",
+      "Sentence A is past; Sentence B is present.",
+      "Sentence A uses a modal; Sentence B does not."
+    ],
+    "correctIndex": 0,
+    "comparison": {
+      "sentenceA": "She is a teacher.",
+      "sentenceB": "She is teacher.",
+      "changedA": "a teacher",
+      "changedB": "teacher",
+      "focus": "Articles"
+    },
+    "explanation": "'A teacher' is grammatical; dropping the article yields an ungrammatical/telegraphic form, altering acceptability and (in some contexts) register.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-034",
+    "level": "C1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "medium",
+    "question": "The CEO's resignation came as a ___ to most employees.",
+    "options": [
+      "bolt from the blue",
+      " drop in the bucket",
+      " piece of cake",
+      " storm in a teacup"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Bolt from the blue' = sudden surprise. 'Drop in the bucket' (insignificant), 'piece of cake' (easy), 'storm in a teacup' (overreaction to trivial) don't fit sudden unexpected news.",
+    "difficultyParameter": 1.7,
+    "active": true
+  },
+  {
+    "id": "C1-035",
+    "level": "C1",
+    "category": "grammar",
+    "type": "tense-identification",
+    "difficulty": "hard",
+    "question": "In 'I have been working here since 2019,' which aspect is highlighted?",
+    "options": [
+      "Completion of a finished action",
+      " Duration and continuity up to now",
+      " A habitual past routine",
+      " A single past event"
+    ],
+    "correctIndex": 1,
+    "explanation": "Present perfect continuous emphasizes duration and ongoing continuity from 2019 to now. The other options describe different aspects not signaled here.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-036",
+    "level": "C1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "hard",
+    "question": "In the sentence 'The minister's statement was interpreted as a tacit admission of failure', what does 'tacit' mean?",
+    "options": [
+      "Implied without being stated directly",
+      "Clearly and loudly denied",
+      "Written in official records",
+      "Legal and binding"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Tacit' means understood or implied without being openly expressed. A tacit admission is therefore indirect rather than an explicit denial or formal statement.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-037",
+    "level": "C1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "medium",
+    "question": "In 'He is not one to mince words,' the idiom means he:",
+    "options": [
+      "speaks indirectly",
+      " speaks bluntly",
+      " avoids speaking",
+      " speaks politely"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Mince words' means to soften/be indirect; 'not one to mince words' = speaks bluntly/directly. Other options invert or misread the idiom.",
+    "difficultyParameter": 1.7,
+    "active": true
+  },
+  {
+    "id": "C1-038",
+    "level": "C1",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "hard",
+    "question": "Which sentence is correct?",
+    "options": [
+      "The data shows a clear trend.",
+      "The data show a clear trend.",
+      "The datas show a clear trend.",
+      "The data is showing a clear trend."
+    ],
+    "correctIndex": 1,
+    "explanation": "'Data' is plural (datum singular), so 'show' (plural verb) is standard in formal writing. 'Datas' is nonstandard; singular 'shows' is informal/accepted by some but less precise at C1.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-039",
+    "level": "C1",
+    "category": "sentence-structure",
+    "type": "sentence-comparison",
+    "difficulty": "hard",
+    "question": "What is the main difference between the two sentences?",
+    "options": [
+      "Sentence A expresses a real/likely future; Sentence B expresses an unreal/imaginary present.",
+      "Sentence A is past; Sentence B is present.",
+      "Sentence A is passive; Sentence B is active.",
+      "Sentence A uses a modal; Sentence B uses a tense."
+    ],
+    "correctIndex": 0,
+    "comparison": {
+      "sentenceA": "If it rains, we will stay home.",
+      "sentenceB": "If it were sunny, we would go to the beach.",
+      "changedA": "rains, we will",
+      "changedB": "were sunny, we would",
+      "focus": "Conditionals"
+    },
+    "explanation": "A is first conditional (real future possibility); B is second conditional (unreal present). The change shifts from real to hypothetical.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-040",
+    "level": "C1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "hard",
+    "question": "The scientist's findings were ___ by subsequent studies.",
+    "options": [
+      "corroborated",
+      "refuted",
+      "obscured",
+      "trivialized"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Corroborated' means confirmed/supported by other evidence. 'Refuted' (disproved), 'obscured' (hidden), 'trivialized' (made unimportant) don't fit confirmatory follow-up.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-041",
+    "level": "C1",
+    "category": "grammar",
+    "type": "articles",
+    "difficulty": "medium",
+    "question": "She plays ___ piano and ___ guitar.",
+    "options": [
+      "the / the",
+      "a / a",
+      "the / a",
+      "no article / no article"
+    ],
+    "correctIndex": 0,
+    "explanation": "Musical instruments take 'the' (the piano, the guitar). Other articles or none are incorrect in standard usage.",
+    "difficultyParameter": 1.7,
+    "active": true
+  },
+  {
+    "id": "C1-042",
+    "level": "C1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "hard",
+    "question": "Which word is closest in meaning to 'circumvent'?",
+    "options": [
+      "Avoid by going around",
+      "Enforce strictly",
+      "Explain clearly",
+      "Repeat frequently"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Circumvent' means to find a way around a rule, obstacle, or restriction. It does not mean to enforce, explain, or repeat.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-043",
+    "level": "C1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "hard",
+    "question": "In 'The proposal is a double-edged sword,' the metaphor means it:",
+    "options": [
+      "is entirely harmful",
+      " has both benefits and drawbacks",
+      " is very sharp",
+      " is outdated"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Double-edged sword' = something with both positive and negative consequences. Other options capture only one edge or literalize the metaphor.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-044",
+    "level": "C1",
+    "category": "grammar",
+    "type": "fill-in-the-blank",
+    "difficulty": "hard",
+    "question": "Not only ___ the deadline, but she also exceeded expectations.",
+    "options": [
+      "did she meet",
+      "she met",
+      "she did meet",
+      "had she met"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Not only' at the start triggers inversion: 'did she meet'. Option B/C lack inversion; D uses wrong tense (past perfect unnecessary).",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-045",
+    "level": "C1",
+    "category": "sentence-structure",
+    "type": "advanced-structures",
+    "difficulty": "hard",
+    "question": "Which sentence correctly uses an emphatic 'do'?",
+    "options": [
+      "I do believe she is right.",
+      "I do believed she is right.",
+      "Do I believe she is right?",
+      "I do believing she is right."
+    ],
+    "correctIndex": 0,
+    "explanation": "Emphatic 'do' + base verb in affirmative declarative: 'I do believe'. Option B/D use wrong verb forms; C is a question, not emphatic statement.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-046",
+    "level": "C1",
+    "category": "grammar",
+    "type": "sentence-comparison",
+    "difficulty": "hard",
+    "question": "What is the main difference between the two sentences?",
+    "options": [
+      "Sentence A indicates location; Sentence B indicates direction/motion.",
+      "Sentence A is past; Sentence B is present.",
+      "Sentence A is active; Sentence B is passive.",
+      "Sentence A uses a modal; Sentence B does not."
+    ],
+    "correctIndex": 0,
+    "comparison": {
+      "sentenceA": "The keys are in the drawer.",
+      "sentenceB": "The keys went into the drawer.",
+      "changedA": "are in",
+      "changedB": "went into",
+      "focus": "Prepositions"
+    },
+    "explanation": "'Are in' states location (static); 'went into' expresses movement/direction into a place. Tense differs but the key contrast is spatial relation.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-047",
+    "level": "C1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "hard",
+    "question": "The journalist's account was remarkably ___ , capturing every detail.",
+    "options": [
+      "meticulous",
+      "haphazard",
+      "superficial",
+      "terse"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Meticulous' = extremely careful and detailed, matching 'capturing every detail'. 'Haphazard'/'superficial'/'terse' contradict thoroughness.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-048",
+    "level": "C1",
+    "category": "grammar",
+    "type": "passive-voice",
+    "difficulty": "hard",
+    "question": "Which passive form is correct for a future scheduled event?",
+    "options": [
+      "The conference is going to be held in May.",
+      "The conference will be holding in May.",
+      "The conference is held in May.",
+      "The conference has been held in May."
+    ],
+    "correctIndex": 0,
+    "explanation": "'Is going to be held' expresses a planned future passive event. 'Will be holding' is active in meaning; C is present (habitual); D is present perfect.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-049",
+    "level": "C1",
+    "category": "sentence-structure",
+    "type": "grammar-correction",
+    "difficulty": "medium",
+    "question": "Which sentence correctly uses a gerund as the subject?",
+    "options": [
+      "Reading widely helps students develop a broader vocabulary.",
+      "Reading widely help students develop a broader vocabulary.",
+      "Reading widely, students develop a broader vocabulary.",
+      "To reading widely helps students develop a broader vocabulary."
+    ],
+    "correctIndex": 0,
+    "explanation": "A gerund phrase functioning as the subject takes a singular verb: 'Reading widely helps...'. Option B lacks the singular -s, while C and D create incorrect clause structures.",
+    "difficultyParameter": 1.7,
+    "active": true
+  },
+  {
+    "id": "C1-050",
+    "level": "C1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "hard",
+    "question": "In 'The evidence, however thin, points to a single conclusion,' 'however thin' means:",
+    "options": [
+      "because it is thin",
+      " despite being thin",
+      " unless it is thin",
+      " if it becomes thin"
+    ],
+    "correctIndex": 1,
+    "explanation": "'However thin' = 'even though it is thin', a concessive meaning. Other conjunctions misrepresent the concessive force.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-051",
+    "level": "C1",
+    "category": "grammar",
+    "type": "reported-speech",
+    "difficulty": "hard",
+    "question": "Complete the reported speech: 'Don't touch that wire' becomes 'She told him ___ that wire.'",
+    "options": [
+      "not to touch",
+      " to not touch",
+      " don't touch",
+      " not touching"
+    ],
+    "correctIndex": 0,
+    "explanation": "Reported imperative negative: 'told him not to touch'. 'To not touch' splits the infinitive (less standard); 'don't touch'/'not touching' are ungrammatical in reported form.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-052",
+    "level": "C1",
+    "category": "sentence-structure",
+    "type": "sentence-comparison",
+    "difficulty": "hard",
+    "question": "What is the main difference between the two sentences?",
+    "options": [
+      "Sentence A uses subject-verb agreement with a singular subject; Sentence B mismatches verb to subject.",
+      "Sentence A is past; Sentence B is present.",
+      "Sentence A is passive; Sentence B is active.",
+      "Sentence A uses a modal; Sentence B does not."
+    ],
+    "correctIndex": 0,
+    "comparison": {
+      "sentenceA": "The list of items is on the table.",
+      "sentenceB": "The list of items are on the table.",
+      "changedA": "is",
+      "changedB": "are",
+      "focus": "Subject-verb agreement"
+    },
+    "explanation": "The subject is 'list' (singular), so 'is' is correct; 'are' wrongly agrees with the plural 'items'. Focus is subject-verb agreement.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-053",
+    "level": "C1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "medium",
+    "question": "The negotiations reached an ___ after weeks of deadlock.",
+    "options": [
+      "impasse",
+      " accord",
+      " breakthrough",
+      " agreement"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Impasse' = a deadlock/situation with no progress, fitting 'after weeks of deadlock'. 'Accord'/'breakthrough'/'agreement' imply resolution, contradicting deadlock.",
+    "difficultyParameter": 1.7,
+    "active": true
+  },
+  {
+    "id": "C1-054",
+    "level": "C1",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "hard",
+    "question": "Which sentence is correct?",
+    "options": [
+      "I look forward to meet you.",
+      "I look forward to meeting you.",
+      "I look forward to have met you.",
+      "I look forward to met you."
+    ],
+    "correctIndex": 1,
+    "explanation": "'Look forward to' is followed by a gerund, so 'meeting'. Options with bare infinitive or past participle are ungrammatical.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-055",
+    "level": "C1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "hard",
+    "question": "In the sentence 'The proposal was met with cautious optimism', what does 'cautious optimism' suggest?",
+    "options": [
+      "Hoped-for progress tempered by doubt",
+      "Complete rejection of the proposal",
+      "Certainty that the plan will fail",
+      "Indifference to the outcome"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Cautious optimism' combines positive hope with restraint or doubt, so it suggests measured hope rather than certainty, rejection, or indifference.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-056",
+    "level": "C1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "hard",
+    "question": "In 'She has a penchant for classical music,' 'penchant' means:",
+    "options": [
+      "dislike",
+      " strong liking",
+      " ignorance",
+      " obligation"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Penchant' = a strong inclination/liking. 'Dislike'/'ignorance'/'obligation' are unrelated or opposite.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-057",
+    "level": "C1",
+    "category": "grammar",
+    "type": "conditionals",
+    "difficulty": "hard",
+    "question": "Choose the correct third conditional: 'If he had studied harder, he ___ the exam.'",
+    "options": [
+      "would pass",
+      " would have passed",
+      " had passed",
+      " would have been passing"
+    ],
+    "correctIndex": 1,
+    "explanation": "Third conditional: 'If + past perfect, would have + past participle'. Option A is second conditional; C is past perfect (no modal); D uses continuous unnecessarily.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-058",
+    "level": "C1",
+    "category": "sentence-structure",
+    "type": "advanced-structures",
+    "difficulty": "hard",
+    "question": "Which sentence uses a participle clause correctly?",
+    "options": [
+      "Walking down the street, the rain started.",
+      "Having finished the report, she went home.",
+      "Finished the report, she went home.",
+      "Walking down the street, it started to rain."
+    ],
+    "correctIndex": 1,
+    "explanation": "The participle's subject must match the main clause subject: 'she' finished and 'she' went. Option A/D create dangling modifiers (rain/street mismatch); C lacks auxiliary.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-059",
+    "level": "C1",
+    "category": "grammar",
+    "type": "sentence-comparison",
+    "difficulty": "hard",
+    "question": "What is the main difference between the two sentences?",
+    "options": [
+      "Sentence A uses passive voice; Sentence B uses active voice with a different focus.",
+      "Sentence A is past; Sentence B is present.",
+      "Sentence A uses a modal; Sentence B does not.",
+      "Sentence A is a question; Sentence B is a statement."
+    ],
+    "correctIndex": 0,
+    "comparison": {
+      "sentenceA": "The results were published yesterday.",
+      "sentenceB": "They published the results yesterday.",
+      "changedA": "were published",
+      "changedB": "published",
+      "focus": "Passive voice"
+    },
+    "explanation": "A is passive (results foregrounded); B is active (agent 'they' foregrounded). Tense is the same (past simple).",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-060",
+    "level": "C1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "hard",
+    "question": "The policy was designed to ___ inequality rather than exacerbate it.",
+    "options": [
+      "alleviate",
+      " aggravate",
+      " perpetuate",
+      " institutionalize"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Alleviate' = reduce/relieve, contrasting with 'exacerbate' (worsen). 'Aggravate'/'perpetuate'/'institutionalize' imply worsening or maintaining inequality.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-061",
+    "level": "C1",
+    "category": "grammar",
+    "type": "prepositions",
+    "difficulty": "hard",
+    "question": "She is adept ___ resolving conflicts.",
+    "options": [
+      "at",
+      " in",
+      " on",
+      " for"
+    ],
+    "correctIndex": 0,
+    "explanation": "The collocation is 'adept at' doing something. 'Adept in/on/for' are not standard with a gerund.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-062",
+    "level": "C1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "hard",
+    "question": "Which word best completes the sentence: 'Her arguments were so ___ that even her toughest critics found them difficult to refute.'",
+    "options": [
+      "cogent",
+      "tenuous",
+      "verbose",
+      "arbitrary"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Cogent' means clear, logical, and convincing, which explains why critics found the arguments hard to refute. 'Tenuous', 'verbose', and 'arbitrary' suggest weakness, wordiness, or randomness.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-063",
+    "level": "C1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "medium",
+    "question": "In 'The findings are, by and large, consistent,' 'by and large' means:",
+    "options": [
+      "exactly",
+      " generally",
+      " rarely",
+      " never"
+    ],
+    "correctIndex": 1,
+    "explanation": "'By and large' = generally/on the whole. 'Exactly'/'rarely'/'never' misrepresent the qualifier.",
+    "difficultyParameter": 1.7,
+    "active": true
+  },
+  {
+    "id": "C1-064",
+    "level": "C1",
+    "category": "grammar",
+    "type": "modal-verbs",
+    "difficulty": "hard",
+    "question": "Which sentence expresses a past obligation that was not fulfilled?",
+    "options": [
+      "He must have submitted the form.",
+      " He should have submitted the form.",
+      " He might have submitted the form.",
+      " He could submit the form."
+    ],
+    "correctIndex": 1,
+    "explanation": "'Should have' + past participle = unfulfilled past obligation (criticism). 'Must have' = deduction; 'might have' = possibility; 'could submit' = present/future ability.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-065",
+    "level": "C1",
+    "category": "sentence-structure",
+    "type": "sentence-comparison",
+    "difficulty": "hard",
+    "question": "What is the main difference between the two sentences?",
+    "options": [
+      "Sentence A uses a gerund as subject; Sentence B uses an infinitive, with slight register/meaning differences.",
+      "Sentence A is past; Sentence B is present.",
+      "Sentence A is passive; Sentence B is active.",
+      "Sentence A uses a modal; Sentence B does not."
+    ],
+    "correctIndex": 0,
+    "comparison": {
+      "sentenceA": "Swimming is good exercise.",
+      "sentenceB": "To swim is good exercise.",
+      "changedA": "Swimming",
+      "changedB": "To swim",
+      "focus": "Tenses"
+    },
+    "explanation": "Both use non-finite clauses as subject; gerund is more common/natural, infinitive more formal/abstract. The focus label 'Tenses' is the closest allowed; the contrast is nominalization form.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-066",
+    "level": "C1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "hard",
+    "question": "The committee's decision was ___ by internal disagreements.",
+    "options": [
+      "hampered",
+      " facilitated",
+      " expedited",
+      " streamlined"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Hampered' = hindered/impeded, fitting internal disagreements obstructing. 'Facilitated'/'expedited'/'streamlined' imply help, opposite of obstruction.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-067",
+    "level": "C1",
+    "category": "grammar",
+    "type": "tense-identification",
+    "difficulty": "hard",
+    "question": "In 'She will have finished by tomorrow,' the future perfect expresses:",
+    "options": [
+      "A habitual future action",
+      " A completed action before a future time",
+      " An ongoing future action",
+      " A past action"
+    ],
+    "correctIndex": 1,
+    "explanation": "Future perfect marks completion before a specified future point ('by tomorrow'). Other options describe future simple/continuous or past, not this meaning.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-068",
+    "level": "C1",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "hard",
+    "question": "Which sentence correctly uses a modal perfect to express regret about the past?",
+    "options": [
+      "You should have informed us about the delay.",
+      "You should inform us about the delay.",
+      "You should have informing us about the delay.",
+      "You should informed us about the delay."
+    ],
+    "correctIndex": 0,
+    "explanation": "'Should have + past participle' expresses regret or criticism about a past action that did not happen: 'should have informed'. The other options omit the auxiliary or use the wrong verb form.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-069",
+    "level": "C1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "hard",
+    "question": "In 'The results were nothing short of remarkable,' 'nothing short of' means:",
+    "options": [
+      "less than",
+      " exactly",
+      " at least / truly",
+      " unrelated to"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Nothing short of' = 'truly/at least' (emphatic). It intensifies 'remarkable'. 'Less than'/'exactly'/'unrelated' misread the idiom.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-070",
+    "level": "C1",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "hard",
+    "question": "Which sentence is correct?",
+    "options": [
+      "If I was you, I'd apologize.",
+      " If I were you, I'd apologize.",
+      " If I am you, I'd apologize.",
+      " If I had been you, I'd apologize."
+    ],
+    "correctIndex": 1,
+    "explanation": "Second conditional with 'If I were you' uses subjunctive 'were' for hypothetical. 'Was' is informal; 'am'/'had been' are wrong for this standard advice construction.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-071",
+    "level": "C1",
+    "category": "sentence-structure",
+    "type": "sentence-comparison",
+    "difficulty": "hard",
+    "question": "What is the main difference between the two sentences?",
+    "options": [
+      "Sentence A uses a gerund after a preposition; Sentence B uses an infinitive, which is ungrammatical in this context.",
+      " Sentence A is past; Sentence B is present.",
+      " Sentence A is passive; Sentence B is active.",
+      " Sentence A uses a modal; Sentence B does not."
+    ],
+    "correctIndex": 0,
+    "comparison": {
+      "sentenceA": "She is interested in learning French.",
+      "sentenceB": "She is interested in to learn French.",
+      "changedA": "learning",
+      "changedB": "to learn",
+      "focus": "Prepositions"
+    },
+    "explanation": "'Interested in' takes a gerund; infinitive after the preposition is ungrammatical. The preposition 'in' governs the gerund.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-072",
+    "level": "C1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "hard",
+    "question": "The scientist's theory was initially met with ___ , but later gained acceptance.",
+    "options": [
+      "skepticism",
+      " enthusiasm",
+      " indifference",
+      " acclaim"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Skepticism' = doubt, contrasting with later acceptance. 'Enthusiasm'/'acclaim' imply early support (contradiction); 'indifference' less precise than doubt.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-073",
+    "level": "C1",
+    "category": "grammar",
+    "type": "fill-in-the-blank",
+    "difficulty": "hard",
+    "question": "She insisted that he ___ present at the meeting.",
+    "options": [
+      "be",
+      " is",
+      " was",
+      " being"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Insist that' + subjunctive: 'he be present'. 'Is'/'was' are indicative (wrong for mandative subjunctive); 'being' is ungrammatical here.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-074",
+    "level": "C1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "hard",
+    "question": "In the sentence 'The author's conclusion is not entirely unwarranted', what does 'not entirely unwarranted' mean?",
+    "options": [
+      "Partly justified",
+      "Completely false",
+      "Impossible to understand",
+      "Deliberately misleading"
+    ],
+    "correctIndex": 0,
+    "explanation": "The double negative 'not unwarranted' means justified, and 'not entirely' softens it to 'partly justified'. It does not mean completely false or misleading.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-075",
+    "level": "C1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "hard",
+    "question": "In 'The evidence is, at best, circumstantial,' 'at best' means:",
+    "options": [
+      "at worst",
+      " at least",
+      " at most / only",
+      " certainly"
+    ],
+    "correctIndex": 2,
+    "explanation": "'At best' = 'at most/only', lowering the claim's strength. 'At worst' is opposite; 'at least'/'certainly' overstate.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-076",
+    "level": "C1",
+    "category": "grammar",
+    "type": "advanced-structures",
+    "difficulty": "hard",
+    "question": "Which sentence uses a reduced relative clause correctly?",
+    "options": [
+      "The man standing by the door is my uncle.",
+      " The man who standing by the door is my uncle.",
+      " The man stood by the door is my uncle.",
+      " The man standing is by the door my uncle."
+    ],
+    "correctIndex": 0,
+    "explanation": "Reduced relative: 'who is standing' → 'standing'. Option B retains 'who' with wrong form; C uses past participle (wrong meaning); D misorders.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-077",
+    "level": "C1",
+    "category": "grammar",
+    "type": "sentence-comparison",
+    "difficulty": "hard",
+    "question": "What is the main difference between the two sentences?",
+    "options": [
+      "Sentence A uses a modal of possibility; Sentence B uses a modal of obligation/necessity.",
+      " Sentence A is past; Sentence B is present.",
+      " Sentence A is passive; Sentence B is active.",
+      " Sentence A uses a conditional; Sentence B does not."
+    ],
+    "correctIndex": 0,
+    "comparison": {
+      "sentenceA": "She may attend the meeting.",
+      "sentenceB": "She must attend the meeting.",
+      "changedA": "may",
+      "changedB": "must",
+      "focus": "Modal verbs"
+    },
+    "explanation": "'May' expresses possibility/permission; 'must' expresses obligation/necessity. The modal changes the force of the statement.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-078",
+    "level": "C1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "medium",
+    "question": "The architect's design was praised for its ___ of form and function.",
+    "options": [
+      "harmony",
+      " discord",
+      " disparity",
+      " incongruity"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Harmony' = pleasing combination, fitting praise for form/function integration. 'Discord'/'disparity'/'incongruity' imply mismatch, opposite of praise.",
+    "difficultyParameter": 1.7,
+    "active": true
+  },
+  {
+    "id": "C1-079",
+    "level": "C1",
+    "category": "grammar",
+    "type": "prepositions",
+    "difficulty": "medium",
+    "question": "The decision was made in ___ with company policy.",
+    "options": [
+      "accordance",
+      " agreement",
+      " compliance",
+      " line"
+    ],
+    "correctIndex": 0,
+    "explanation": "The fixed phrase is 'in accordance with'. 'In agreement with'/'in compliance with'/'in line with' are also possible but 'in accordance with' is the standard formal collocation; here 'accordance' completes the set phrase.",
+    "difficultyParameter": 1.7,
+    "active": true
+  },
+  {
+    "id": "C1-080",
+    "level": "C1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "hard",
+    "question": "Which word is closest in meaning to 'ephemeral'?",
+    "options": [
+      "Short-lived",
+      "Everlasting",
+      "Profitable",
+      "Invisible"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Ephemeral' means lasting for only a very short time. 'Everlasting' is the opposite, while 'profitable' and 'invisible' describe money or visibility.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-081",
+    "level": "C1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "hard",
+    "question": "In 'The report is a wake-up call for policymakers,' the metaphor means:",
+    "options": [
+      "it is alarming and demands action",
+      " it is boring",
+      " it is outdated",
+      " it is humorous"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Wake-up call' = an alarming event prompting action. 'Boring'/'outdated'/'humorous' misread the metaphor.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-082",
+    "level": "C1",
+    "category": "grammar",
+    "type": "passive-voice",
+    "difficulty": "hard",
+    "question": "Which is the correct passive of 'Someone must have stolen the painting.'?",
+    "options": [
+      "The painting must have been stolen.",
+      " The painting must have stolen.",
+      " The painting must be stolen.",
+      " The painting was stolen must."
+    ],
+    "correctIndex": 0,
+    "explanation": "Modal perfect passive: 'must have been stolen'. Option B lacks 'been'; C loses perfect; D is ungrammatical.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-083",
+    "level": "C1",
+    "category": "sentence-structure",
+    "type": "sentence-comparison",
+    "difficulty": "hard",
+    "question": "What is the main difference between the two sentences?",
+    "options": [
+      "Sentence A uses the subjunctive in a that-clause; Sentence B uses indicative, changing the pragmatic force.",
+      " Sentence A is past; Sentence B is present.",
+      " Sentence A is passive; Sentence B is active.",
+      " Sentence A uses a modal; Sentence B does not."
+    ],
+    "correctIndex": 0,
+    "comparison": {
+      "sentenceA": "I suggest that he be appointed.",
+      "sentenceB": "I suggest that he is appointed.",
+      "changedA": "be appointed",
+      "changedB": "is appointed",
+      "focus": "Conditionals"
+    },
+    "explanation": "'Suggest that he be appointed' uses mandative subjunctive (formal/recommended); 'is appointed' is indicative (less formal, states fact). The focus label 'Conditionals' is the closest allowed category.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-084",
+    "level": "C1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "hard",
+    "question": "The manager's response was ___ , revealing little about the company's plans.",
+    "options": [
+      "evasive",
+      " candid",
+      " forthcoming",
+      " transparent"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Evasive' = avoiding direct answers, fitting 'revealing little'. 'Candid'/'forthcoming'/'transparent' imply openness, opposite.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-085",
+    "level": "C1",
+    "category": "grammar",
+    "type": "reported-speech",
+    "difficulty": "hard",
+    "question": "Complete the reported speech: 'Why did you leave early' becomes 'She asked him ___ he had left early.'",
+    "options": [
+      "why",
+      " that",
+      " if",
+      " whether"
+    ],
+    "correctIndex": 0,
+    "explanation": "Wh-question reported speech retains the wh-word: 'asked him why he had left'. 'That'/'if'/'whether' are for yes/no or statements.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-086",
+    "level": "C1",
+    "category": "sentence-structure",
+    "type": "grammar-correction",
+    "difficulty": "medium",
+    "question": "Which sentence uses a nominal clause as the object correctly?",
+    "options": [
+      "She explained what the committee had decided.",
+      "She explained what had the committee decided.",
+      "She explained that what the committee decided.",
+      "She explained which did the committee decide."
+    ],
+    "correctIndex": 0,
+    "explanation": "An embedded wh-clause uses statement word order: 'what the committee had decided'. The other options invert the subject and auxiliary inside the clause or produce incomplete structures.",
+    "difficultyParameter": 1.7,
+    "active": true
+  },
+  {
+    "id": "C1-087",
+    "level": "C1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "hard",
+    "question": "In 'The two accounts are at odds,' the phrase means they:",
+    "options": [
+      "agree completely",
+      " conflict with each other",
+      " are identical",
+      " are unrelated"
+    ],
+    "correctIndex": 1,
+    "explanation": "'At odds' = in conflict/disagreement. 'Agree'/'identical' are opposites; 'unrelated' misreads the relation.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-088",
+    "level": "C1",
+    "category": "grammar",
+    "type": "advanced-structures",
+    "difficulty": "hard",
+    "question": "Which sentence uses a nominal relative clause correctly?",
+    "options": [
+      "What she said surprised everyone.",
+      " That she said surprised everyone.",
+      " Which she said surprised everyone.",
+      " Who she said surprised everyone."
+    ],
+    "correctIndex": 0,
+    "explanation": "'What' introduces a nominal relative (free relative) clause acting as subject. 'That'/'which'/'who' don't form this construction in this position.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-089",
+    "level": "C1",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "hard",
+    "question": "Which sentence is correct?",
+    "options": [
+      "Despite of the rain, we went out.",
+      " Despite the rain, we went out.",
+      " Although of the rain, we went out.",
+      " In spite the rain, we went out."
+    ],
+    "correctIndex": 1,
+    "explanation": "'Despite' + noun (no 'of'). 'In spite of' needs 'of'; 'although' takes a clause. Option D lacks 'of'; A/C are ungrammatical.",
+    "difficultyParameter": 2.05,
+    "active": true
+  },
+  {
+    "id": "C1-090",
+    "level": "C1",
+    "category": "sentence-structure",
+    "type": "sentence-comparison",
+    "difficulty": "hard",
+    "question": "What is the main difference between the two sentences?",
+    "options": [
+      "Sentence A uses 'since' with a point in time; Sentence B uses 'for' with a duration, changing the temporal reference.",
+      " Sentence A is past; Sentence B is present.",
+      " Sentence A is passive; Sentence B is active.",
+      " Sentence A uses a modal; Sentence B does not."
+    ],
+    "correctIndex": 0,
+    "comparison": {
+      "sentenceA": "She has worked here since 2018.",
+      "sentenceB": "She has worked here for five years.",
+      "changedA": "since 2018",
+      "changedB": "for five years",
+      "focus": "Tenses"
+    },
+    "explanation": "'Since' + point in time vs 'for' + duration; both present perfect but different temporal reference. Focus is Tenses.",
+    "difficultyParameter": 2.05,
+    "active": true
+  }
+]

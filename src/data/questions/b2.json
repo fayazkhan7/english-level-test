@@ -1,0 +1,1699 @@
+[
+  {
+    "id": "B2-001",
+    "level": "B2",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "medium",
+    "question": "Which sentence is grammatically correct?",
+    "options": [
+      "If I would have known, I would have helped.",
+      "If I had known, I would have helped.",
+      "If I would have known, I helped.",
+      "If I had known, I helped."
+    ],
+    "correctIndex": 1,
+    "explanation": "The third conditional uses 'had known' in the if-clause and 'would have helped' in the result clause. 'Would have' in the if-clause is incorrect.",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "id": "B2-002",
+    "level": "B2",
+    "category": "grammar",
+    "type": "modal-verbs",
+    "difficulty": "medium",
+    "question": "Choose the best option: 'She ___ have taken the earlier train; she arrived on time.'",
+    "options": [
+      "must",
+      "can't",
+      "should",
+      "might"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Must have' expresses a logical deduction about a past event. 'Can't have' would imply impossibility, which contradicts her on-time arrival.",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "id": "B2-003",
+    "level": "B2",
+    "category": "grammar",
+    "type": "passive-voice",
+    "difficulty": "hard",
+    "question": "Select the correct passive form: 'The report ___ by the committee before the deadline.'",
+    "options": [
+      "must be finished",
+      "must have been finished",
+      "must finish",
+      "must have finished"
+    ],
+    "correctIndex": 1,
+    "explanation": "The modal perfect passive 'must have been finished' indicates a past obligation/deduction about completion. 'Must be finished' refers to present/future obligation.",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "id": "B2-004",
+    "level": "B2",
+    "category": "grammar",
+    "type": "reported-speech",
+    "difficulty": "medium",
+    "question": "Complete the reported speech: 'I will call you tomorrow' becomes 'He said he ___ me the next day.'",
+    "options": [
+      "will call",
+      "would call",
+      "called",
+      "calls"
+    ],
+    "correctIndex": 1,
+    "explanation": "In reported speech, 'will' shifts to 'would' and 'tomorrow' becomes 'the next day'. Direct tense 'will' is incorrect in reported context.",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "id": "B2-005",
+    "level": "B2",
+    "category": "grammar",
+    "type": "conditionals",
+    "difficulty": "hard",
+    "question": "Which word correctly completes the mixed conditional 'If she had taken the job, she ___ happier now'?",
+    "options": [
+      "would be",
+      "would have been",
+      "will be",
+      "had been"
+    ],
+    "correctIndex": 0,
+    "explanation": "A mixed conditional (past condition, present result) uses 'had taken' + 'would be'. 'Would have been' would be a third conditional, not matching 'now'.",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "id": "B2-006",
+    "level": "B2",
+    "category": "grammar",
+    "type": "advanced-structures",
+    "difficulty": "hard",
+    "question": "Choose the correctly inverted sentence: 'Rarely ___ such dedication.'",
+    "options": [
+      "we see",
+      "do we see",
+      "we do see",
+      "seen we"
+    ],
+    "correctIndex": 1,
+    "explanation": "Negative adverb 'rarely' at the start triggers subject-auxiliary inversion: 'do we see'. 'We see' lacks inversion.",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "id": "B2-007",
+    "level": "B2",
+    "category": "sentence-structure",
+    "type": "advanced-structures",
+    "difficulty": "hard",
+    "question": "Which cleft sentence is correct?",
+    "options": [
+      "It was in Paris that she met him.",
+      "It was Paris where she met him.",
+      "It was in Paris where she met him.",
+      "It was Paris that she met him."
+    ],
+    "correctIndex": 0,
+    "explanation": "The it-cleft uses 'that' to introduce the focused element's clause: 'It was in Paris that she met him.' 'Where' is reserved for relative clauses, not cleft focus.",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "id": "B2-008",
+    "level": "B2",
+    "category": "grammar",
+    "type": "tense-identification",
+    "difficulty": "medium",
+    "question": "Identify the tense: 'By the time we arrived, the train had already left.'",
+    "options": [
+      "Past simple",
+      "Past perfect",
+      "Present perfect",
+      "Past continuous"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Had already left' is past perfect, showing an action completed before another past action. Past simple would be 'left' without 'had'.",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "id": "B2-009",
+    "level": "B2",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "medium",
+    "question": "Choose the word closest in meaning to 'mitigate':",
+    "options": [
+      "worsen",
+      "lessen",
+      "ignore",
+      "reveal"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Mitigate' means to make less severe. 'Worsen' is the opposite; 'ignore' and 'reveal' are unrelated.",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "id": "B2-010",
+    "level": "B2",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "medium",
+    "question": "Choose the word closest in meaning to 'substantial'.",
+    "options": [
+      "Considerable",
+      "Minor",
+      "Temporary",
+      "Doubtful"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Substantial' means large in amount, value, or importance, so 'considerable' is the closest synonym. 'Minor' is the opposite, while 'temporary' and 'doubtful' describe time or certainty.",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "id": "B2-011",
+    "level": "B2",
+    "category": "grammar",
+    "type": "prepositions",
+    "difficulty": "medium",
+    "question": "Choose the correct preposition: 'She is good ___ dealing with difficult clients.'",
+    "options": [
+      "at",
+      "in",
+      "on",
+      "for"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Good at' is the standard collocation for skill. 'Good in' is not standard for abilities; 'on' and 'for' do not fit.",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "id": "B2-012",
+    "level": "B2",
+    "category": "grammar",
+    "type": "articles",
+    "difficulty": "medium",
+    "question": "Select the correct article: 'He was elected ___ president of the club.'",
+    "options": [
+      "a",
+      "the",
+      "no article",
+      "an"
+    ],
+    "correctIndex": 2,
+    "explanation": "Titles of unique roles after 'elected' take no article. 'The president' would refer to a specific known person, not a title here.",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "id": "B2-013",
+    "level": "B2",
+    "category": "grammar",
+    "type": "fill-in-the-blank",
+    "difficulty": "medium",
+    "question": "Fill in the blank: 'She ___ been working here since 2019.'",
+    "options": [
+      "has",
+      "have",
+      "had",
+      "is"
+    ],
+    "correctIndex": 0,
+    "explanation": "'She' is third person singular, so 'has been working' is correct present perfect continuous. 'Have' is for plural/first/second person.",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "id": "B2-014",
+    "level": "B2",
+    "category": "sentence-structure",
+    "type": "sentence-comparison",
+    "difficulty": "hard",
+    "question": "What is the main difference between the two sentences?",
+    "comparison": {
+      "sentenceA": "She has lived in Paris for five years.",
+      "sentenceB": "She has been living in Paris for five years.",
+      "changedA": "has lived",
+      "changedB": "has been living",
+      "focus": "Tenses"
+    },
+    "options": [
+      "Sentence A emphasizes the completed result; Sentence B emphasizes the ongoing process.",
+      "Sentence A is past tense; Sentence B is present tense.",
+      "Sentence A is passive; Sentence B is active.",
+      "Both mean exactly the same thing."
+    ],
+    "correctIndex": 0,
+    "explanation": "Present perfect simple stresses result/completion; present perfect continuous stresses duration and ongoing activity. 'Both mean exactly the same' ignores the aspectual nuance.",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "id": "B2-015",
+    "level": "B2",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "hard",
+    "question": "Choose the word that best completes: 'The new policy aims to ___ bureaucratic delays.'",
+    "options": [
+      "exacerbate",
+      "streamline",
+      "obscure",
+      "undermine"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Streamline' means to make more efficient, fitting 'reduce delays'. 'Exacerbate' and 'undermine' worsen; 'obscure' hides.",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "id": "B2-016",
+    "level": "B2",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "medium",
+    "question": "In the sentence 'At the meeting, she told a joke to break the ice', what does 'break the ice' mean?",
+    "options": [
+      "To shatter frozen water",
+      "To start a conversation and ease tension",
+      "To end the meeting",
+      "To criticize someone"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Break the ice' is an idiom meaning to initiate social interaction and reduce awkwardness. Literal ice-breaking is not intended.",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "id": "B2-017",
+    "level": "B2",
+    "category": "grammar",
+    "type": "sentence-completion",
+    "difficulty": "medium",
+    "question": "Complete: 'Not only ___ the deadline, but she also exceeded expectations.'",
+    "options": [
+      "she met",
+      "did she meet",
+      "she did meet",
+      "met she"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Not only' at the start requires inversion: 'did she meet'. 'She met' lacks inversion and is ungrammatical here.",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "id": "B2-018",
+    "level": "B2",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "hard",
+    "question": "Which is correct?",
+    "options": [
+      "Neither of the answers are correct.",
+      "Neither of the answers is correct.",
+      "Neither answers is correct.",
+      "Neither answers are correct."
+    ],
+    "correctIndex": 1,
+    "explanation": "'Neither of the answers' takes singular 'is'. 'Neither answers' drops the required 'of'.",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "id": "B2-019",
+    "level": "B2",
+    "category": "grammar",
+    "type": "modal-verbs",
+    "difficulty": "hard",
+    "question": "Choose the best modal: 'You ___ have told me earlier; I could have helped.'",
+    "options": [
+      "should",
+      "must",
+      "can",
+      "might"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Should have' expresses criticism of a past action. 'Must have' would be a deduction, not a criticism.",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "id": "B2-020",
+    "level": "B2",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "hard",
+    "question": "In the sentence 'Her remarks were completely off the record', what does 'off the record' mean?",
+    "options": [
+      "Not intended for public reporting",
+      "Written in an official file",
+      "Spoken very loudly",
+      "Completely untrue"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Off the record' means information is given confidentially and should not be published or attributed. It does not mean untrue or officially recorded.",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "id": "B2-021",
+    "level": "B2",
+    "category": "sentence-structure",
+    "type": "sentence-comparison",
+    "difficulty": "hard",
+    "question": "What is the main difference between the two sentences?",
+    "comparison": {
+      "sentenceA": "The door was opened by the guard.",
+      "sentenceB": "The guard opened the door.",
+      "changedA": "was opened by the guard",
+      "changedB": "opened",
+      "focus": "Passive voice"
+    },
+    "options": [
+      "Sentence A is passive; Sentence B is active.",
+      "Sentence A is past tense; Sentence B is present tense.",
+      "Sentence A emphasizes the guard; Sentence B emphasizes the door.",
+      "Both describe different events."
+    ],
+    "correctIndex": 0,
+    "explanation": "Sentence A uses passive voice, focusing on the door; Sentence B is active, focusing on the guard. Tense is the same (past simple).",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "id": "B2-022",
+    "level": "B2",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "medium",
+    "question": "Choose the best word: 'His argument was ___ by a lack of evidence.'",
+    "options": [
+      "undermined",
+      "reinforced",
+      "supplemented",
+      "validated"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Undermined' means weakened. 'Reinforced', 'supplemented', and 'validated' strengthen, opposite of intended meaning.",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "id": "B2-023",
+    "level": "B2",
+    "category": "grammar",
+    "type": "conditionals",
+    "difficulty": "medium",
+    "question": "Complete the second conditional: 'If I won the lottery, I ___ travel the world.'",
+    "options": [
+      "will",
+      "would",
+      "had",
+      "should"
+    ],
+    "correctIndex": 1,
+    "explanation": "Second conditional uses 'would' in the result clause. 'Will' belongs to first conditional; 'had' to third.",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "id": "B2-024",
+    "level": "B2",
+    "category": "grammar",
+    "type": "prepositions",
+    "difficulty": "hard",
+    "question": "Choose the correct preposition: 'The increase in sales is attributable ___ the new marketing campaign.'",
+    "options": [
+      "to",
+      "with",
+      "for",
+      "by"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Attributable to' is the standard collocation. 'Attributable with/for/by' are not standard.",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "id": "B2-025",
+    "level": "B2",
+    "category": "grammar",
+    "type": "articles",
+    "difficulty": "hard",
+    "question": "Select the correct option: '___ number of students passed the exam.'",
+    "options": [
+      "A",
+      "The",
+      "No article",
+      "An"
+    ],
+    "correctIndex": 0,
+    "explanation": "'A number of' means several and takes plural verb. 'The number of' refers to a specific count and takes singular verb; context here implies 'several'.",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "id": "B2-026",
+    "level": "B2",
+    "category": "sentence-structure",
+    "type": "sentence-comparison",
+    "difficulty": "hard",
+    "question": "What is the main difference between the two sentences?",
+    "comparison": {
+      "sentenceA": "If it rains, we will cancel the trip.",
+      "sentenceB": "If it were to rain, we would cancel the trip.",
+      "changedA": "rains",
+      "changedB": "were to rain",
+      "focus": "Conditionals"
+    },
+    "options": [
+      "Sentence A is first conditional (real future); Sentence B is second conditional (hypothetical).",
+      "Sentence A is third conditional; Sentence B is mixed.",
+      "Both are first conditionals.",
+      "Sentence B is more formal past tense."
+    ],
+    "correctIndex": 0,
+    "explanation": "'Rains' + 'will' is first conditional (likely). 'Were to rain' + 'would' is second conditional (hypothetical). 'More formal past tense' mislabels the conditional type.",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "id": "B2-027",
+    "level": "B2",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "medium",
+    "question": "In the sentence 'He beat around the bush,' what does it mean?",
+    "options": [
+      "He trimmed hedges.",
+      "He avoided the main topic.",
+      "He spoke directly.",
+      "He became angry."
+    ],
+    "correctIndex": 1,
+    "explanation": "'Beat around the bush' means to avoid addressing the main point. Direct speaking is the opposite.",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "id": "B2-028",
+    "level": "B2",
+    "category": "grammar",
+    "type": "fill-in-the-blank",
+    "difficulty": "hard",
+    "question": "Fill in the blank: 'She ___ rather you didn't tell anyone.'",
+    "options": [
+      "would",
+      "had",
+      "should",
+      "could"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Would rather' + past tense expresses preference about another person's action. 'Had rather' is archaic; others don't fit.",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "id": "B2-029",
+    "level": "B2",
+    "category": "grammar",
+    "type": "reported-speech",
+    "difficulty": "hard",
+    "question": "Complete the reported speech: 'I have finished the report' becomes 'She said she ___ the report.'",
+    "options": [
+      "has finished",
+      "had finished",
+      "finished",
+      "finishes"
+    ],
+    "correctIndex": 1,
+    "explanation": "Present perfect 'have finished' shifts to past perfect 'had finished' in reported speech. 'Has finished' fails to backshift.",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "id": "B2-030",
+    "level": "B2",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "easy",
+    "question": "Choose the synonym of 'obtain':",
+    "options": [
+      "lose",
+      "acquire",
+      "refuse",
+      "avoid"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Obtain' means to get or acquire. 'Lose', 'refuse', and 'avoid' are opposites or unrelated.",
+    "difficultyParameter": 0.45,
+    "active": true
+  },
+  {
+    "id": "B2-031",
+    "level": "B2",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "medium",
+    "question": "Which sentence uses the subjunctive correctly?",
+    "options": [
+      "The manager insisted that the report be sent by Friday.",
+      "The manager insisted that the report is sent by Friday.",
+      "The manager insisted that the report was sent by Friday.",
+      "The manager insisted that the report being sent by Friday."
+    ],
+    "correctIndex": 0,
+    "explanation": "After verbs like 'insist' that express a demand, the that-clause uses the base form of the verb, the subjunctive: 'that the report be sent'. The other options use unsuitable finite or non-finite forms.",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "id": "B2-032",
+    "level": "B2",
+    "category": "sentence-structure",
+    "type": "sentence-comparison",
+    "difficulty": "hard",
+    "question": "What is the main difference between the two sentences?",
+    "comparison": {
+      "sentenceA": "He said, 'I am tired.'",
+      "sentenceB": "He said that he was tired.",
+      "changedA": "I am tired",
+      "changedB": "that he was tired",
+      "focus": "Reported speech"
+    },
+    "options": [
+      "Sentence A is direct speech; Sentence B is reported speech with tense shift.",
+      "Sentence A is past tense; Sentence B is present tense.",
+      "Sentence A is a question; Sentence B is a statement.",
+      "Both are direct speech."
+    ],
+    "correctIndex": 0,
+    "explanation": "Sentence A quotes directly; Sentence B reports with 'that' and backshifts 'am' to 'was'. 'Past/present tense' mischaracterizes the structural difference.",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "id": "B2-033",
+    "level": "B2",
+    "category": "grammar",
+    "type": "tense-identification",
+    "difficulty": "hard",
+    "question": "Identify the tense: 'She will have completed the project by Friday.'",
+    "options": [
+      "Future simple",
+      "Future perfect",
+      "Future continuous",
+      "Present perfect"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Will have completed' is future perfect, indicating completion before a future point. Future simple lacks 'have'.",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "id": "B2-034",
+    "level": "B2",
+    "category": "grammar",
+    "type": "sentence-completion",
+    "difficulty": "medium",
+    "question": "Complete: 'Hardly ___ the door when the phone rang.'",
+    "options": [
+      "had he opened",
+      "he had opened",
+      "he opened",
+      "did he open"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Hardly...when' requires inversion with past perfect: 'had he opened'. 'He had opened' lacks inversion.",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "id": "B2-035",
+    "level": "B2",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "medium",
+    "question": "Choose the best word: 'The evidence was ___ and led to his acquittal.'",
+    "options": [
+      "compelling",
+      "fragile",
+      "ambiguous",
+      "irrelevant"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Compelling' means convincing. 'Fragile', 'ambiguous', 'irrelevant' do not support acquittal via strong evidence.",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "id": "B2-036",
+    "level": "B2",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "hard",
+    "question": "What does 'cost an arm and a leg' imply?",
+    "options": [
+      "It is free.",
+      "It is very expensive.",
+      "It is painful.",
+      "It is illegal."
+    ],
+    "correctIndex": 1,
+    "explanation": "The idiom means very costly. Literal body parts are not involved.",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "id": "B2-037",
+    "level": "B2",
+    "category": "grammar",
+    "type": "modal-verbs",
+    "difficulty": "medium",
+    "question": "Choose: 'She ___ be at home; her car is in the driveway.'",
+    "options": [
+      "must",
+      "can't",
+      "might not",
+      "should not"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Must' expresses logical deduction. 'Can't' would imply impossibility, contradicting the evidence.",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "id": "B2-038",
+    "level": "B2",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "medium",
+    "question": "Which word means 'to say the opposite of what someone else has said'?",
+    "options": [
+      "Contradict",
+      "Confirm",
+      "Repeat",
+      "Translate"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Contradict' means to state the opposite of or disagree with a claim. 'Confirm' means to support it, while 'repeat' and 'translate' have different meanings.",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "id": "B2-039",
+    "level": "B2",
+    "category": "sentence-structure",
+    "type": "sentence-comparison",
+    "difficulty": "hard",
+    "question": "What is the main difference between the two sentences?",
+    "comparison": {
+      "sentenceA": "She has been to London three times.",
+      "sentenceB": "She has gone to London three times.",
+      "changedA": "has been",
+      "changedB": "has gone",
+      "focus": "Tenses"
+    },
+    "options": [
+      "A: experience/visit; B: departure (odd with 'three times' but grammatical focus)",
+      "Sentence A is passive; B is active.",
+      "Both identical.",
+      "A past, B present."
+    ],
+    "correctIndex": 0,
+    "explanation": "'Has been to' indicates completed visits (experience); 'has gone to' indicates departure/absence. The other options misstate grammar.",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "id": "B2-040",
+    "level": "B2",
+    "category": "grammar",
+    "type": "passive-voice",
+    "difficulty": "medium",
+    "question": "Rewrite in passive: 'They built the bridge in 1999.'",
+    "options": [
+      "The bridge was built in 1999.",
+      "The bridge built in 1999.",
+      "The bridge is built in 1999.",
+      "The bridge has been built in 1999."
+    ],
+    "correctIndex": 0,
+    "explanation": "Past simple active becomes past simple passive: 'was built'. 'Is built' changes tense; 'has been built' changes aspect.",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "id": "B2-041",
+    "level": "B2",
+    "category": "grammar",
+    "type": "reported-speech",
+    "difficulty": "medium",
+    "question": "Complete the reported speech: 'Don't touch that' becomes 'He told me ___ touch that.'",
+    "options": [
+      "not to",
+      "to not",
+      "don't",
+      "not"
+    ],
+    "correctIndex": 0,
+    "explanation": "Reported imperative negative uses 'not to' + verb. 'To not' is less standard; 'don't' is direct speech.",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "id": "B2-042",
+    "level": "B2",
+    "category": "grammar",
+    "type": "prepositions",
+    "difficulty": "medium",
+    "question": "Choose: 'She insisted ___ paying for dinner.'",
+    "options": [
+      "on",
+      "in",
+      "at",
+      "for"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Insist on' + gerund is standard. Other prepositions do not collocate.",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "id": "B2-043",
+    "level": "B2",
+    "category": "grammar",
+    "type": "articles",
+    "difficulty": "medium",
+    "question": "Choose: 'He plays ___ guitar.'",
+    "options": [
+      "the",
+      "a",
+      "no article",
+      "an"
+    ],
+    "correctIndex": 0,
+    "explanation": "Musical instruments take 'the'. 'A guitar' would be a different noun phrase context.",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "id": "B2-044",
+    "level": "B2",
+    "category": "grammar",
+    "type": "fill-in-the-blank",
+    "difficulty": "hard",
+    "question": "Fill: 'I wish I ___ more time to travel.'",
+    "options": [
+      "had",
+      "have",
+      "would have",
+      "had had"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Wish' + past simple expresses present unreal. 'Would have' is for future wish; 'had had' is overly complex/unneeded.",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "id": "B2-045",
+    "level": "B2",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "hard",
+    "question": "Choose the best word: 'The manager's decision was ___ by the board.'",
+    "options": [
+      "ratified",
+      "sabotaged",
+      "ignored",
+      "questioned"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Ratified' means officially approved. 'Sabotaged/ignored/questioned' oppose approval.",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "id": "B2-046",
+    "level": "B2",
+    "category": "sentence-structure",
+    "type": "sentence-comparison",
+    "difficulty": "hard",
+    "question": "What is the main difference?",
+    "comparison": {
+      "sentenceA": "I used to smoke.",
+      "sentenceB": "I am used to smoking.",
+      "changedA": "used to smoke",
+      "changedB": "am used to smoking",
+      "focus": "Tenses"
+    },
+    "options": [
+      "A: past habit no longer; B: accustomed to present habit.",
+      "Both mean past habit.",
+      "A present, B past.",
+      "A passive, B active."
+    ],
+    "correctIndex": 0,
+    "explanation": "'Used to' + base verb = past habit; 'be used to' + gerund = accustomed. Others misstate.",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "id": "B2-047",
+    "level": "B2",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "medium",
+    "question": "'To let the cat out of the bag' means:",
+    "options": [
+      "To release an animal.",
+      " To reveal a secret.",
+      " To make a mistake.",
+      " To start a fight."
+    ],
+    "correctIndex": 1,
+    "explanation": "Idiom means reveal a secret. Literal cat release is not intended.",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "id": "B2-048",
+    "level": "B2",
+    "category": "grammar",
+    "type": "tense-identification",
+    "difficulty": "medium",
+    "question": "Identify tense: 'She has been reading for two hours.'",
+    "options": [
+      "Present perfect simple",
+      "Present perfect continuous",
+      "Past continuous",
+      "Future perfect"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Has been reading' is present perfect continuous, emphasizing duration. Present perfect simple would be 'has read'.",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "id": "B2-049",
+    "level": "B2",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "hard",
+    "question": "Which is correct?",
+    "options": [
+      "Each of the students have a book.",
+      "Each of the students has a book.",
+      "Each students has a book.",
+      "Each student have a book."
+    ],
+    "correctIndex": 1,
+    "explanation": "'Each of the students' takes singular 'has'. 'Each students' is ungrammatical.",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "id": "B2-050",
+    "level": "B2",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "hard",
+    "question": "In the sentence 'The negotiations have reached a stalemate', what does 'stalemate' mean?",
+    "options": [
+      "A situation where no progress can be made",
+      "A final agreement",
+      "A sudden increase in price",
+      "A public announcement"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Stalemate' describes a deadlock in which neither side can gain an advantage or make progress. The other options suggest agreement or unrelated events.",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "id": "B2-051",
+    "level": "B2",
+    "category": "sentence-structure",
+    "type": "sentence-comparison",
+    "difficulty": "hard",
+    "question": "What is the main difference?",
+    "comparison": {
+      "sentenceA": "She had her car repaired.",
+      "sentenceB": "She repaired her car.",
+      "changedA": "had her car repaired",
+      "changedB": "repaired",
+      "focus": "Passive voice"
+    },
+    "options": [
+      "A: causative (someone else repaired); B: she repaired herself.",
+      "A passive; B active same event.",
+      "Both same.",
+      "A past, B present."
+    ],
+    "correctIndex": 0,
+    "explanation": "'Have something done' is causative. 'She repaired' means she did it herself. Tense same.",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "id": "B2-052",
+    "level": "B2",
+    "category": "grammar",
+    "type": "conditionals",
+    "difficulty": "hard",
+    "question": "Complete: 'If she were taller, she ___ basketball professionally.'",
+    "options": [
+      "would play",
+      "will play",
+      "would have played",
+      "played"
+    ],
+    "correctIndex": 0,
+    "explanation": "Second conditional: 'were' + 'would play'. 'Would have played' is third conditional.",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "id": "B2-053",
+    "level": "B2",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "medium",
+    "question": "Choose: 'The report was ___ and contained many errors.'",
+    "options": [
+      "meticulous",
+      "sloppy",
+      "comprehensive",
+      "rigorous"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Sloppy' means careless, fitting errors. Others imply quality.",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "id": "B2-054",
+    "level": "B2",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "medium",
+    "question": "'To bite off more than you can chew' means:",
+    "options": [
+      "To eat too fast.",
+      " To take on too much.",
+      " To waste food.",
+      " To be hungry."
+    ],
+    "correctIndex": 1,
+    "explanation": "Idiom means overcommit. Eating too fast is literal misreading.",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "id": "B2-055",
+    "level": "B2",
+    "category": "grammar",
+    "type": "modal-verbs",
+    "difficulty": "hard",
+    "question": "Choose: 'He ___ have missed the bus; he's still waiting.'",
+    "options": [
+      "must",
+      "can't",
+      "should",
+      "might"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Must have missed' deduces past cause of current waiting. 'Can't have' contradicts waiting.",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "level": "B2",
+    "category": "grammar",
+    "type": "advanced-structures",
+    "difficulty": "hard",
+    "question": "Which sentence uses emphasis correctly?",
+    "options": [
+      "It is John who broke the vase.",
+      "It is John whom broke the vase.",
+      "It was John who broke the vase?",
+      "It is John that broke the vase."
+    ],
+    "correctIndex": 0,
+    "explanation": "It-cleft with 'who' for subject. 'Whom' is object form; question mark misplaced.",
+    "id": "B2-056",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "level": "B2",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "easy",
+    "question": "Synonym of 'rapid':",
+    "options": [
+      "slow",
+      "swift",
+      "lazy",
+      "heavy"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Rapid' means fast; 'swift' matches. Others are opposites/unrelated.",
+    "id": "B2-057",
+    "difficultyParameter": 0.45,
+    "active": true
+  },
+  {
+    "level": "B2",
+    "category": "sentence-structure",
+    "type": "grammar-correction",
+    "difficulty": "medium",
+    "question": "Which sentence uses a participle clause correctly?",
+    "options": [
+      "Having packed her bags, she left for the airport.",
+      "Having packed her bags, the taxi arrived.",
+      "Packing her bags, the taxi arrived.",
+      "Having pack her bags, she left for the airport."
+    ],
+    "correctIndex": 0,
+    "explanation": "The subject of the participle clause must match the main clause: 'she' packed her bags and 'she' left. In options B and C the taxi appears to pack the bags, and D uses the wrong form after 'having'.",
+    "id": "B2-058",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "level": "B2",
+    "category": "sentence-structure",
+    "type": "sentence-comparison",
+    "difficulty": "hard",
+    "question": "Main difference?",
+    "comparison": {
+      "sentenceA": "She said she would come.",
+      "sentenceB": "She said, 'I will come.'",
+      "changedA": "she would come",
+      "changedB": "I will come",
+      "focus": "Reported speech"
+    },
+    "options": [
+      "A reported with shift; B direct quote.",
+      "A direct; B reported.",
+      " Same structure.",
+      "A past, B future."
+    ],
+    "correctIndex": 0,
+    "explanation": "A uses reported speech with 'would'; B is direct with 'will'. Others mislabel.",
+    "id": "B2-059",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "level": "B2",
+    "category": "grammar",
+    "type": "prepositions",
+    "difficulty": "hard",
+    "question": "Choose: 'He is adept ___ solving complex problems.'",
+    "options": [
+      "at",
+      "in",
+      "on",
+      "for"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Adept at' is standard collocation.",
+    "id": "B2-060",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "level": "B2",
+    "category": "grammar",
+    "type": "articles",
+    "difficulty": "hard",
+    "question": "Choose: 'She was appointed ___ head of department.'",
+    "options": [
+      "no article",
+      "the",
+      "a",
+      "an"
+    ],
+    "correctIndex": 0,
+    "explanation": "Titles after 'appointed' take no article.",
+    "id": "B2-061",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "level": "B2",
+    "category": "grammar",
+    "type": "fill-in-the-blank",
+    "difficulty": "medium",
+    "question": "Fill: 'If only I ___ studied harder.'",
+    "options": [
+      "had",
+      "have",
+      "would",
+      "did"
+    ],
+    "correctIndex": 0,
+    "explanation": "'If only' + past perfect for past regret. 'Have/would/did' are wrong forms.",
+    "id": "B2-062",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "level": "B2",
+    "category": "grammar",
+    "type": "reported-speech",
+    "difficulty": "hard",
+    "question": "Complete the reported speech: 'I can swim' becomes 'He said he ___ swim.'",
+    "options": [
+      "can",
+      "could",
+      "was able",
+      "had been able"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Can' shifts to 'could' in reported speech. 'Can' fails to backshift.",
+    "id": "B2-063",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "level": "B2",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "medium",
+    "question": "Choose: 'The policy had a ___ effect on employment.'",
+    "options": [
+      "detrimental",
+      "beneficial",
+      "neutral",
+      "negligible"
+    ],
+    "correctIndex": 0,
+    "explanation": "Context implies harm; 'detrimental' fits. Others positive/neutral.",
+    "id": "B2-064",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "level": "B2",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "medium",
+    "question": "'To hit the nail on the head' means:",
+    "options": [
+      "To carpentry.",
+      " To be exactly right.",
+      " To injure someone.",
+      " To waste time."
+    ],
+    "correctIndex": 1,
+    "explanation": "Idiom means precisely correct. Literal carpentry is not intended.",
+    "id": "B2-065",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "level": "B2",
+    "category": "grammar",
+    "type": "tense-identification",
+    "difficulty": "hard",
+    "question": "Identify: 'By next year, she will have worked here for a decade.'",
+    "options": [
+      "Future perfect",
+      "Future continuous",
+      "Present perfect",
+      "Past perfect"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Will have worked' is future perfect. Future continuous would be 'will be working'.",
+    "id": "B2-066",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "level": "B2",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "medium",
+    "question": "Which is correct?",
+    "options": [
+      "The data shows a trend.",
+      "The data show a trend.",
+      "Data shows trends.",
+      "The datas show a trend."
+    ],
+    "correctIndex": 1,
+    "explanation": "'Data' is plural; 'show' is correct. 'Datas' is invalid.",
+    "id": "B2-067",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "level": "B2",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "hard",
+    "question": "Which word is closest in meaning to 'ambiguous'?",
+    "options": [
+      "Unclear",
+      "Obvious",
+      "Brief",
+      "Reliable"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Ambiguous' means open to more than one interpretation or not clearly defined, so 'unclear' is the best synonym. 'Obvious' is close to the opposite, and 'brief' or 'reliable' describe length or dependability.",
+    "id": "B2-068",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "level": "B2",
+    "category": "sentence-structure",
+    "type": "sentence-comparison",
+    "difficulty": "hard",
+    "question": "Main difference?",
+    "comparison": {
+      "sentenceA": "He is taller than I am.",
+      "sentenceB": "He is taller than me.",
+      "changedA": "than I am",
+      "changedB": "than me",
+      "focus": "Subject-verb agreement"
+    },
+    "options": [
+      "A formal with verb; B informal object pronoun.",
+      "A is wrong; B correct.",
+      " Both wrong.",
+      " A passive; B active."
+    ],
+    "correctIndex": 0,
+    "explanation": "'Than I am' is formal; 'than me' is informal but common. Others incorrect.",
+    "id": "B2-069",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "level": "B2",
+    "category": "grammar",
+    "type": "modal-verbs",
+    "difficulty": "hard",
+    "question": "Choose: 'You ___ not have eaten that; it was spoiled.'",
+    "options": [
+      "should",
+      "must",
+      "can't",
+      "might"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Should not have eaten' criticizes past action. 'Must not' is prohibition, not past criticism.",
+    "id": "B2-070",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "level": "B2",
+    "category": "grammar",
+    "type": "conditionals",
+    "difficulty": "medium",
+    "question": "Complete: 'If it stops raining, we ___ go out.'",
+    "options": [
+      "would",
+      "will",
+      "had",
+      "should"
+    ],
+    "correctIndex": 1,
+    "explanation": "First conditional: 'stops' + 'will go'. 'Would' is second conditional.",
+    "id": "B2-071",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "level": "B2",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "hard",
+    "question": "Choose: 'The CEO's remarks were ___ and avoided specifics.'",
+    "options": [
+      "verbose",
+      "vague",
+      "precise",
+      "candid"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Vague' means unclear/lacking specifics. Others imply clarity.",
+    "id": "B2-072",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "level": "B2",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "hard",
+    "question": "'To throw in the towel' means:",
+    "options": [
+      "To start boxing.",
+      " To give up.",
+      " To clean up.",
+      " To celebrate."
+    ],
+    "correctIndex": 1,
+    "explanation": "Idiom means surrender. Boxing reference is origin, not literal.",
+    "id": "B2-073",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "level": "B2",
+    "category": "grammar",
+    "type": "passive-voice",
+    "difficulty": "hard",
+    "question": "Choose passive: 'Someone has stolen my bike.'",
+    "options": [
+      "My bike has been stolen.",
+      "My bike was stolen.",
+      "My bike is stolen.",
+      "My bike had been stolen."
+    ],
+    "correctIndex": 0,
+    "explanation": "Present perfect active -> present perfect passive 'has been stolen'. 'Was stolen' changes tense.",
+    "id": "B2-074",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "level": "B2",
+    "category": "grammar",
+    "type": "prepositions",
+    "difficulty": "medium",
+    "question": "Choose: 'She is allergic ___ peanuts.'",
+    "options": [
+      "to",
+      "with",
+      "for",
+      "at"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Allergic to' is standard collocation.",
+    "id": "B2-075",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "level": "B2",
+    "category": "grammar",
+    "type": "articles",
+    "difficulty": "medium",
+    "question": "Choose: '___ sun rises in the east.'",
+    "options": [
+      "The",
+      "A",
+      "An",
+      "No article"
+    ],
+    "correctIndex": 0,
+    "explanation": "Unique celestial body takes 'the'.",
+    "id": "B2-076",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "level": "B2",
+    "category": "grammar",
+    "type": "fill-in-the-blank",
+    "difficulty": "hard",
+    "question": "Fill: 'She ___ rather stay home than go out.'",
+    "options": [
+      "would",
+      "had",
+      "should",
+      "could"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Would rather' expresses preference. 'Had rather' archaic.",
+    "id": "B2-077",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "level": "B2",
+    "category": "grammar",
+    "type": "reported-speech",
+    "difficulty": "medium",
+    "question": "Complete the reported speech: 'I am leaving tomorrow' becomes 'She said she ___ leaving the next day.'",
+    "options": [
+      "is",
+      "was",
+      "were",
+      "had been"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Am' shifts to 'was'; 'tomorrow' to 'the next day'. 'Is' fails to backshift.",
+    "id": "B2-078",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "level": "B2",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "medium",
+    "question": "Choose: 'The instructions were ___ and easy to follow.'",
+    "options": [
+      "ambiguous",
+      "lucid",
+      "convoluted",
+      "obscure"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Lucid' means clear. Others mean unclear.",
+    "id": "B2-079",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "level": "B2",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "medium",
+    "question": "In the sentence 'The policy was implemented despite widespread opposition', what does 'implemented' mean?",
+    "options": [
+      "Put into effect",
+      "Cancelled",
+      "Debated",
+      "Delayed"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Implemented' means put into action or effect. 'Cancelled' is the opposite, while 'debated' and 'delayed' describe discussion or postponement rather than carrying out a policy.",
+    "id": "B2-080",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "level": "B2",
+    "category": "sentence-structure",
+    "type": "sentence-comparison",
+    "difficulty": "hard",
+    "question": "Main difference?",
+    "comparison": {
+      "sentenceA": "I regret telling him.",
+      "sentenceB": "I regret to tell you this.",
+      "changedA": "telling",
+      "changedB": "to tell",
+      "focus": "Tenses"
+    },
+    "options": [
+      "A: regret past action; B: regret about to announce.",
+      "Both same.",
+      "A future; B past.",
+      "A passive; B active."
+    ],
+    "correctIndex": 0,
+    "explanation": "'Regret + gerund' = regret about past; 'regret + to-infinitive' = regret about forthcoming statement. Others misstate.",
+    "id": "B2-081",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "level": "B2",
+    "category": "grammar",
+    "type": "modal-verbs",
+    "difficulty": "medium",
+    "question": "Choose: 'He ___ be the new manager; everyone is congratulating him.'",
+    "options": [
+      "must",
+      "can't",
+      "might not",
+      "should not"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Must be' deduces from evidence. 'Can't' contradicts evidence.",
+    "id": "B2-082",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "level": "B2",
+    "category": "grammar",
+    "type": "conditionals",
+    "difficulty": "hard",
+    "question": "Complete: 'Had I known, I ___ you.'",
+    "options": [
+      "would tell",
+      "would have told",
+      "will tell",
+      "told"
+    ],
+    "correctIndex": 1,
+    "explanation": "Inverted third conditional: 'Had I known' + 'would have told'. 'Would tell' is second conditional.",
+    "id": "B2-083",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "level": "B2",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "hard",
+    "question": "Choose: 'The scientist's findings were ___ by peers.'",
+    "options": [
+      "scrutinized",
+      "ignored",
+      "fabricated",
+      "dismissed"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Scrutinized' means examined closely. Others imply rejection/falsification.",
+    "id": "B2-084",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "level": "B2",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "medium",
+    "question": "'To let sleeping dogs lie' means:",
+    "options": [
+      "To wake animals.",
+      " To avoid stirring trouble.",
+      " To be lazy.",
+      " To sleep late."
+    ],
+    "correctIndex": 1,
+    "explanation": "Idiom means don't provoke issues. Literal dog waking is not intended.",
+    "id": "B2-085",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "level": "B2",
+    "category": "grammar",
+    "type": "tense-identification",
+    "difficulty": "medium",
+    "question": "Identify: 'She was being interviewed when I arrived.'",
+    "options": [
+      "Past continuous passive",
+      "Past perfect",
+      "Present continuous",
+      "Past simple"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Was being interviewed' is past continuous passive. Others lack 'being' or tense.",
+    "id": "B2-086",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "level": "B2",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "hard",
+    "question": "Which is correct?",
+    "options": [
+      "Less people attended this year.",
+      "Fewer people attended this year.",
+      "Fewer water was used.",
+      "Less persons attended."
+    ],
+    "correctIndex": 1,
+    "explanation": "'Fewer' with countable 'people'. 'Less' with uncountable; 'persons' awkward.",
+    "id": "B2-087",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "level": "B2",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "medium",
+    "question": "Which sentence uses the third conditional correctly?",
+    "options": [
+      "If I had known the truth, I would have told you.",
+      "If I knew the truth, I would have told you.",
+      "If I had known the truth, I would tell you.",
+      "If I know the truth, I would have told you."
+    ],
+    "correctIndex": 0,
+    "explanation": "The third conditional describes an unreal past situation: 'If I had known the truth, I would have told you.' It pairs 'had + past participle' with 'would have + past participle'. The other options mix conditional forms.",
+    "id": "B2-088",
+    "difficultyParameter": 0.8,
+    "active": true
+  },
+  {
+    "level": "B2",
+    "category": "sentence-structure",
+    "type": "sentence-comparison",
+    "difficulty": "hard",
+    "question": "Main difference?",
+    "comparison": {
+      "sentenceA": "He suggested that she leave.",
+      "sentenceB": "He suggested that she left.",
+      "changedA": "leave",
+      "changedB": "left",
+      "focus": "Modal verbs"
+    },
+    "options": [
+      "A: subjunctive (recommendation); B: past statement.",
+      "Both past.",
+      "A present; B future.",
+      "A passive; B active."
+    ],
+    "correctIndex": 0,
+    "explanation": "'Suggest that + base verb' is subjunctive. 'Suggested that she left' reports past fact. Others misstate.",
+    "id": "B2-089",
+    "difficultyParameter": 1.15,
+    "active": true
+  },
+  {
+    "level": "B2",
+    "category": "grammar",
+    "type": "passive-voice",
+    "difficulty": "hard",
+    "question": "Choose: 'The bridge ___ by 2030.'",
+    "options": [
+      "will be completed",
+      "will complete",
+      "will have completed",
+      "is completed"
+    ],
+    "correctIndex": 0,
+    "explanation": "Future passive: 'will be completed'. 'Will complete' is active; 'will have completed' future perfect active.",
+    "id": "B2-090",
+    "difficultyParameter": 1.15,
+    "active": true
+  }
+]

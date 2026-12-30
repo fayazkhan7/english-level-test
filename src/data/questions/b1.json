@@ -1,0 +1,1678 @@
+[
+  {
+    "id": "B1-001",
+    "level": "B1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "easy",
+    "question": "Which word means 'to give someone a job or position'?",
+    "options": [
+      "employ",
+      "involve",
+      "enrol",
+      "enclose"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Employ' means to hire someone or give them a job. 'Involve' means to include someone in something, while 'enrol' means to register for a course, so neither fits the definition.",
+    "difficultyParameter": -0.55,
+    "active": true
+  },
+  {
+    "id": "B1-002",
+    "level": "B1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "easy",
+    "question": "In the sentence 'The committee decided to postpone the meeting until next week', what does 'postpone' mean?",
+    "options": [
+      "move to a later time",
+      "cancel completely",
+      "shorten",
+      "repeat"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Postpone' means to delay something to a later time. 'Cancel completely' is the opposite of postponing, and 'shorten' or 'repeat' do not describe moving an event later.",
+    "difficultyParameter": -0.55,
+    "active": true
+  },
+  {
+    "id": "B1-003",
+    "level": "B1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "easy",
+    "question": "In the sentence 'She was extremely tired after the long journey, so she fell asleep at once', which word is a synonym for 'extremely'?",
+    "options": [
+      "very",
+      "somewhat",
+      "rarely",
+      "perhaps"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Extremely' is an intensifier meaning very much or to a high degree. 'Somewhat' means only a little, while 'rarely' and 'perhaps' describe frequency or uncertainty, not intensity.",
+    "difficultyParameter": -0.55,
+    "active": true
+  },
+  {
+    "id": "B1-004",
+    "level": "B1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "medium",
+    "question": "In the sentence 'The company aims to reduce its costs without reducing quality', what does 'aims to' most likely mean?",
+    "options": [
+      "tries to",
+      "refuses to",
+      "has already done",
+      "avoids"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Aims to' expresses a goal or intention, so it means 'tries to'. 'Refuses to' and 'avoids' suggest the opposite of making an effort, and 'has already done' refers to a completed action.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-005",
+    "level": "B1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "easy",
+    "question": "In the sentence 'He is a reliable person; you can always count on him', what does 'count on' mean?",
+    "options": [
+      "depend on",
+      "worry about",
+      "ignore",
+      "borrow"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Count on' means to rely on someone or something. 'Worry about' and 'ignore' do not express trust, and 'borrow' involves taking something temporarily.",
+    "difficultyParameter": -0.55,
+    "active": true
+  },
+  {
+    "id": "B1-006",
+    "level": "B1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "medium",
+    "question": "In the sentence 'The weather forecast indicates that heavy rain is likely tomorrow', which word is closest in meaning to 'indicates'?",
+    "options": [
+      "suggests",
+      "hides",
+      "forbids",
+      "measures"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Indicates' means to show or point to something, often as a sign. 'Suggests' is the closest choice, while 'hides' means to conceal, 'forbids' means to prohibit, and 'measures' means to take a size or amount.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-007",
+    "level": "B1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "easy",
+    "question": "In the sentence 'Her explanation was so clear that everyone understood it', what does 'clear' mean?",
+    "options": [
+      "easy to understand",
+      "bright",
+      "empty",
+      "difficult"
+    ],
+    "correctIndex": 0,
+    "explanation": "Here 'clear' describes language that is easy to understand. 'Bright' can describe light or color, 'empty' means containing nothing, and 'difficult' is the opposite of clear in this context.",
+    "difficultyParameter": -0.55,
+    "active": true
+  },
+  {
+    "id": "B1-008",
+    "level": "B1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "medium",
+    "question": "In the sentence 'The novel was a huge success; it sold millions of copies', what does 'a huge success' mean?",
+    "options": [
+      "very successful",
+      "somewhat popular",
+      "a failure",
+      "a short story"
+    ],
+    "correctIndex": 0,
+    "explanation": "'A huge success' means something that is very successful or greatly admired. 'Somewhat popular' is much weaker, 'a failure' means the opposite, and 'a short story' is a different category of text.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-009",
+    "level": "B1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "easy",
+    "question": "In the sentence 'Please make sure that you do not overlook any important details', what does 'overlook' mean?",
+    "options": [
+      "miss",
+      "examine carefully",
+      "copy",
+      "remove"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Overlook' means to fail to notice or consider something. 'Examine carefully' is the opposite of missing a detail, while 'copy' and 'remove' describe different actions.",
+    "difficultyParameter": -0.55,
+    "active": true
+  },
+  {
+    "id": "B1-010",
+    "level": "B1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "easy",
+    "question": "In the sentence 'The instructions were vague, so many people did not know what to do', what does 'vague' mean?",
+    "options": [
+      "not clear",
+      "very detailed",
+      "official",
+      "dangerous"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Vague' means not clearly expressed or not specific. 'Very detailed' is almost the opposite, while 'official' and 'dangerous' do not describe the clarity of instructions.",
+    "difficultyParameter": -0.55,
+    "active": true
+  },
+  {
+    "id": "B1-011",
+    "level": "B1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "medium",
+    "question": "In the sentence 'She managed to finish the project before the deadline', what does 'managed to' mean?",
+    "options": [
+      "succeeded in",
+      "was unable to",
+      "tried and failed",
+      "decided not to"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Managed to' means succeeded in doing something, often after difficulty. 'Was unable to' and 'tried and failed' describe not succeeding, while 'decided not to' means someone chose not to act.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-012",
+    "level": "B1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "medium",
+    "question": "In the sentence 'The new policy will take effect from January', what does 'take effect' mean?",
+    "options": [
+      "begin to be applied",
+      "be cancelled",
+      "be discussed",
+      "be printed"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Take effect' means to start being officially applied or used. 'Be cancelled' means to be called off, 'be discussed' means to be talked about, and 'be printed' means to be produced on paper.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-013",
+    "level": "B1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "easy",
+    "question": "In the sentence 'His argument was convincing, so the audience agreed with him', what does 'convincing' mean?",
+    "options": [
+      "persuasive",
+      "boring",
+      "confusing",
+      "dishonest"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Convincing' means able to make someone believe or agree. 'Persuasive' is the closest synonym, while 'boring' and 'confusing' would likely prevent agreement, and 'dishonest' describes dishonesty rather than effectiveness.",
+    "difficultyParameter": -0.55,
+    "active": true
+  },
+  {
+    "id": "B1-014",
+    "level": "B1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "medium",
+    "question": "In the sentence 'The train was delayed because of technical problems', which word is a synonym for 'delayed'?",
+    "options": [
+      "postponed",
+      "cancelled",
+      "cleaned",
+      "moved forward"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Delayed' means made later or slower than planned. 'Postponed' is a close synonym for an event moved later, while 'cancelled' means called off, 'cleaned' means made clean, and 'moved forward' suggests earlier rather than later.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-015",
+    "level": "B1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "medium",
+    "question": "In the sentence 'She is very conscientious about her work and always checks details', what does 'conscientious' mean?",
+    "options": [
+      "careful and responsible",
+      "lazy and careless",
+      "loud and rude",
+      "wealthy and famous"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Conscientious' describes someone who is careful, hardworking, and attentive to duties. The other options describe opposite or unrelated personality traits, not careful responsibility.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-016",
+    "level": "B1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "medium",
+    "question": "In the sentence 'The children were fascinated by the spaceship exhibit', what does 'fascinated' mean?",
+    "options": [
+      "extremely interested",
+      "slightly bored",
+      "completely unaware",
+      "mildly tired"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Fascinated' means very strongly interested or attracted by something. 'Slightly bored' is the opposite, 'completely unaware' means not noticing, and 'mildly tired' describes energy rather than interest.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-017",
+    "level": "B1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "medium",
+    "question": "In the sentence 'We need to allocate more funds to the education budget', what does 'allocate' mean?",
+    "options": [
+      "distribute or assign",
+      "hide",
+      "waste",
+      "borrow"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Allocate' means to give or assign something for a particular purpose. 'Hide' means to keep something secret or out of sight, 'waste' means to use something badly, and 'borrow' means to use something temporarily and return it.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-018",
+    "level": "B1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "hard",
+    "question": "In the sentence 'His speech was so detailed that it took almost an hour', what does 'detailed' mean?",
+    "options": [
+      "containing many precise facts",
+      "very short and simple",
+      "emotionally strong",
+      "badly organized"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Detailed' means full of many specific or precise information. 'Very short and simple' is the opposite, 'emotionally strong' describes feeling rather than amount of information, and 'badly organized' refers to structure rather than detail.",
+    "difficultyParameter": 0.15,
+    "active": true
+  },
+  {
+    "id": "B1-019",
+    "level": "B1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "easy",
+    "question": "Which word means 'to make something better or improve it'?",
+    "options": [
+      "Enhance",
+      "Weaken",
+      "Delay",
+      "Remove"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Enhance' means to improve the quality or value of something. 'Weaken' is the opposite, while 'delay' and 'remove' describe different actions.",
+    "difficultyParameter": -0.55,
+    "active": true
+  },
+  {
+    "id": "B1-020",
+    "level": "B1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "medium",
+    "question": "If someone says 'I'm all ears', what do they mean?",
+    "options": [
+      "They are listening carefully",
+      "They are very tired",
+      "They have a headache",
+      "They want to leave"
+    ],
+    "correctIndex": 0,
+    "explanation": "'I'm all ears' is an idiom meaning you are listening attentively and want to hear what the speaker will say. It has nothing to do with physical ears or tiredness.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-021",
+    "level": "B1",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "medium",
+    "question": "Which sentence uses the present perfect correctly?",
+    "options": [
+      "I have known her for ten years.",
+      "I have known her since ten years.",
+      "I know her for ten years.",
+      "I am knowing her for ten years."
+    ],
+    "correctIndex": 0,
+    "explanation": "The present perfect 'have known' describes a state continuing from the past to now, and 'for ten years' gives the duration. 'Since' needs a starting point, and 'know' is not normally continuous.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-022",
+    "level": "B1",
+    "category": "grammar",
+    "type": "sentence-completion",
+    "difficulty": "medium",
+    "question": "Complete the sentence: 'The new library is ___ than the old one.'",
+    "options": [
+      "larger",
+      "large",
+      "largest",
+      "more large"
+    ],
+    "correctIndex": 0,
+    "explanation": "The comparative form of the short adjective 'large' is 'larger', followed by 'than'. 'Largest' is superlative, 'large' is the base form, and 'more large' is not standard.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-023",
+    "level": "B1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "medium",
+    "question": "Which word is closest in meaning to 'brief'?",
+    "options": [
+      "Short",
+      "Difficult",
+      "Boring",
+      "Loud"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Brief' means lasting a short time or using few words, so 'short' is the closest synonym. The other words describe difficulty, interest, or volume.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-024",
+    "level": "B1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "medium",
+    "question": "What does it mean when someone says 'The ball is in your court'?",
+    "options": [
+      "It is your turn to make a decision",
+      "The game has finished",
+      "You should leave the room",
+      "You have lost the argument"
+    ],
+    "correctIndex": 0,
+    "explanation": "The idiom 'the ball is in your court' means the next action or decision is your responsibility. It comes from tennis but is used figuratively in discussions.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-025",
+    "level": "B1",
+    "category": "grammar",
+    "type": "prepositions",
+    "difficulty": "medium",
+    "question": "Choose the correct preposition: 'She has been afraid ___ spiders since childhood.'",
+    "options": [
+      "of",
+      "from",
+      "with",
+      "about"
+    ],
+    "correctIndex": 0,
+    "explanation": "The adjective 'afraid' is followed by the preposition 'of': 'afraid of spiders'. Other prepositions do not form the standard collocation.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-026",
+    "level": "B1",
+    "category": "sentence-structure",
+    "type": "grammar-correction",
+    "difficulty": "medium",
+    "question": "Which sentence correctly uses the relative pronoun?",
+    "options": [
+      "The woman who lives next door is a doctor.",
+      "The woman which lives next door is a doctor.",
+      "The woman whom lives next door is a doctor.",
+      "The woman whose lives next door is a doctor."
+    ],
+    "correctIndex": 0,
+    "explanation": "For a person acting as the subject of the relative clause, use 'who': 'The woman who lives next door'. 'Which' is for things, 'whom' is for objects, and 'whose' shows possession.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-027",
+    "level": "B1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "medium",
+    "question": "If your friend says 'I see you've already finished the report', what is the most likely meaning?",
+    "options": [
+      "They have completed the report",
+      "They are about to start the report",
+      "They have lost the report",
+      "They dislike the report"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Already finished' means the task has been completed. The other options describe starting, losing, or disliking the report, none of which is suggested by the statement.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-028",
+    "level": "B1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "medium",
+    "question": "When a colleague says 'That's one way to do it' with a smile, what does this usually suggest?",
+    "options": [
+      "There may be other or better ways",
+      "The method is perfect",
+      "The colleague is angry",
+      "The task is impossible"
+    ],
+    "correctIndex": 0,
+    "explanation": "Saying 'that's one way' often implies there are alternatives, possibly better ones. The smile makes anger unlikely, and the statement does not claim the method is perfect or that the task is impossible.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-029",
+    "level": "B1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "easy",
+    "question": "If someone says, 'Break a leg,' before a performance, what are they likely doing?",
+    "options": [
+      "Giving good luck",
+      "Warning about danger",
+      "Asking for help",
+      "Making a formal complaint"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Break a leg' is a common idiom used to wish someone good luck before a performance. It is not a literal warning about danger, a request for help, or a complaint.",
+    "difficultyParameter": -0.55,
+    "active": true
+  },
+  {
+    "id": "B1-030",
+    "level": "B1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "medium",
+    "question": "If a customer says 'I'm not sure I understand', what is the best response?",
+    "options": [
+      "Could you tell me which part is unclear?",
+      "That's your problem",
+      "You should read faster",
+      "I'll ignore it"
+    ],
+    "correctIndex": 0,
+    "explanation": "The customer is asking for clarification, so a polite response should invite them to identify the unclear part. The other options are rude, unhelpful, or dismissive.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-031",
+    "level": "B1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "medium",
+    "question": "When she looks at the door, sighs, and says 'I suppose I'll do it myself', what does this suggest?",
+    "options": [
+      "She is reluctant but willing",
+      "She is happy to help",
+      "She has finished everything",
+      "She wants to leave immediately"
+    ],
+    "correctIndex": 0,
+    "explanation": "'I suppose' and the sigh suggest reluctance, while 'I'll do it myself' shows she is willing to do the task. The statement does not show happiness, completion of everything, or a desire to leave.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-032",
+    "level": "B1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "medium",
+    "question": "When a teacher says 'This is the third time you have been late this month', what is the teacher's attitude?",
+    "options": [
+      "Concerned and perhaps disapproving",
+      "Fully supportive",
+      "Indifferent",
+      "Joking and amused"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pointing out a repeated problem often shows concern and mild disapproval. There is no support, indifference, or humor indicated by the statement.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-033",
+    "level": "B1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "easy",
+    "question": "If he answered the email very quickly with a very short message, what can we infer?",
+    "options": [
+      "He probably replied briefly and promptly",
+      "He wrote a long essay",
+      "He ignored the email",
+      "He deleted the email"
+    ],
+    "correctIndex": 0,
+    "explanation": "A quick reply that is very short suggests a brief response rather than a long essay. Ignoring or deleting the email would not produce a reply at all.",
+    "difficultyParameter": -0.55,
+    "active": true
+  },
+  {
+    "id": "B1-034",
+    "level": "B1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "easy",
+    "question": "When the announcement says 'Please return to your seats', what is the speaker asking the audience to do?",
+    "options": [
+      "Stop moving and return to their seats",
+      "Leave the building immediately",
+      "Ask for a refund",
+      "Begin a new activity"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Return to your seats' asks people to go back to where they were sitting. It does not ask the audience to leave, request a refund, or start a new activity.",
+    "difficultyParameter": -0.55,
+    "active": true
+  },
+  {
+    "id": "B1-035",
+    "level": "B1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "easy",
+    "question": "If a friend says 'I'm feeling under the weather', what does this mean?",
+    "options": [
+      "They are slightly unwell",
+      "They are extremely rich",
+      "They are in a hurry",
+      "They are feeling very happy"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Under the weather' is an idiom meaning slightly ill or unwell. It does not mean rich, hurried, or happy.",
+    "difficultyParameter": -0.55,
+    "active": true
+  },
+  {
+    "id": "B1-036",
+    "level": "B1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "medium",
+    "question": "When a note reads 'Sorry, I can't make it tomorrow — rain check?', what does the person mean?",
+    "options": [
+      "They cannot attend now and hope to meet later",
+      "They are always late",
+      "They want to cancel forever",
+      "They are asking for money"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Rain check' is a way of saying yes to a future meeting when the current one is not possible. It does not mean the person is always late, wants to cancel permanently, or is asking for money.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-037",
+    "level": "B1",
+    "category": "sentence-structure",
+    "type": "sentence-comparison",
+    "difficulty": "medium",
+    "question": "What is the main difference between the two sentences in terms of tense?",
+    "options": [
+      "The first uses the present perfect to connect the past with the present, while the second uses the simple past for a finished action",
+      "The first uses the simple past, while the second uses the present perfect",
+      "The first describes an ongoing action, while the second describes a completed action",
+      "The first is a question, while the second is a statement"
+    ],
+    "correctIndex": 0,
+    "explanation": "The first sentence uses 'has visited', the present perfect, which can connect past experience to the present. The second uses 'visited', the simple past, for a finished action. The other options reverse the tenses or misdescribe both sentences.",
+    "comparison": {
+      "sentenceA": "She has visited the museum twice.",
+      "sentenceB": "She visited the museum twice.",
+      "changedA": "has visited",
+      "changedB": "visited",
+      "focus": "Tenses"
+    },
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-038",
+    "level": "B1",
+    "category": "sentence-structure",
+    "type": "sentence-comparison",
+    "difficulty": "medium",
+    "question": "What is the main difference between the two sentences in terms of modal meaning?",
+    "options": [
+      "The first expresses a strong obligation, while the second gives advice or a recommendation",
+      "The first gives advice, while the second expresses a strong obligation",
+      "The first is a past action, while the second is a future action",
+      "The first is a question, while the second is an instruction"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Must' expresses strong obligation or necessity, while 'should' gives advice or a recommendation. The other options misdescribe the meaning or the sentence type.",
+    "comparison": {
+      "sentenceA": "You must submit the form by Friday.",
+      "sentenceB": "You should submit the form by Friday.",
+      "changedA": "must submit",
+      "changedB": "should submit",
+      "focus": "Modal verbs"
+    },
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-039",
+    "level": "B1",
+    "category": "sentence-structure",
+    "type": "sentence-comparison",
+    "difficulty": "hard",
+    "question": "What is the main difference between the two sentences in terms of conditional form?",
+    "options": [
+      "The first describes an unreal past condition with a past result, while the second describes a hypothetical condition with a present or future result",
+      "The first describes a real present condition, while the second describes an unreal past condition",
+      "The first uses no conditional at all, while the second uses a conditional",
+      "The first is about the future, while the second is about the past"
+    ],
+    "correctIndex": 0,
+    "explanation": "The first uses 'had finished' with 'would have attended', forming a third conditional about an unreal past. The second uses 'finished' with 'would attend', forming a second conditional about a hypothetical present or future situation. The other options misstate the condition types or time references.",
+    "comparison": {
+      "sentenceA": "If she had finished the report, she would have attended the meeting.",
+      "sentenceB": "If she finished the report, she would attend the meeting.",
+      "changedA": "had finished",
+      "changedB": "finished",
+      "focus": "Conditionals"
+    },
+    "difficultyParameter": 0.15,
+    "active": true
+  },
+  {
+    "id": "B1-040",
+    "level": "B1",
+    "category": "sentence-structure",
+    "type": "sentence-comparison",
+    "difficulty": "medium",
+    "question": "What is the main difference between the two sentences in terms of voice?",
+    "options": [
+      "The first uses the passive voice, while the second uses the active voice with an unspecified or implied agent",
+      "The first uses the active voice, while the second uses the passive voice",
+      "The first is in the future, while the second is in the past",
+      "The first has no verb, while the second has a verb"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Was built' is a passive construction, so the focus is on the bridge rather than the builder. 'They built' is active and implies the agent 'they'. The other options confuse voice or tense.",
+    "comparison": {
+      "sentenceA": "The bridge was built in 1920.",
+      "sentenceB": "They built the bridge in 1920.",
+      "changedA": "was built",
+      "changedB": "built",
+      "focus": "Passive voice"
+    },
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-041",
+    "level": "B1",
+    "category": "sentence-structure",
+    "type": "sentence-comparison",
+    "difficulty": "medium",
+    "question": "What is the main difference between the two sentences in terms of article choice?",
+    "options": [
+      "The first refers to one of several doctors, while the second refers to a specific doctor already known to the reader",
+      "The first refers to a specific doctor, while the second refers to any doctor",
+      "The first uses no article, while the second uses an article",
+      "The first is plural, while the second is singular"
+    ],
+    "correctIndex": 0,
+    "explanation": "'A doctor' introduces one of many possible doctors, while 'the doctor' suggests a particular doctor already known to the reader. Both sentences contain articles, so option 3 is wrong, and both are singular.",
+    "comparison": {
+      "sentenceA": "She is a doctor.",
+      "sentenceB": "She is the doctor.",
+      "changedA": "a doctor",
+      "changedB": "the doctor",
+      "focus": "Articles"
+    },
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-042",
+    "level": "B1",
+    "category": "sentence-structure",
+    "type": "sentence-comparison",
+    "difficulty": "medium",
+    "question": "What is the main difference between the two sentences in terms of preposition meaning?",
+    "options": [
+      "The first shows a position below something, while the second shows a position on a surface",
+      "The first shows a position above something, while the second shows a position below it",
+      "The first expresses time, while the second expresses place",
+      "The first is passive, while the second is active"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Under' indicates a lower position beneath something, while 'on' indicates contact with a surface. Both phrases are about place, so the time option is incorrect, and neither sentence is passive.",
+    "comparison": {
+      "sentenceA": "The keys are under the table.",
+      "sentenceB": "The keys are on the table.",
+      "changedA": "under the table",
+      "changedB": "on the table",
+      "focus": "Prepositions"
+    },
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-043",
+    "level": "B1",
+    "category": "sentence-structure",
+    "type": "sentence-comparison",
+    "difficulty": "hard",
+    "question": "What is the main difference between the two sentences in terms of subject-verb agreement?",
+    "options": [
+      "The first agrees with the singular subject 'list', while the second incorrectly agrees with the nearer noun 'requirements'",
+      "The first agrees with the plural subject 'requirements', while the second agrees with 'list'",
+      "The first uses a plural verb, while the second uses a singular verb",
+      "The first is passive, while the second is active"
+    ],
+    "correctIndex": 0,
+    "explanation": "In 'The list of requirements is long', the head noun 'list' is singular, so 'is' agrees correctly. In the second, 'are' incorrectly agrees with 'requirements' instead of the main subject. The other options reverse the agreement or misidentify the verb forms.",
+    "comparison": {
+      "sentenceA": "The list of requirements is long.",
+      "sentenceB": "The list of requirements are long.",
+      "changedA": "is long",
+      "changedB": "are long",
+      "focus": "Subject-verb agreement"
+    },
+    "difficultyParameter": 0.15,
+    "active": true
+  },
+  {
+    "id": "B1-044",
+    "level": "B1",
+    "category": "sentence-structure",
+    "type": "sentence-comparison",
+    "difficulty": "medium",
+    "question": "What is the main difference between the two sentences in terms of reported speech?",
+    "options": [
+      "The first uses backshifted past tense for reported speech, while the second keeps the present tense for current speech",
+      "The first uses present tense, while the second uses past tense",
+      "The first is a direct quotation, while the second is indirect speech",
+      "The first asks a question, while the second makes a statement"
+    ],
+    "correctIndex": 0,
+    "explanation": "In reported speech after a past reporting verb, the tense often shifts back, so 'was tired' corresponds to original present 'am/is tired'. The second keeps the present because the reporting is current. Both are indirect statements, so the direct quotation option is incorrect.",
+    "comparison": {
+      "sentenceA": "He said that he was tired.",
+      "sentenceB": "He says that he is tired.",
+      "changedA": "was tired",
+      "changedB": "is tired",
+      "focus": "Reported speech"
+    },
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-045",
+    "level": "B1",
+    "category": "sentence-structure",
+    "type": "advanced-structures",
+    "difficulty": "medium",
+    "question": "Which sentence is a cleft sentence that emphasizes the subject?",
+    "options": [
+      "It was Maria who fixed the computer.",
+      "Maria fixed the computer yesterday.",
+      "The computer was fixed by Maria.",
+      "Maria has fixed the computer."
+    ],
+    "correctIndex": 0,
+    "explanation": "'It was Maria who...' is a cleft construction that puts emphasis on Maria. The other sentences are ordinary, passive, or perfect-tense sentences without that emphatic structure.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-046",
+    "level": "B1",
+    "category": "sentence-structure",
+    "type": "advanced-structures",
+    "difficulty": "medium",
+    "question": "What is the function of the participle clause in 'Having finished the report, she left early'?",
+    "options": [
+      "It shows an action that happened before the main action",
+      "It describes a future plan",
+      "It expresses a contrast",
+      "It is a relative clause"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Having finished' is a perfect participle clause that describes an action completed before the main clause 'she left early'. It is not a future plan, a contrast, or a relative clause.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-047",
+    "level": "B1",
+    "category": "sentence-structure",
+    "type": "advanced-structures",
+    "difficulty": "easy",
+    "question": "Which sentence uses inversion after a negative adverbial?",
+    "options": [
+      "Never have I seen such a beautiful sunset.",
+      "I have never seen such a beautiful sunset.",
+      "Such a beautiful sunset have I never seen.",
+      "Seen I never such a beautiful sunset."
+    ],
+    "correctIndex": 0,
+    "explanation": "After a negative adverbial like 'never' at the start, the auxiliary precedes the subject: 'Never have I seen...'. The other versions either keep normal order or use incorrect word order.",
+    "difficultyParameter": -0.55,
+    "active": true
+  },
+  {
+    "id": "B1-048",
+    "level": "B1",
+    "category": "sentence-structure",
+    "type": "advanced-structures",
+    "difficulty": "medium",
+    "question": "In 'It was not until 2010 that the museum opened,' what does the structure emphasize?",
+    "options": [
+      "The exact time when the museum opened",
+      "The reason the museum opened",
+      "The person who opened the museum",
+      "The cost of opening the museum"
+    ],
+    "correctIndex": 0,
+    "explanation": "The 'not until...that' structure emphasizes the specific time of the event. It does not provide a reason, identify a person, or mention cost.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-049",
+    "level": "B1",
+    "category": "sentence-structure",
+    "type": "advanced-structures",
+    "difficulty": "medium",
+    "question": "Which sentence uses a nominal clause as the subject?",
+    "options": [
+      "What she needs most is more time.",
+      "She needs more time than before.",
+      "More time is what she needs.",
+      "She has more time now."
+    ],
+    "correctIndex": 0,
+    "explanation": "'What she needs most' is a nominal clause acting as the subject of 'is more time'. The other sentences do not use a nominal clause as the subject.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-050",
+    "level": "B1",
+    "category": "sentence-structure",
+    "type": "advanced-structures",
+    "difficulty": "easy",
+    "question": "What does the comparative structure 'The more you practice, the more confident you will become' show?",
+    "options": [
+      "A direct relationship between practice and confidence",
+      "A contrast between practice and confidence",
+      "A cause for canceling practice",
+      "A past habit"
+    ],
+    "correctIndex": 0,
+    "explanation": "The structure shows that as one thing increases, the other also increases. It expresses a direct relationship, not a contrast, a reason to stop practicing, or a past habit.",
+    "difficultyParameter": -0.55,
+    "active": true
+  },
+  {
+    "id": "B1-051",
+    "level": "B1",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "easy",
+    "question": "Which sentence uses the correct present perfect continuous form?",
+    "options": [
+      "She have been working here since 2020.",
+      "She has been working here since 2020.",
+      "She have worked here since 2020.",
+      "She has working here since 2020."
+    ],
+    "correctIndex": 1,
+    "explanation": "With third-person singular 'she', the present perfect continuous requires 'has'. Option A and C use 'have' incorrectly, and D uses the base form 'working' after 'has' instead of the past participle 'been'.",
+    "difficultyParameter": -0.55,
+    "active": true
+  },
+  {
+    "id": "B1-052",
+    "level": "B1",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "easy",
+    "question": "Which sentence correctly uses 'its' and 'it's'?",
+    "options": [
+      "Its a beautiful day.",
+      "The dog wagged it's tail.",
+      "It's tail was wet.",
+      "Its tail was wet."
+    ],
+    "correctIndex": 3,
+    "explanation": "'Its' is the possessive form meaning 'belonging to it', while 'it's' means 'it is' or 'it has'. Only option D correctly uses the possessive 'its' before 'tail'.",
+    "difficultyParameter": -0.55,
+    "active": true
+  },
+  {
+    "id": "B1-053",
+    "level": "B1",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "hard",
+    "question": "Which sentence correctly follows 'look forward to'?",
+    "options": [
+      "I look forward to see you.",
+      "I look forward to seeing you.",
+      "I look forward to saw you.",
+      "I look forward for seeing you."
+    ],
+    "correctIndex": 1,
+    "explanation": "After 'look forward to', the preposition 'to' is followed by a gerund, so 'seeing' is correct. Options A and C use the base or past form of the verb, and D uses the wrong preposition.",
+    "difficultyParameter": 0.15,
+    "active": true
+  },
+  {
+    "id": "B1-054",
+    "level": "B1",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "medium",
+    "question": "Which sentence uses the correct past tense?",
+    "options": [
+      "I have saw him yesterday.",
+      "I saw him yesterday.",
+      "I have seen him yesterday.",
+      "I had saw him yesterday."
+    ],
+    "correctIndex": 1,
+    "explanation": "With a specific past time marker like 'yesterday', the simple past 'saw' is normally used. 'Have saw' is ungrammatical, 'have seen' with 'yesterday' is often awkward, and 'had saw' uses the wrong past participle.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-055",
+    "level": "B1",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "easy",
+    "question": "Which sentence is grammatically correct?",
+    "options": [
+      "He don't like coffee.",
+      "He doesn't likes coffee.",
+      "He doesn't like coffee.",
+      "He not like coffee."
+    ],
+    "correctIndex": 2,
+    "explanation": "For third-person singular negative statements, use 'doesn't' plus the base verb 'like'. Option A uses 'don't' with 'he', B uses 'likes' after 'doesn't', and D lacks the auxiliary.",
+    "difficultyParameter": -0.55,
+    "active": true
+  },
+  {
+    "id": "B1-056",
+    "level": "B1",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "medium",
+    "question": "Which sentence is correct?",
+    "options": [
+      "There is many reasons for this.",
+      "There are many reasons for this.",
+      "There are many reason for this.",
+      "There is many reason for this."
+    ],
+    "correctIndex": 1,
+    "explanation": "The plural noun 'reasons' requires the plural verb 'are'. Option A and D use 'is' with a plural complement, and C uses the singular noun 'reason' after 'many'.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-057",
+    "level": "B1",
+    "category": "grammar",
+    "type": "fill-in-the-blank",
+    "difficulty": "hard",
+    "question": "By the time we arrived, the film ___.",
+    "options": [
+      "had started",
+      "started",
+      "has started",
+      "starts"
+    ],
+    "correctIndex": 0,
+    "explanation": "The past perfect 'had started' shows that the film started before we arrived. The simple past 'started' does not make the earlier order clear, and the present perfect or present simple do not fit the finished past context.",
+    "difficultyParameter": 0.15,
+    "active": true
+  },
+  {
+    "id": "B1-058",
+    "level": "B1",
+    "category": "grammar",
+    "type": "fill-in-the-blank",
+    "difficulty": "easy",
+    "question": "She usually ___ to work by bus, but today she is driving.",
+    "options": [
+      "goes",
+      "go",
+      "going",
+      "went"
+    ],
+    "correctIndex": 0,
+    "explanation": "The adverb 'usually' and the present context call for the present simple, which takes 'goes' with third-person singular 'she'. 'Go' lacks the -s ending, 'going' needs a helper, and 'went' is past simple.",
+    "difficultyParameter": -0.55,
+    "active": true
+  },
+  {
+    "id": "B1-059",
+    "level": "B1",
+    "category": "grammar",
+    "type": "fill-in-the-blank",
+    "difficulty": "hard",
+    "question": "If you ___ harder, you would pass the exam.",
+    "options": [
+      "studied",
+      "study",
+      "will study",
+      "would study"
+    ],
+    "correctIndex": 0,
+    "explanation": "This is a second conditional, so the if-clause uses the past simple 'studied' and the main clause uses 'would pass'. 'Study' would make the sentence inconsistent, while 'will study' and 'would study' do not fit the hypothetical pattern.",
+    "difficultyParameter": 0.15,
+    "active": true
+  },
+  {
+    "id": "B1-060",
+    "level": "B1",
+    "category": "grammar",
+    "type": "sentence-completion",
+    "difficulty": "medium",
+    "question": "By next year, she ___ her degree.",
+    "options": [
+      "will have completed",
+      "completes",
+      "completed",
+      "is completing"
+    ],
+    "correctIndex": 0,
+    "explanation": "The future perfect 'will have completed' describes an action that will be finished before a specific future time, 'by next year'. The other options do not express completion before a future deadline.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-061",
+    "level": "B1",
+    "category": "grammar",
+    "type": "sentence-completion",
+    "difficulty": "hard",
+    "question": "If I had known about the traffic, I ___ left earlier.",
+    "options": [
+      "would have",
+      "will",
+      "would",
+      "had"
+    ],
+    "correctIndex": 0,
+    "explanation": "This third conditional uses 'If I had known' with 'would have left' in the main clause. 'Would' alone would not include the past result, 'will' is wrong for an unreal past, and 'had' does not complete the conditional result correctly.",
+    "difficultyParameter": 0.15,
+    "active": true
+  },
+  {
+    "id": "B1-062",
+    "level": "B1",
+    "category": "grammar",
+    "type": "fill-in-the-blank",
+    "difficulty": "medium",
+    "question": "The keys ___ on the desk yesterday.",
+    "options": [
+      "were",
+      "was",
+      "are",
+      "be"
+    ],
+    "correctIndex": 0,
+    "explanation": "The plural subject 'keys' takes the past plural verb 'were'. 'Was' is singular, 'are' is present, and 'be' does not fit the past tense with this subject.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-063",
+    "level": "B1",
+    "category": "grammar",
+    "type": "tense-identification",
+    "difficulty": "easy",
+    "question": "What tense is used in 'I have finished my homework'?",
+    "options": [
+      "Present perfect",
+      "Past simple",
+      "Present continuous",
+      "Future simple"
+    ],
+    "correctIndex": 0,
+    "explanation": "The auxiliary 'have' plus the past participle 'finished' forms the present perfect. It connects a past action with the present, unlike the simple past, present continuous, or future simple.",
+    "difficultyParameter": -0.55,
+    "active": true
+  },
+  {
+    "id": "B1-064",
+    "level": "B1",
+    "category": "grammar",
+    "type": "tense-identification",
+    "difficulty": "medium",
+    "question": "What tense is used in 'They were playing football when it started to rain'?",
+    "options": [
+      "Past continuous",
+      "Past simple",
+      "Present perfect continuous",
+      "Future continuous"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Were playing' is the past continuous, describing an ongoing action in the past. The simple past 'started' marks a shorter event that interrupted it, but the main action is past continuous.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-065",
+    "level": "B1",
+    "category": "grammar",
+    "type": "tense-identification",
+    "difficulty": "hard",
+    "question": "What tense is used in 'She will have left by the time you arrive'?",
+    "options": [
+      "Future perfect",
+      "Present perfect",
+      "Future continuous",
+      "Past perfect"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Will have left' is the future perfect, showing an action completed before a future point. It is not the present perfect, future continuous, or past perfect, which refer to different time relationships.",
+    "difficultyParameter": 0.15,
+    "active": true
+  },
+  {
+    "id": "B1-066",
+    "level": "B1",
+    "category": "grammar",
+    "type": "tense-identification",
+    "difficulty": "easy",
+    "question": "What tense is used in 'We usually take the train to work'?",
+    "options": [
+      "Present simple",
+      "Present continuous",
+      "Past simple",
+      "Present perfect"
+    ],
+    "correctIndex": 0,
+    "explanation": "The adverb 'usually' and the simple form 'take' indicate the present simple for habitual actions. The present continuous would emphasize an action in progress, and the past or perfect tenses do not fit a routine.",
+    "difficultyParameter": -0.55,
+    "active": true
+  },
+  {
+    "id": "B1-067",
+    "level": "B1",
+    "category": "grammar",
+    "type": "tense-identification",
+    "difficulty": "hard",
+    "question": "What tense is used in 'I had never seen such a beautiful view before'?",
+    "options": [
+      "Past perfect",
+      "Past simple",
+      "Present perfect",
+      "Future perfect"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Had seen' is the past perfect, describing an experience before another past point. The present perfect uses 'have', and the future or simple past options do not match the auxiliary 'had'.",
+    "difficultyParameter": 0.15,
+    "active": true
+  },
+  {
+    "id": "B1-068",
+    "level": "B1",
+    "category": "grammar",
+    "type": "tense-identification",
+    "difficulty": "hard",
+    "question": "What tense is used in 'The book is being read by many students'?",
+    "options": [
+      "Present continuous passive",
+      "Present simple passive",
+      "Past continuous passive",
+      "Future passive"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Is being read' combines the present continuous with the passive, showing an action happening around now. The present simple passive would be 'is read', and the past or future forms do not match 'is being'.",
+    "difficultyParameter": 0.15,
+    "active": true
+  },
+  {
+    "id": "B1-069",
+    "level": "B1",
+    "category": "grammar",
+    "type": "prepositions",
+    "difficulty": "medium",
+    "question": "She is good ___ math.",
+    "options": [
+      "at",
+      "on",
+      "in",
+      "for"
+    ],
+    "correctIndex": 0,
+    "explanation": "The common collocation is 'good at' a subject or skill. 'Good on', 'good in', and 'good for' are not used with this meaning in standard English.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-070",
+    "level": "B1",
+    "category": "grammar",
+    "type": "prepositions",
+    "difficulty": "medium",
+    "question": "I've been waiting ___ two hours.",
+    "options": [
+      "for",
+      "since",
+      "ago",
+      "during"
+    ],
+    "correctIndex": 0,
+    "explanation": "Use 'for' with a length of time, such as 'two hours'. 'Since' needs a starting point, 'ago' refers to a time before now in a simple past structure, and 'during' needs a noun event.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-071",
+    "level": "B1",
+    "category": "grammar",
+    "type": "prepositions",
+    "difficulty": "medium",
+    "question": "He arrived ___ London on Monday.",
+    "options": [
+      "in",
+      "at",
+      "on",
+      "to"
+    ],
+    "correctIndex": 0,
+    "explanation": "Use 'in' with most cities and countries for arrival, as in 'arrived in London'. 'At' is more typical for points, 'on' is not used for cities, and 'arrived to' is not standard here.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-072",
+    "level": "B1",
+    "category": "grammar",
+    "type": "prepositions",
+    "difficulty": "medium",
+    "question": "The meeting is ___ Friday.",
+    "options": [
+      "on",
+      "in",
+      "at",
+      "by"
+    ],
+    "correctIndex": 0,
+    "explanation": "Days of the week usually take 'on': 'on Friday'. 'In' is used for months, years, and longer periods, 'at' for clock times, and 'by' indicates a deadline.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-073",
+    "level": "B1",
+    "category": "grammar",
+    "type": "articles",
+    "difficulty": "medium",
+    "question": "She is ___ engineer.",
+    "options": [
+      "an",
+      "a",
+      "the",
+      "one"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Engineer' begins with a vowel sound, so it takes 'an'. 'A' is used before consonant sounds, and 'the' would imply a specific engineer already known to the reader.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-074",
+    "level": "B1",
+    "category": "grammar",
+    "type": "articles",
+    "difficulty": "medium",
+    "question": "___ sun rises in the east.",
+    "options": [
+      "The",
+      "A",
+      "An",
+      "no article"
+    ],
+    "correctIndex": 0,
+    "explanation": "Unique or naturally familiar objects usually take 'the', as with 'the sun'. 'A' and 'an' are for countable nouns mentioned for the first time, and no article is not used this way.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-075",
+    "level": "B1",
+    "category": "grammar",
+    "type": "articles",
+    "difficulty": "easy",
+    "question": "I bought ___ old car last year.",
+    "options": [
+      "an",
+      "a",
+      "the",
+      "no article"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Old' begins with a vowel sound, so the article is 'an'. 'A' would be used before a consonant sound, and 'the' would refer to a specific car already known.",
+    "difficultyParameter": -0.55,
+    "active": true
+  },
+  {
+    "id": "B1-076",
+    "level": "B1",
+    "category": "grammar",
+    "type": "articles",
+    "difficulty": "hard",
+    "question": "He is ___ honest man.",
+    "options": [
+      "an",
+      "a",
+      "the",
+      "any"
+    ],
+    "correctIndex": 0,
+    "explanation": "The 'h' in 'honest' is silent, so the word begins with a vowel sound and takes 'an'. 'A' would be used before a pronounced consonant sound, and the other options do not fit the indefinite description.",
+    "difficultyParameter": 0.15,
+    "active": true
+  },
+  {
+    "id": "B1-077",
+    "level": "B1",
+    "category": "grammar",
+    "type": "modal-verbs",
+    "difficulty": "medium",
+    "question": "You ___ wear a helmet in the lab; it is required by law.",
+    "options": [
+      "must",
+      "should",
+      "may",
+      "could"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Must' expresses strong obligation, which matches the legal requirement. 'Should' gives advice, while 'may' and 'could' suggest possibility or permission rather than necessity.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-078",
+    "level": "B1",
+    "category": "grammar",
+    "type": "modal-verbs",
+    "difficulty": "easy",
+    "question": "It ___ rain later, so take an umbrella.",
+    "options": [
+      "may",
+      "must",
+      "can",
+      "should"
+    ],
+    "correctIndex": 0,
+    "explanation": "'May' expresses a possible future event, which fits the uncertainty about rain. 'Must' suggests certainty, 'can' can indicate ability or possibility but is less natural here, and 'should' gives advice rather than possibility.",
+    "difficultyParameter": -0.55,
+    "active": true
+  },
+  {
+    "id": "B1-079",
+    "level": "B1",
+    "category": "grammar",
+    "type": "modal-verbs",
+    "difficulty": "medium",
+    "question": "You ___ smoke here; it's forbidden.",
+    "options": [
+      "mustn't",
+      "don't have to",
+      "can",
+      "might"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Mustn't' expresses prohibition, which matches 'it's forbidden'. 'Don't have to' means there is no obligation, 'can' may allow something, and 'might' expresses possibility.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-080",
+    "level": "B1",
+    "category": "grammar",
+    "type": "modal-verbs",
+    "difficulty": "hard",
+    "question": "I ___ finish the report by Friday, but I might need help.",
+    "options": [
+      "might",
+      "must",
+      "shall",
+      "need"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Might' expresses uncertainty about future ability or possibility, which fits the contrast with needing help. 'Must' suggests certainty or strong obligation, 'shall' is less natural here, and 'need' is not a modal in this structure.",
+    "difficultyParameter": 0.15,
+    "active": true
+  },
+  {
+    "id": "B1-081",
+    "level": "B1",
+    "category": "grammar",
+    "type": "conditionals",
+    "difficulty": "easy",
+    "question": "If it ___ tomorrow, we will cancel the picnic.",
+    "options": [
+      "rains",
+      "rained",
+      "will rain",
+      "would rain"
+    ],
+    "correctIndex": 0,
+    "explanation": "The first conditional uses the present simple in the if-clause and 'will' in the main clause. 'Rained' would suggest an unreal or past condition, while 'will rain' and 'would rain' do not fit the standard first-conditional pattern.",
+    "difficultyParameter": -0.55,
+    "active": true
+  },
+  {
+    "id": "B1-082",
+    "level": "B1",
+    "category": "grammar",
+    "type": "conditionals",
+    "difficulty": "medium",
+    "question": "If I ___ more time, I would learn the guitar.",
+    "options": [
+      "had",
+      "have",
+      "will have",
+      "would have"
+    ],
+    "correctIndex": 0,
+    "explanation": "The second conditional uses the past simple 'had' in the if-clause with 'would learn' in the main clause. 'Have' is present, 'will have' is future, and 'would have' does not fit the hypothetical present pattern.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-083",
+    "level": "B1",
+    "category": "grammar",
+    "type": "conditionals",
+    "difficulty": "hard",
+    "question": "If she ___ the key, she would have entered the house.",
+    "options": [
+      "had found",
+      "found",
+      "has found",
+      "finds"
+    ],
+    "correctIndex": 0,
+    "explanation": "This third conditional uses 'had found' in the if-clause with 'would have entered' in the main clause. The other options do not form the past unreal conditional pattern.",
+    "difficultyParameter": 0.15,
+    "active": true
+  },
+  {
+    "id": "B1-084",
+    "level": "B1",
+    "category": "grammar",
+    "type": "conditionals",
+    "difficulty": "medium",
+    "question": "Unless you hurry, we ___ miss the train.",
+    "options": [
+      "will",
+      "would",
+      "would have",
+      "had"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Unless' means 'if not', so this first conditional uses 'will' in the main clause for a real future result. 'Would' would suggest an unreal condition, and the other options do not fit the future result.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-085",
+    "level": "B1",
+    "category": "grammar",
+    "type": "passive-voice",
+    "difficulty": "medium",
+    "question": "The letter ___ by Sarah yesterday.",
+    "options": [
+      "was written",
+      "wrote",
+      "is written",
+      "has written"
+    ],
+    "correctIndex": 0,
+    "explanation": "The past passive 'was written' matches the singular 'letter' and the past time 'yesterday'. 'Wrote' is active, 'is written' is present passive, and 'has written' is active present perfect.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-086",
+    "level": "B1",
+    "category": "grammar",
+    "type": "passive-voice",
+    "difficulty": "easy",
+    "question": "English ___ in many countries.",
+    "options": [
+      "is spoken",
+      "speaks",
+      "is speaking",
+      "spoke"
+    ],
+    "correctIndex": 0,
+    "explanation": "The present passive 'is spoken' describes a general fact. 'Speaks' is active, 'is speaking' is present continuous passive, and 'spoke' is past active.",
+    "difficultyParameter": -0.55,
+    "active": true
+  },
+  {
+    "id": "B1-087",
+    "level": "B1",
+    "category": "grammar",
+    "type": "passive-voice",
+    "difficulty": "medium",
+    "question": "The windows ___ by the wind last night.",
+    "options": [
+      "were broken",
+      "broke",
+      "have broken",
+      "are broken"
+    ],
+    "correctIndex": 0,
+    "explanation": "The past passive 'were broken' matches the plural 'windows' and the past time 'last night'. 'Broke' is active past, 'have broken' is present perfect active, and 'are broken' is present passive.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-088",
+    "level": "B1",
+    "category": "grammar",
+    "type": "passive-voice",
+    "difficulty": "hard",
+    "question": "The new bridge ___ next year.",
+    "options": [
+      "will be built",
+      "is built",
+      "was built",
+      "has built"
+    ],
+    "correctIndex": 0,
+    "explanation": "The future passive 'will be built' matches the future time 'next year'. 'Is built' is present passive, 'was built' is past passive, and 'has built' is active present perfect.",
+    "difficultyParameter": 0.15,
+    "active": true
+  },
+  {
+    "id": "B1-089",
+    "level": "B1",
+    "category": "grammar",
+    "type": "reported-speech",
+    "difficulty": "medium",
+    "question": "Which option correctly reports the statement 'I am tired' after 'She said'?",
+    "options": [
+      "She said she was tired.",
+      "She said she is tired.",
+      "She said she were tired.",
+      "She said she has tired."
+    ],
+    "correctIndex": 0,
+    "explanation": "In reported speech after a past reporting verb, the present tense 'am' usually shifts back to 'was'. Option B keeps the present tense, C uses the incorrect plural form 'were' with 'she', and D uses the wrong verb form.",
+    "difficultyParameter": -0.2,
+    "active": true
+  },
+  {
+    "id": "B1-090",
+    "level": "B1",
+    "category": "grammar",
+    "type": "reported-speech",
+    "difficulty": "hard",
+    "question": "Which option correctly reports the question 'Have you finished the report' after 'He asked me'?",
+    "options": [
+      "He asked me if I had finished the report.",
+      "He asked me if I have finished the report.",
+      "He asked me that I had finished the report.",
+      "He asked me if I finished the report."
+    ],
+    "correctIndex": 0,
+    "explanation": "A reported question uses 'asked' plus 'if' or 'whether', and the present perfect 'have finished' shifts back to 'had finished'. Option B keeps the present perfect, C uses 'that' incorrectly for a question, and D uses the simple past without the required backshift.",
+    "difficultyParameter": 0.15,
+    "active": true
+  }
+]

@@ -1,0 +1,159 @@
+@font-face {
+  font-family: 'Inter Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url('../assets/fonts/inter-latin-wght-normal.woff2') format('woff2');
+}
+
+/*
+ * Theme 1 — Daylight (default)
+ * Warm paper surfaces, deep ink text, classic blue accent.
+ */
+:root {
+  color-scheme: light;
+
+  /* Color tokens: Daylight */
+  --color-bg: #f7f5f0;
+  --color-surface: #ffffff;
+  --color-surface-muted: #efede6;
+  --color-text: #151a22;
+  --color-text-soft: #39424f;
+  --color-text-muted: #5b6675;
+  --color-border: #ddd8cd;
+  --color-border-strong: #bfb8a9;
+  --color-accent: #0a58ca;
+  --color-accent-hover: #0846a6;
+  --color-accent-soft: #e8f0fc;
+  --color-on-accent: #ffffff;
+  --color-accent-contrast: #0a58ca;
+  --color-success: #0f766e;
+  --color-success-bg: #e3f3ef;
+  --color-success-text: #0a5a54;
+  --color-warning: #b45309;
+  --color-warning-bg: #fbf0dc;
+  --color-warning-text: #7a3a05;
+  --color-danger: #b91c1c;
+  --color-danger-bg: #fbe9e7;
+  --color-danger-text: #8a1414;
+  --color-focus: #0a58ca;
+  --color-bg-glow-1: rgba(10, 88, 202, 0.12);
+  --color-bg-glow-2: rgba(180, 83, 9, 0.1);
+  --color-header-glass: rgba(255, 255, 255, 0.86);
+
+  /* CEFR level colors */
+  --level-a1: #0369a1;
+  --level-a2: #0f766e;
+  --level-b1: #a64b08;
+  --level-b2: #b23a0b;
+  --level-c1: #6d28d9;
+  --level-c2: #b91c1c;
+
+  /* Chart colors */
+  --chart-1: #0f766e;
+  --chart-2: #b45309;
+  --chart-3: #0a58ca;
+  --chart-4: #6d28d9;
+  --chart-5: #9d174d;
+
+  /* Spacing scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
+
+  /* Type scale */
+  --text-13: 13px;
+  --text-14: 14px;
+  --text-16: 16px;
+  --text-20: 20px;
+  --text-24: 24px;
+  --text-32: 32px;
+  --text-48: 48px;
+  --leading-tight: 1.15;
+  --leading-snug: 1.35;
+  --leading-body: 1.6;
+
+  /* Radius and elevation */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+  --shadow-raised: 0 1px 2px rgba(21, 26, 34, 0.06), 0 4px 12px rgba(21, 26, 34, 0.05);
+  --shadow-hover: 0 10px 28px rgba(21, 26, 34, 0.12);
+  --shadow-overlay: 0 24px 64px rgba(21, 26, 34, 0.22);
+
+  /* Layout */
+  --container: 1160px;
+  --header-height: 64px;
+
+  /* Motion */
+  --dur-fast: 120ms;
+  --dur-base: 180ms;
+  --dur-slow: 280ms;
+  --dur-page: 420ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.5, 0, 0.75, 0);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* Typography */
+  --font-sans: 'Inter Variable', Inter, system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+/*
+ * Theme 2 — Midnight
+ * Deep navy/indigo surfaces with violet and teal accents.
+ * Applied when <html data-theme="midnight"> is set by ThemeProvider.
+ */
+:root[data-theme='midnight'] {
+  color-scheme: dark;
+
+  --color-bg: #080b1a;
+  --color-surface: #11162e;
+  --color-surface-muted: #1a2140;
+  --color-text: #f4f2ff;
+  --color-text-soft: #cfcbf0;
+  --color-text-muted: #9a97c4;
+  --color-border: #2b3160;
+  --color-border-strong: #434b83;
+  --color-accent: #a78bfa;
+  --color-accent-hover: #c4b5fd;
+  --color-accent-soft: #241c4d;
+  --color-on-accent: #0c0a1f;
+  --color-accent-contrast: #c4b5fd;
+  --color-success: #5eead4;
+  --color-success-bg: #0e2a2a;
+  --color-success-text: #99f6e4;
+  --color-warning: #fbbf24;
+  --color-warning-bg: #2d2210;
+  --color-warning-text: #fde68a;
+  --color-danger: #fb7185;
+  --color-danger-bg: #321724;
+  --color-danger-text: #fecdd3;
+  --color-focus: #c4b5fd;
+  --color-bg-glow-1: rgba(167, 139, 250, 0.22);
+  --color-bg-glow-2: rgba(45, 212, 191, 0.14);
+  --color-header-glass: rgba(17, 22, 46, 0.82);
+
+  --level-a1: #38bdf8;
+  --level-a2: #2dd4bf;
+  --level-b1: #fbbf24;
+  --level-b2: #fb923c;
+  --level-c1: #c4b5fd;
+  --level-c2: #fb7185;
+
+  --chart-1: #2dd4bf;
+  --chart-2: #fbbf24;
+  --chart-3: #38bdf8;
+  --chart-4: #c4b5fd;
+  --chart-5: #f472b6;
+
+  --shadow-raised: 0 1px 2px rgba(0, 0, 0, 0.45), 0 6px 18px rgba(0, 0, 0, 0.35);
+  --shadow-hover: 0 14px 36px rgba(0, 0, 0, 0.48), 0 0 0 1px rgba(167, 139, 250, 0.12);
+  --shadow-overlay: 0 24px 64px rgba(0, 0, 0, 0.6);
+}

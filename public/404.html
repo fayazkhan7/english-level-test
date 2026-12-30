@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lingua — Redirecting</title>
+    <script>
+      (function () {
+        var knownRoutes = ['test', 'results', 'recommendations', 'cefr', 'ielts', 'settings', 'about', 'exam', 'history'];
+        var path = window.location.pathname || '/';
+        var segments = path.split('/').filter(Boolean);
+        var isRootDeployment = segments.length === 0 || knownRoutes.indexOf(segments[0]) !== -1;
+        // GitHub Pages project sites live under /<repository>/. Preserve the
+        // route after that prefix and let index.html restore it before React boots.
+        var base = isRootDeployment ? '/' : '/' + segments[0] + '/';
+        var rest = isRootDeployment
+          ? path
+          : (segments.length > 1 ? '/' + segments.slice(1).join('/') : '/');
+        var target = base + '?redirect=' + encodeURIComponent(rest + window.location.search + window.location.hash);
+        window.location.replace(target);
+      })();
+    </script>
+  </head>
+  <body>
+    <p>Redirecting to Lingua… <a href="./">Continue</a></p>
+  </body>
+</html>

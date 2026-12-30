@@ -1,0 +1,1692 @@
+[
+  {
+    "id": "A1-001",
+    "level": "A1",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "easy",
+    "question": "Which sentence is grammatically correct?",
+    "options": [
+      "She go to school every day.",
+      "She goes to school every day.",
+      "She going to school every day.",
+      "She gone to school every day."
+    ],
+    "correctIndex": 1,
+    "explanation": "Third-person singular subjects take 'goes' in the simple present. 'Go', 'going', and 'gone' do not agree with 'she'.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-002",
+    "level": "A1",
+    "category": "grammar",
+    "type": "tense-identification",
+    "difficulty": "easy",
+    "question": "Identify the tense: 'I am eating an apple.'",
+    "options": [
+      "Simple present",
+      "Present continuous",
+      "Past simple",
+      "Present perfect"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Am eating' is present continuous, showing an action happening now. Simple present would be 'I eat'.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-003",
+    "level": "A1",
+    "category": "grammar",
+    "type": "fill-in-the-blank",
+    "difficulty": "easy",
+    "question": "Fill in the blank: 'They ___ playing football now.'",
+    "options": [
+      "is",
+      "are",
+      "was",
+      "be"
+    ],
+    "correctIndex": 1,
+    "explanation": "'They' is plural, so 'are' is correct. 'Is' and 'was' are singular; 'be' is the base form.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-004",
+    "level": "A1",
+    "category": "grammar",
+    "type": "articles",
+    "difficulty": "easy",
+    "question": "Choose the correct article: 'I have ___ apple.'",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Apple' starts with a vowel sound, so 'an' is used. 'A' is for consonant sounds.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-005",
+    "level": "A1",
+    "category": "grammar",
+    "type": "prepositions",
+    "difficulty": "easy",
+    "question": "Choose the correct preposition: 'The book is ___ the table.'",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "under"
+    ],
+    "correctIndex": 1,
+    "explanation": "'On' indicates a surface. 'In' is for containers; 'at' for points; 'under' is not the described position.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-006",
+    "level": "A1",
+    "category": "grammar",
+    "type": "modal-verbs",
+    "difficulty": "easy",
+    "question": "Choose the best modal: 'You ___ wear a seatbelt in the car.'",
+    "options": [
+      "can",
+      "must",
+      "might",
+      "could"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Must' expresses obligation or necessity. 'Can', 'might', and 'could' express ability or possibility, not obligation.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-007",
+    "level": "A1",
+    "category": "grammar",
+    "type": "sentence-completion",
+    "difficulty": "easy",
+    "question": "Complete: 'If it rains, we ___ stay home.'",
+    "options": [
+      "will",
+      "would",
+      "had",
+      "should"
+    ],
+    "correctIndex": 0,
+    "explanation": "First conditional uses 'will' in the result clause for a likely future outcome. 'Would' is for unreal conditions.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-008",
+    "level": "A1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "easy",
+    "question": "Choose the word that means the opposite of 'hot':",
+    "options": [
+      "warm",
+      "cold",
+      "cool",
+      "heat"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Cold' is the direct opposite of 'hot'. 'Warm' and 'cool' are related but not opposites.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-009",
+    "level": "A1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "easy",
+    "question": "What does 'breakfast' mean?",
+    "options": [
+      "The last meal of the day",
+      "The first meal of the day",
+      "A snack at night",
+      "A drink only"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Breakfast' is the first meal eaten in the morning. The other options describe different meals or times.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-010",
+    "level": "A1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "easy",
+    "question": "What is the opposite of 'old'?",
+    "options": [
+      "New",
+      "Big",
+      "Slow",
+      "Cold"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Old' means having existed for a long time, so its opposite is 'new'. 'Big', 'slow', and 'cold' describe size, speed, and temperature.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-011",
+    "level": "A1",
+    "category": "sentence-structure",
+    "type": "sentence-comparison",
+    "difficulty": "medium",
+    "question": "What is the main difference between the two sentences?",
+    "comparison": {
+      "sentenceA": "I play tennis every Sunday.",
+      "sentenceB": "I played tennis last Sunday.",
+      "changedA": "play",
+      "changedB": "played",
+      "focus": "Tenses"
+    },
+    "options": [
+      "Sentence A is simple present; Sentence B is simple past.",
+      "Sentence A is future; Sentence B is present.",
+      "Sentence A is passive; Sentence B is active.",
+      "Both are past tense."
+    ],
+    "correctIndex": 0,
+    "explanation": "'Play' indicates a habitual present action; 'played' indicates a completed past action. 'Both are past tense' ignores the present form.",
+    "difficultyParameter": -2.2,
+    "active": true
+  },
+  {
+    "id": "A1-012",
+    "level": "A1",
+    "category": "grammar",
+    "type": "passive-voice",
+    "difficulty": "medium",
+    "question": "Which sentence is in the passive voice?",
+    "options": [
+      "The dog chased the cat.",
+      "The cat was chased by the dog.",
+      "The dog is chasing the cat.",
+      "The cat chases the dog."
+    ],
+    "correctIndex": 1,
+    "explanation": "'Was chased by' is passive voice, focusing on the cat receiving the action. The others are active.",
+    "difficultyParameter": -2.2,
+    "active": true
+  },
+  {
+    "id": "A1-013",
+    "level": "A1",
+    "category": "grammar",
+    "type": "reported-speech",
+    "difficulty": "easy",
+    "question": "Complete the reported speech: 'I am happy' becomes 'She said she ___ happy.'",
+    "options": [
+      "is",
+      "was",
+      "am",
+      "be"
+    ],
+    "correctIndex": 1,
+    "explanation": "In reported speech, present tense 'am' shifts to past 'was'. 'Is' and 'am' fail to backshift.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-014",
+    "level": "A1",
+    "category": "grammar",
+    "type": "advanced-structures",
+    "difficulty": "medium",
+    "question": "Which sentence uses 'because' correctly?",
+    "options": [
+      "Because I was tired, I went to bed early.",
+      "I went to bed early because tired I was.",
+      " Because tired, I went to bed early.",
+      "I went to bed early because was tired."
+    ],
+    "correctIndex": 0,
+    "explanation": "'Because' introduces a full clause with subject and verb. The other options have incorrect word order or missing subjects.",
+    "difficultyParameter": -2.2,
+    "active": true
+  },
+  {
+    "id": "A1-015",
+    "level": "A1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "easy",
+    "question": "Choose the word that means 'a place where you sleep':",
+    "options": [
+      "kitchen",
+      "bedroom",
+      "bathroom",
+      "living room"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Bedroom' is the room for sleeping. The others serve different purposes.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-016",
+    "level": "A1",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "easy",
+    "question": "Which sentence is correct?",
+    "options": [
+      "He don't like apples.",
+      "He doesn't likes apples.",
+      "He doesn't like apples.",
+      "He not like apples."
+    ],
+    "correctIndex": 2,
+    "explanation": "'He' takes 'doesn't' plus base verb 'like'. 'Don't' is for plural/first/second person; 'likes' is wrong after 'doesn't'.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-017",
+    "level": "A1",
+    "category": "grammar",
+    "type": "fill-in-the-blank",
+    "difficulty": "easy",
+    "question": "Fill in the blank: 'She ___ a teacher.'",
+    "options": [
+      "am",
+      "is",
+      "are",
+      "be"
+    ],
+    "correctIndex": 1,
+    "explanation": "'She' is third-person singular, so 'is' is correct. 'Am' is for 'I'; 'are' for plural.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-018",
+    "level": "A1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "easy",
+    "question": "What does 'thank you' express?",
+    "options": [
+      "A greeting",
+      "Gratitude",
+      "An apology",
+      "A request"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Thank you' expresses gratitude. The other options describe different speech acts.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-019",
+    "level": "A1",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "easy",
+    "question": "Which sentence uses the present simple correctly?",
+    "options": [
+      "She goes to school by bus.",
+      "She go to school by bus.",
+      "She going to school by bus.",
+      "She gone to school by bus."
+    ],
+    "correctIndex": 0,
+    "explanation": "With 'she' in the present simple, the verb takes -s, so 'she goes' is correct. The other options miss the third-person ending or use the wrong verb form.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-020",
+    "level": "A1",
+    "category": "sentence-structure",
+    "type": "sentence-comparison",
+    "difficulty": "medium",
+    "question": "What is the main difference between the two sentences?",
+    "comparison": {
+      "sentenceA": "She can swim.",
+      "sentenceB": "She must swim.",
+      "changedA": "can",
+      "changedB": "must",
+      "focus": "Modal verbs"
+    },
+    "options": [
+      "Sentence A expresses ability; Sentence B expresses obligation.",
+      "Sentence A is past tense; Sentence B is present.",
+      " Sentence A is a question; Sentence B is a statement.",
+      "Both mean the same."
+    ],
+    "correctIndex": 0,
+    "explanation": "'Can' expresses ability; 'must' expresses obligation. They are not interchangeable here.",
+    "difficultyParameter": -2.2,
+    "active": true
+  },
+  {
+    "id": "A1-021",
+    "level": "A1",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "easy",
+    "question": "Which sentence is correct?",
+    "options": [
+      "I has a car.",
+      "I have a car.",
+      "I having a car.",
+      "I had a car."
+    ],
+    "correctIndex": 1,
+    "explanation": "'I' takes 'have' in the simple present. 'Has' is for third person; 'having' needs an auxiliary.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-022",
+    "level": "A1",
+    "category": "grammar",
+    "type": "fill-in-the-blank",
+    "difficulty": "easy",
+    "question": "Fill in the blank: 'We ___ happy today.'",
+    "options": [
+      "am",
+      "is",
+      "are",
+      "be"
+    ],
+    "correctIndex": 2,
+    "explanation": "'We' is plural, so 'are' is correct. 'Am' and 'is' are singular.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-023",
+    "level": "A1",
+    "category": "grammar",
+    "type": "articles",
+    "difficulty": "medium",
+    "question": "Choose the correct article: 'She is ___ honest person.'",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Honest' starts with a vowel sound (/ɒ/), so 'an' is used. 'A' would be incorrect.",
+    "difficultyParameter": -2.2,
+    "active": true
+  },
+  {
+    "id": "A1-024",
+    "level": "A1",
+    "category": "grammar",
+    "type": "prepositions",
+    "difficulty": "easy",
+    "question": "Choose the correct preposition: 'I wake up ___ seven o'clock.'",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "by"
+    ],
+    "correctIndex": 2,
+    "explanation": "'At' is used with specific times. 'In' is for months/years; 'on' for days/dates.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-025",
+    "level": "A1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "easy",
+    "question": "Choose the word that means 'a female parent':",
+    "options": [
+      "father",
+      "mother",
+      "brother",
+      "sister"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Mother' means female parent. 'Father' is male parent; siblings are not parents.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-026",
+    "level": "A1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "medium",
+    "question": "What does 'How are you?' usually mean?",
+    "options": [
+      "Where do you live?",
+      "What is your name?",
+      "How is your health/feeling?",
+      "What time is it?"
+    ],
+    "correctIndex": 2,
+    "explanation": "'How are you?' asks about well-being. The other options ask different questions.",
+    "difficultyParameter": -2.2,
+    "active": true
+  },
+  {
+    "id": "A1-027",
+    "level": "A1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "medium",
+    "question": "Which word describes a person who helps others?",
+    "options": [
+      "Kind",
+      "Angry",
+      "Lazy",
+      "Quiet"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Kind' describes someone who is friendly and helpful to others. 'Angry', 'lazy', and 'quiet' do not describe helpfulness.",
+    "difficultyParameter": -2.2,
+    "active": true
+  },
+  {
+    "id": "A1-028",
+    "level": "A1",
+    "category": "sentence-structure",
+    "type": "sentence-comparison",
+    "difficulty": "medium",
+    "question": "What is the main difference between the two sentences?",
+    "comparison": {
+      "sentenceA": "If you study, you will pass.",
+      "sentenceB": "If you studied, you would pass.",
+      "changedA": "study, you will pass",
+      "changedB": "studied, you would pass",
+      "focus": "Conditionals"
+    },
+    "options": [
+      "Sentence A is first conditional; Sentence B is second conditional.",
+      "Sentence A is third conditional; Sentence B is first.",
+      " Both are first conditionals.",
+      "Sentence B is past tense only."
+    ],
+    "correctIndex": 0,
+    "explanation": "First conditional (likely future) vs second conditional (hypothetical). 'Past tense only' mislabels the conditional.",
+    "difficultyParameter": -2.2,
+    "active": true
+  },
+  {
+    "id": "A1-029",
+    "level": "A1",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "medium",
+    "question": "Which sentence is correct?",
+    "options": [
+      "There is three books on the shelf.",
+      "There are three books on the shelf.",
+      "There is three book on the shelf.",
+      "There are three book on the shelf."
+    ],
+    "correctIndex": 1,
+    "explanation": "'Three books' is plural, so 'there are' is correct. 'There is' is singular; 'book' should be plural.",
+    "difficultyParameter": -2.2,
+    "active": true
+  },
+  {
+    "id": "A1-030",
+    "level": "A1",
+    "category": "grammar",
+    "type": "fill-in-the-blank",
+    "difficulty": "easy",
+    "question": "Fill in the blank: 'She ___ to the cinema yesterday.'",
+    "options": [
+      "go",
+      "goes",
+      "went",
+      "gone"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Yesterday' indicates past time, so 'went' (past simple) is correct. 'Go' and 'goes' are present; 'gone' needs an auxiliary.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-031",
+    "level": "A1",
+    "category": "grammar",
+    "type": "modal-verbs",
+    "difficulty": "easy",
+    "question": "Choose the best modal: 'Can you ___ me with this bag?'",
+    "options": [
+      "help",
+      "helps",
+      "helped",
+      "helping"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Can' is followed by the base verb 'help'. The other forms are incorrect after a modal.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-032",
+    "level": "A1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "easy",
+    "question": "Choose the word that means 'a large body of water':",
+    "options": [
+      "mountain",
+      "river",
+      "ocean",
+      "forest"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Ocean' is a large body of water. 'River' is smaller; 'mountain' and 'forest' are land features.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-033",
+    "level": "A1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "medium",
+    "question": "What does 'excuse me' usually mean?",
+    "options": [
+      "I am angry.",
+      "I need attention or want to pass.",
+      " I am happy.",
+      " Goodbye."
+    ],
+    "correctIndex": 1,
+    "explanation": "'Excuse me' is used to get attention or to pass. The other options are different intentions.",
+    "difficultyParameter": -2.2,
+    "active": true
+  },
+  {
+    "id": "A1-034",
+    "level": "A1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "easy",
+    "question": "What does 'See you later' usually mean?",
+    "options": [
+      "Goodbye for now",
+      "Good morning",
+      "Thank you",
+      "I am sorry"
+    ],
+    "correctIndex": 0,
+    "explanation": "'See you later' is a casual way to say goodbye when you expect to meet again. It is not a greeting, thanks, or apology.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-035",
+    "level": "A1",
+    "category": "sentence-structure",
+    "type": "sentence-comparison",
+    "difficulty": "medium",
+    "question": "What is the main difference between the two sentences?",
+    "comparison": {
+      "sentenceA": "The window was broken by the boy.",
+      "sentenceB": "The boy broke the window.",
+      "changedA": "was broken by the boy",
+      "changedB": "broke",
+      "focus": "Passive voice"
+    },
+    "options": [
+      "Sentence A is passive; Sentence B is active.",
+      "Sentence A is future; Sentence B is past.",
+      "Sentence A focuses on the boy; Sentence B focuses on the window.",
+      "Both are active."
+    ],
+    "correctIndex": 0,
+    "explanation": "Sentence A is passive (focus on window); Sentence B is active (focus on boy). Both are past simple.",
+    "difficultyParameter": -2.2,
+    "active": true
+  },
+  {
+    "id": "A1-036",
+    "level": "A1",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "easy",
+    "question": "Which sentence is correct?",
+    "options": [
+      "She have two brothers.",
+      "She has two brothers.",
+      "She having two brothers.",
+      "She had two brothers."
+    ],
+    "correctIndex": 1,
+    "explanation": "'She' takes 'has' in simple present. 'Have' is for plural/first/second person.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-037",
+    "level": "A1",
+    "category": "grammar",
+    "type": "fill-in-the-blank",
+    "difficulty": "easy",
+    "question": "Fill in the blank: 'I ___ English every Monday.'",
+    "options": [
+      "study",
+      "studies",
+      "studying",
+      "studied"
+    ],
+    "correctIndex": 0,
+    "explanation": "'I' takes the base form 'study' for a habitual action. 'Studies' is third person; 'studying' needs auxiliary.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-038",
+    "level": "A1",
+    "category": "grammar",
+    "type": "articles",
+    "difficulty": "easy",
+    "question": "Choose the correct article: 'He is ___ engineer.'",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Engineer' starts with a vowel sound, so 'an' is used. 'A' would be incorrect.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-039",
+    "level": "A1",
+    "category": "grammar",
+    "type": "prepositions",
+    "difficulty": "medium",
+    "question": "Choose the correct preposition: 'She is interested ___ music.'",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "for"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Interested in' is the standard collocation. The other prepositions do not fit.",
+    "difficultyParameter": -2.2,
+    "active": true
+  },
+  {
+    "id": "A1-040",
+    "level": "A1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "easy",
+    "question": "Choose the word that means 'to purchase':",
+    "options": [
+      "sell",
+      "buy",
+      "give",
+      "take"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Buy' means to purchase. 'Sell' is the opposite; 'give' and 'take' are different.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-041",
+    "level": "A1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "easy",
+    "question": "What does 'goodbye' express?",
+    "options": [
+      "A greeting",
+      "A farewell",
+      " An apology",
+      " A request"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Goodbye' is a farewell. The other options are different speech acts.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-042",
+    "level": "A1",
+    "category": "grammar",
+    "type": "prepositions",
+    "difficulty": "medium",
+    "question": "Choose the correct preposition: 'The cat is hiding ___ the bed.'",
+    "options": [
+      "under",
+      "on",
+      "at",
+      "into"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Under' shows the cat is below the bed. 'On' would mean on top of it, 'at' is not used for this position, and 'into' shows movement.",
+    "difficultyParameter": -2.2,
+    "active": true
+  },
+  {
+    "id": "A1-043",
+    "level": "A1",
+    "category": "sentence-structure",
+    "type": "sentence-comparison",
+    "difficulty": "hard",
+    "question": "What is the main difference between the two sentences?",
+    "comparison": {
+      "sentenceA": "He said, 'I am tired.'",
+      "sentenceB": "He said that he was tired.",
+      "changedA": "I am tired",
+      "changedB": "that he was tired",
+      "focus": "Reported speech"
+    },
+    "options": [
+      "Sentence A is direct speech; Sentence B is reported speech with tense shift.",
+      "Sentence A is past tense; Sentence B is present.",
+      "Sentence A is a question; Sentence B is a statement.",
+      "Both are direct speech."
+    ],
+    "correctIndex": 0,
+    "explanation": "Sentence A quotes directly; Sentence B reports with 'that' and backshifts 'am' to 'was'.",
+    "difficultyParameter": -1.85,
+    "active": true
+  },
+  {
+    "id": "A1-044",
+    "level": "A1",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "easy",
+    "question": "Which sentence is correct?",
+    "options": [
+      "She don't likes coffee.",
+      "She doesn't like coffee.",
+      "She doesn't likes coffee.",
+      "She not like coffee."
+    ],
+    "correctIndex": 1,
+    "explanation": "'She' takes 'doesn't' plus base verb 'like'. 'Don't' is for plural/first/second; 'likes' is wrong after 'doesn't'.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-045",
+    "level": "A1",
+    "category": "grammar",
+    "type": "fill-in-the-blank",
+    "difficulty": "medium",
+    "question": "Fill in the blank: 'They ___ playing outside when it started to rain.'",
+    "options": [
+      "was",
+      "were",
+      "is",
+      "are"
+    ],
+    "correctIndex": 1,
+    "explanation": "'They' is plural, so 'were' is correct for past continuous. 'Was' is singular.",
+    "difficultyParameter": -2.2,
+    "active": true
+  },
+  {
+    "id": "A1-046",
+    "level": "A1",
+    "category": "grammar",
+    "type": "articles",
+    "difficulty": "medium",
+    "question": "Choose the correct article: 'I saw ___ elephant at the zoo.'",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Elephant' starts with a vowel sound, so 'an' is used. 'A' would be incorrect.",
+    "difficultyParameter": -2.2,
+    "active": true
+  },
+  {
+    "id": "A1-047",
+    "level": "A1",
+    "category": "grammar",
+    "type": "prepositions",
+    "difficulty": "easy",
+    "question": "Choose the correct preposition: 'The cat is ___ the box.'",
+    "options": [
+      "on",
+      "in",
+      "at",
+      "over"
+    ],
+    "correctIndex": 1,
+    "explanation": "'In' indicates inside a container. 'On' is for surfaces; 'at' for points.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-048",
+    "level": "A1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "easy",
+    "question": "Choose the word that means 'a young dog':",
+    "options": [
+      "kitten",
+      "puppy",
+      "calf",
+      "cub"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Puppy' is a young dog. 'Kitten' is a young cat; 'calf' and 'cub' are other young animals.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-049",
+    "level": "A1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "medium",
+    "question": "What does 'I'm sorry' express?",
+    "options": [
+      "Gratitude",
+      "A farewell",
+      "An apology",
+      "A greeting"
+    ],
+    "correctIndex": 2,
+    "explanation": "'I'm sorry' expresses an apology. The other options are different speech acts.",
+    "difficultyParameter": -2.2,
+    "active": true
+  },
+  {
+    "id": "A1-050",
+    "level": "A1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "easy",
+    "question": "Which word means 'the brother of your mother or father'?",
+    "options": [
+      "Uncle",
+      "Cousin",
+      "Nephew",
+      "Neighbour"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Uncle' is the brother of your mother or father. A cousin is the child of your aunt or uncle, a nephew is your sibling's son, and a neighbour lives nearby.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-051",
+    "level": "A1",
+    "category": "sentence-structure",
+    "type": "sentence-comparison",
+    "difficulty": "medium",
+    "question": "What is the main difference between the two sentences?",
+    "comparison": {
+      "sentenceA": "She has a car.",
+      "sentenceB": "She has the car.",
+      "changedA": "a",
+      "changedB": "the",
+      "focus": "Articles"
+    },
+    "options": [
+      "Sentence A uses indefinite article; Sentence B uses definite article.",
+      "Sentence A is past tense; Sentence B is present.",
+      "Sentence A is passive; Sentence B is active.",
+      "Both mean exactly the same."
+    ],
+    "correctIndex": 0,
+    "explanation": "'A' introduces any car; 'the' refers to a specific known car. 'Both mean the same' ignores article meaning.",
+    "difficultyParameter": -2.2,
+    "active": true
+  },
+  {
+    "id": "A1-052",
+    "level": "A1",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "easy",
+    "question": "Which sentence is correct?",
+    "options": [
+      "My brother work in a bank.",
+      "My brother works in a bank.",
+      "My brother working in a bank.",
+      "My brother worked in a bank."
+    ],
+    "correctIndex": 1,
+    "explanation": "'My brother' is third-person singular, so 'works' is correct for present habitual.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-053",
+    "level": "A1",
+    "category": "grammar",
+    "type": "fill-in-the-blank",
+    "difficulty": "easy",
+    "question": "Fill in the blank: 'She ___ reading a book now.'",
+    "options": [
+      "is",
+      "are",
+      "was",
+      "be"
+    ],
+    "correctIndex": 0,
+    "explanation": "'She' is singular, so 'is' is correct for present continuous. 'Are' is plural; 'was' is past.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-054",
+    "level": "A1",
+    "category": "grammar",
+    "type": "modal-verbs",
+    "difficulty": "medium",
+    "question": "Choose the best modal: 'You ___ see a doctor if you are sick.'",
+    "options": [
+      "should",
+      "can",
+      "might",
+      "could"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Should' gives advice. 'Can', 'might', and 'could' express ability or possibility, not advice.",
+    "difficultyParameter": -2.2,
+    "active": true
+  },
+  {
+    "id": "A1-055",
+    "level": "A1",
+    "category": "grammar",
+    "type": "sentence-completion",
+    "difficulty": "easy",
+    "question": "Complete: 'I like ___ and oranges.'",
+    "options": [
+      "apple",
+      "apples",
+      "an apple",
+      "the apple"
+    ],
+    "correctIndex": 1,
+    "explanation": "After 'like' with plural fruit, 'apples' is natural. 'Apple' singular is awkward without article.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-056",
+    "level": "A1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "easy",
+    "question": "Choose the word that means 'to eat quickly':",
+    "options": [
+      "chew",
+      "swallow",
+      "gulp",
+      "taste"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Gulp' means to eat or drink quickly. 'Chew' and 'taste' are slower actions.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-057",
+    "level": "A1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "medium",
+    "question": "What does 'please' express?",
+    "options": [
+      "A command",
+      " A request politely",
+      " An apology",
+      " A farewell"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Please' makes a request polite. The other options are different intentions.",
+    "difficultyParameter": -2.2,
+    "active": true
+  },
+  {
+    "id": "A1-058",
+    "level": "A1",
+    "category": "grammar",
+    "type": "articles",
+    "difficulty": "medium",
+    "question": "Choose the correct article: 'We saw ___ rainbow after the storm.'",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "these"
+    ],
+    "correctIndex": 0,
+    "explanation": "Use 'a' before a singular countable noun starting with a consonant sound, as in 'a rainbow'. 'An' is used before vowel sounds, 'the' would suggest a specific rainbow, and 'these' is plural.",
+    "difficultyParameter": -2.2,
+    "active": true
+  },
+  {
+    "id": "A1-059",
+    "level": "A1",
+    "category": "sentence-structure",
+    "type": "sentence-comparison",
+    "difficulty": "hard",
+    "question": "What is the main difference between the two sentences?",
+    "comparison": {
+      "sentenceA": "The teacher asked, 'Are you ready?'",
+      "sentenceB": "The teacher asked if we were ready.",
+      "changedA": "Are you ready?",
+      "changedB": "if we were ready",
+      "focus": "Reported speech"
+    },
+    "options": [
+      "Sentence A is direct question; Sentence B is reported question with tense shift.",
+      "Sentence A is past tense; Sentence B is present.",
+      "Sentence A is a statement; Sentence B is a question.",
+      "Both are direct questions."
+    ],
+    "correctIndex": 0,
+    "explanation": "Sentence A is a direct question; Sentence B reports it with 'if' and backshifts 'are' to 'were'.",
+    "difficultyParameter": -1.85,
+    "active": true
+  },
+  {
+    "id": "A1-060",
+    "level": "A1",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "easy",
+    "question": "Which sentence is correct?",
+    "options": [
+      "I am go to school.",
+      "I go to school.",
+      "I going to school.",
+      "I goes to school."
+    ],
+    "correctIndex": 1,
+    "explanation": "'I' takes the base form 'go' in simple present. 'Am go' and 'going' are ungrammatical; 'goes' is for third person.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-061",
+    "level": "A1",
+    "category": "grammar",
+    "type": "fill-in-the-blank",
+    "difficulty": "easy",
+    "question": "Fill in the blank: 'She ___ a student last year.'",
+    "options": [
+      "is",
+      "was",
+      "are",
+      "were"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Last year' indicates past time and 'she' is singular, so 'was' is correct.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-062",
+    "level": "A1",
+    "category": "grammar",
+    "type": "articles",
+    "difficulty": "easy",
+    "question": "Choose the correct article: 'I need ___ umbrella because it's raining.'",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Umbrella' starts with a vowel sound, so 'an' is used. 'A' would be incorrect.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-063",
+    "level": "A1",
+    "category": "grammar",
+    "type": "prepositions",
+    "difficulty": "easy",
+    "question": "Choose the correct preposition: 'The picture is ___ the wall.'",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "under"
+    ],
+    "correctIndex": 1,
+    "explanation": "'On' indicates a surface. 'In' is for containers; 'at' for points.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-064",
+    "level": "A1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "easy",
+    "question": "Choose the word that means 'a place to buy food':",
+    "options": [
+      "library",
+      "supermarket",
+      "hospital",
+      "school"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Supermarket' is a place to buy food. The others serve different purposes.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-065",
+    "level": "A1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "medium",
+    "question": "What does 'I don't know' express?",
+    "options": [
+      "Certainty",
+      " Ignorance or lack of information",
+      " Agreement",
+      " Refusal"
+    ],
+    "correctIndex": 1,
+    "explanation": "'I don't know' expresses lack of information. The other options are different meanings.",
+    "difficultyParameter": -2.2,
+    "active": true
+  },
+  {
+    "id": "A1-066",
+    "level": "A1",
+    "category": "grammar",
+    "type": "sentence-completion",
+    "difficulty": "medium",
+    "question": "Complete the sentence: 'My sister ___ in a hospital.'",
+    "options": [
+      "works",
+      "work",
+      "working",
+      "is work"
+    ],
+    "correctIndex": 0,
+    "explanation": "For a third-person singular subject like 'my sister', the present simple verb takes -s: 'works'. 'Work', 'working', and 'is work' are grammatically incorrect here.",
+    "difficultyParameter": -2.2,
+    "active": true
+  },
+  {
+    "id": "A1-067",
+    "level": "A1",
+    "category": "sentence-structure",
+    "type": "sentence-comparison",
+    "difficulty": "medium",
+    "question": "What is the main difference between the two sentences?",
+    "comparison": {
+      "sentenceA": "She can swim.",
+      "sentenceB": "She can't swim.",
+      "changedA": "can",
+      "changedB": "can't",
+      "focus": "Modal verbs"
+    },
+    "options": [
+      "Sentence A is affirmative; Sentence B is negative.",
+      "Sentence A is past tense; Sentence B is present.",
+      "Sentence A is passive; Sentence B is active.",
+      "Both mean the same."
+    ],
+    "correctIndex": 0,
+    "explanation": "'Can' is affirmative; 'can't' is negative. They express opposite abilities.",
+    "difficultyParameter": -2.2,
+    "active": true
+  },
+  {
+    "id": "A1-068",
+    "level": "A1",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "easy",
+    "question": "Which sentence is correct?",
+    "options": [
+      "They is happy.",
+      "They are happy.",
+      "They am happy.",
+      "They be happy."
+    ],
+    "correctIndex": 1,
+    "explanation": "'They' is plural, so 'are' is correct. 'Is' and 'am' are singular; 'be' is base form.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-069",
+    "level": "A1",
+    "category": "grammar",
+    "type": "fill-in-the-blank",
+    "difficulty": "easy",
+    "question": "Fill in the blank: 'He ___ a car.'",
+    "options": [
+      "have",
+      "has",
+      "having",
+      "had"
+    ],
+    "correctIndex": 1,
+    "explanation": "'He' is third-person singular, so 'has' is correct in simple present.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-070",
+    "level": "A1",
+    "category": "grammar",
+    "type": "articles",
+    "difficulty": "medium",
+    "question": "Choose the correct article: 'She adopted ___ cat from the shelter.'",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Cat' starts with a consonant sound, so 'a' is used. 'An' would be for vowel sounds.",
+    "difficultyParameter": -2.2,
+    "active": true
+  },
+  {
+    "id": "A1-071",
+    "level": "A1",
+    "category": "grammar",
+    "type": "prepositions",
+    "difficulty": "medium",
+    "question": "Choose the correct preposition: 'The train arrives ___ ten minutes.'",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "by"
+    ],
+    "correctIndex": 0,
+    "explanation": "'In ten minutes' indicates time from now. 'At' is for specific times; 'on' for days.",
+    "difficultyParameter": -2.2,
+    "active": true
+  },
+  {
+    "id": "A1-072",
+    "level": "A1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "easy",
+    "question": "Choose the word that means 'a place to read books':",
+    "options": [
+      "hospital",
+      "library",
+      "restaurant",
+      "airport"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Library' is a place to read/borrow books. The others serve different purposes.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-073",
+    "level": "A1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "easy",
+    "question": "What does 'yes' express?",
+    "options": [
+      "Negation",
+      "Agreement",
+      "Confusion",
+      " Surprise"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Yes' expresses agreement or affirmation. 'No' expresses negation.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-074",
+    "level": "A1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "medium",
+    "question": "What do we call the season when leaves fall from trees?",
+    "options": [
+      "Autumn",
+      "Spring",
+      "Summer",
+      "Winter"
+    ],
+    "correctIndex": 0,
+    "explanation": "Autumn, also called fall, is the season when leaves change color and fall from trees. Spring, summer, and winter have different weather and growth patterns.",
+    "difficultyParameter": -2.2,
+    "active": true
+  },
+  {
+    "id": "A1-075",
+    "level": "A1",
+    "category": "sentence-structure",
+    "type": "sentence-comparison",
+    "difficulty": "medium",
+    "question": "What is the main difference between the two sentences?",
+    "comparison": {
+      "sentenceA": "I am taller than my brother.",
+      "sentenceB": "My brother is taller than me.",
+      "changedA": "I am taller",
+      "changedB": "My brother is taller",
+      "focus": "Subject-verb agreement"
+    },
+    "options": [
+      "Sentence A says I am taller; Sentence B says my brother is taller.",
+      "Sentence A is past tense; Sentence B is present.",
+      "Sentence A is passive; Sentence B is active.",
+      "Both say the same thing."
+    ],
+    "correctIndex": 0,
+    "explanation": "The two sentences make opposite claims about height. The subject differs.",
+    "difficultyParameter": -2.2,
+    "active": true
+  },
+  {
+    "id": "A1-076",
+    "level": "A1",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "medium",
+    "question": "Which sentence is correct?",
+    "options": [
+      "She doesn't has a bike.",
+      "She doesn't have a bike.",
+      "She don't have a bike.",
+      "She not have a bike."
+    ],
+    "correctIndex": 1,
+    "explanation": "'Doesn't' is followed by the base verb 'have'. 'Has' is wrong after 'doesn't'.",
+    "difficultyParameter": -2.2,
+    "active": true
+  },
+  {
+    "id": "A1-077",
+    "level": "A1",
+    "category": "grammar",
+    "type": "fill-in-the-blank",
+    "difficulty": "easy",
+    "question": "Fill in the blank: 'We ___ to the park yesterday.'",
+    "options": [
+      "go",
+      "goes",
+      "went",
+      "gone"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Yesterday' indicates past time, so 'went' is correct. 'Go' and 'goes' are present.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-078",
+    "level": "A1",
+    "category": "grammar",
+    "type": "articles",
+    "difficulty": "easy",
+    "question": "Choose the correct article: 'He is ___ student.'",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Student' starts with a consonant sound, so 'a' is used. 'An' would be for vowel sounds.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-079",
+    "level": "A1",
+    "category": "grammar",
+    "type": "prepositions",
+    "difficulty": "easy",
+    "question": "Choose the correct preposition: 'I go to school ___ bus.'",
+    "options": [
+      "in",
+      "on",
+      "by",
+      "with"
+    ],
+    "correctIndex": 2,
+    "explanation": "'By bus' indicates mode of transport. 'On' is for surfaces; 'in' for containers.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-080",
+    "level": "A1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "easy",
+    "question": "Choose the word that means 'a place to sleep in a hotel':",
+    "options": [
+      "lobby",
+      "room",
+      "kitchen",
+      "garage"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Room' is where you sleep in a hotel. The others serve different purposes.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-081",
+    "level": "A1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "easy",
+    "question": "What does 'no' express?",
+    "options": [
+      "Agreement",
+      "Negation",
+      "Gratitude",
+      " Surprise"
+    ],
+    "correctIndex": 1,
+    "explanation": "'No' expresses negation or refusal. 'Yes' expresses agreement.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-082",
+    "level": "A1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "medium",
+    "question": "What does 'I'm hungry' tell us about a person?",
+    "options": [
+      "They want to eat",
+      "They want to sleep",
+      "They are very cold",
+      "They are lost"
+    ],
+    "correctIndex": 0,
+    "explanation": "'Hungry' describes the feeling of needing food, so the person wants to eat. It does not describe tiredness, cold, or being lost.",
+    "difficultyParameter": -2.2,
+    "active": true
+  },
+  {
+    "id": "A1-083",
+    "level": "A1",
+    "category": "sentence-structure",
+    "type": "sentence-comparison",
+    "difficulty": "hard",
+    "question": "What is the main difference between the two sentences?",
+    "comparison": {
+      "sentenceA": "The cake was eaten by the children.",
+      "sentenceB": "The children ate the cake.",
+      "changedA": "was eaten by the children",
+      "changedB": "ate",
+      "focus": "Passive voice"
+    },
+    "options": [
+      "Sentence A is passive; Sentence B is active.",
+      "Sentence A is future; Sentence B is past.",
+      "Sentence A focuses on children; Sentence B focuses on cake.",
+      "Both are active."
+    ],
+    "correctIndex": 0,
+    "explanation": "Sentence A is passive (focus on cake); Sentence B is active (focus on children). Both are past simple.",
+    "difficultyParameter": -1.85,
+    "active": true
+  },
+  {
+    "id": "A1-084",
+    "level": "A1",
+    "category": "grammar",
+    "type": "grammar-correction",
+    "difficulty": "medium",
+    "question": "Which sentence is correct?",
+    "options": [
+      "She can to swim.",
+      "She can swim.",
+      "She can swimming.",
+      "She cans swim."
+    ],
+    "correctIndex": 1,
+    "explanation": "'Can' is followed by the base verb 'swim'. 'To swim', 'swimming', and 'cans' are incorrect after 'can'.",
+    "difficultyParameter": -2.2,
+    "active": true
+  },
+  {
+    "id": "A1-085",
+    "level": "A1",
+    "category": "grammar",
+    "type": "fill-in-the-blank",
+    "difficulty": "easy",
+    "question": "Fill in the blank: 'I ___ a teacher.'",
+    "options": [
+      "am",
+      "is",
+      "are",
+      "be"
+    ],
+    "correctIndex": 0,
+    "explanation": "'I' takes 'am'. 'Is' is for third person singular; 'are' for plural.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-086",
+    "level": "A1",
+    "category": "grammar",
+    "type": "articles",
+    "difficulty": "medium",
+    "question": "Choose the correct article: '___ sun is shining today.'",
+    "options": [
+      "A",
+      "An",
+      "The",
+      "No article"
+    ],
+    "correctIndex": 2,
+    "explanation": "'The sun' refers to a specific, unique object, so 'the' is used.",
+    "difficultyParameter": -2.2,
+    "active": true
+  },
+  {
+    "id": "A1-087",
+    "level": "A1",
+    "category": "grammar",
+    "type": "prepositions",
+    "difficulty": "easy",
+    "question": "Choose the correct preposition: 'I was born ___ July.'",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "by"
+    ],
+    "correctIndex": 0,
+    "explanation": "'In' is used with months. 'On' is for days; 'at' for specific times.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-088",
+    "level": "A1",
+    "category": "vocabulary",
+    "type": "vocabulary-selection",
+    "difficulty": "easy",
+    "question": "Choose the word that means 'a place where planes land':",
+    "options": [
+      "station",
+      "airport",
+      "harbor",
+      "garage"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Airport' is where planes land. 'Station' is for trains; 'harbor' for ships.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-089",
+    "level": "A1",
+    "category": "comprehension",
+    "type": "contextual-understanding",
+    "difficulty": "easy",
+    "question": "What does 'hello' express?",
+    "options": [
+      "A farewell",
+      "A greeting",
+      "An apology",
+      " A request"
+    ],
+    "correctIndex": 1,
+    "explanation": "'Hello' is a greeting. The other options are different speech acts.",
+    "difficultyParameter": -2.55,
+    "active": true
+  },
+  {
+    "id": "A1-090",
+    "level": "A1",
+    "category": "sentence-structure",
+    "type": "grammar-correction",
+    "difficulty": "medium",
+    "question": "Which question is formed correctly?",
+    "options": [
+      "Where do you live?",
+      "Where you live?",
+      "Where does you live?",
+      "Where living you?"
+    ],
+    "correctIndex": 0,
+    "explanation": "Present simple questions with 'you' use the auxiliary 'do' before the subject: 'Where do you live?' The other options omit the auxiliary or use the wrong form.",
+    "difficultyParameter": -2.2,
+    "active": true
+  }
+]

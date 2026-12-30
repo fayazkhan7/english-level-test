@@ -1,0 +1,843 @@
+import { afterEach, beforeEach, describe, expect, test, vi } from 'vitest';
+import { useState } from 'react';
+import {
+  act,
+  cleanup,
+  fireEvent,
+  render,
+  screen,
+  waitFor,
+  within,
+} from '@testing-library/react';
+import { MemoryRouter } from 'react-router-dom';
+import { createMemoryRouter, RouterProvider } from 'react-router-dom';
+import { appRoutes } from '../src/routes.jsx';
+import { Button } from '../src/components/ui/Button.jsx';
+import { Accordion } from '../src/components/ui/Accordion.jsx';
+import { Modal } from '../src/components/ui/Modal.jsx';
+import {
+  DEFAULT_SETTINGS,
+  SettingsProvider,
+  SETTINGS_STORAGE_KEY,
+} from '../src/settings/SettingsProvider.jsx';
+import {
+  clearDraft,
+  clearHistory,
+  loadDraft,
+  loadHistory,
+  loadLastResult,
+  saveDraft,
+  saveHistoryEntry,
+  saveLastResult,
+  STORAGE_KEYS,
+} from '../src/services/storageService.js';
+import {
+  answerQuestion,
+  createAttempt,
+  createExam,
+  submitAttempt,
+} from '../src/engine/examinationEngine.js';
+
+const originalMatchMedia = window.matchMedia;
+
+function makeMedia(queryMatches = {}) {
+  return vi.fn().mockImplementation((query) => {
+    let matches = false;
+    if (query.includes('prefers-color-scheme: dark')) matches = Boolean(queryMatches.dark);
+    else if (query.includes('max-width')) matches = Boolean(queryMatches.mobile);
+    return {
+      matches,
+      media: query,
+      onchange: null,
+      addListener: () => {},
+      removeListener: () => {},
+      addEventListener: () => {},
+      removeEventListener: () => {},
+      dispatchEvent: () => false,
+    };
+  });
+}
+
+function renderApp(initialEntries = ['/']) {
+  const router = createMemoryRouter(appRoutes, { initialEntries });
+  const utils = render(
+    <SettingsProvider>
+      <RouterProvider router={router} />
+    </SettingsProvider>,
+  );
+  return { router, ...utils };
+}
+
+function buildResult({
+  id = 'result-1',
+  seed = 'ui-test',
+  submittedAt = '2026-01-15T10:00:00.000Z',
+  correct = () => 'wrong',
+} = {}) {
+  const exam = createExam({
+    version: 1,
+    seed,
+    now: new Date('2026-01-01T00:00:00.000Z'),
+  });
+  let attempt = createAttempt(exam, new Date('2026-01-01T00:00:00.000Z'));
+  attempt.questions.forEach((question, index) => {
+    const decision = correct(question, index);
+    if (decision === 'unanswered') return;
+    const chosen = decision === 'correct'
+      ? question.correctIndex
+      : (question.correctIndex + 1) % question.options.length;
+    attempt = answerQuestion(attempt, index, chosen);
+  });
+  const result = submitAttempt(attempt, new Date(submittedAt)).result;
+  return { ...result, id };
+}
+
+function makeDraft({ seed = 'ui-exam', timerMode = 'standard', mutate } = {}) {
+  const exam = createExam({
+    version: 1,
+    seed,
+    timerMode,
+    now: new Date('2026-01-01T00:00:00.000Z'),
+  });
+  let attempt = createAttempt(exam, new Date('2026-01-01T00:00:00.000Z'));
+  if (mutate) attempt = mutate(attempt);
+  return attempt;
+}
+
+beforeEach(() => {
+  window.matchMedia = makeMedia({ dark: false, mobile: false });
+  window.scrollTo = vi.fn();
+});
+
+afterEach(() => {
+  cleanup();
+  vi.useRealTimers();
+  window.matchMedia = originalMatchMedia;
+});
+
+describe('UI primitives', () => {
+  test('Button renders a router link for the to prop', () => {
+    render(
+      <MemoryRouter>
+        <Button to="/test" variant="secondary">Start test</Button>
+      </MemoryRouter>,
+    );
+    const link = screen.getByRole('link', { name: 'Start test' });
+    expect(link.getAttribute('href')).toBe('/test');
+    expect(link.className).toContain('btn--secondary');
+  });
+
+  test('Button shows a loading state and disables the control', () => {
+    render(<Button loading>Saving</Button>);
+    const button = screen.getByRole('button', { name: /saving/i });
+    expect(button.disabled).toBe(true);
+    expect(button.getAttribute('aria-busy')).toBe('true');
+  });
+
+  test('Accordion opens one item at a time', () => {
+    const items = [
+      { question: 'First question?', answer: 'First answer.' },
+      { question: 'Second question?', answer: 'Second answer.' },
+    ];
+    render(<Accordion items={items} defaultOpen={0} />);
+    const first = screen.getByRole('button', { name: 'First question?' });
+    const second = screen.getByRole('button', { name: 'Second question?' });
+
+    expect(first.getAttribute('aria-expanded')).toBe('true');
+    expect(second.getAttribute('aria-expanded')).toBe('false');
+
+    fireEvent.click(second);
+    expect(first.getAttribute('aria-expanded')).toBe('false');
+    expect(second.getAttribute('aria-expanded')).toBe('true');
+  });
+
+  test('Modal is accessible, closes on Escape, and traps Tab focus', () => {
+    const onClose = vi.fn();
+    render(
+      <Modal
+        open
+        onClose={onClose}
+        title="Confirm action"
+        description="Choose carefully."
+        footer={(
+          <>
+            <button type="button">Cancel</button>
+            <button type="button">Confirm</button>
+          </>
+        )}
+      >
+        <p>Body content</p>
+      </Modal>,
+    );
+
+    const dialog = screen.getByRole('dialog', { name: 'Confirm action' });
+    expect(dialog.getAttribute('aria-modal')).toBe('true');
+    expect(dialog.getAttribute('aria-describedby')).toBeTruthy();
+    expect(screen.getByText('Body content')).toBeTruthy();
+    expect(document.activeElement).toBe(screen.getByRole('button', { name: 'Close dialog' }));
+
+    const confirm = screen.getByRole('button', { name: 'Confirm' });
+    confirm.focus();
+    fireEvent.keyDown(document, { key: 'Tab' });
+    expect(document.activeElement).toBe(screen.getByRole('button', { name: 'Close dialog' }));
+
+    fireEvent.keyDown(document, { key: 'Escape' });
+    expect(onClose).toHaveBeenCalledTimes(1);
+  });
+
+  test('Modal can be opened and closed with external state', async () => {
+    function Harness() {
+      const [open, setOpen] = useState(false);
+      return (
+        <>
+          <button type="button" onClick={() => setOpen(true)}>Open modal</button>
+          <Modal open={open} onClose={() => setOpen(false)} title="Example">
+            <p>Content</p>
+          </Modal>
+        </>
+      );
+    }
+
+    render(<Harness />);
+    expect(screen.queryByRole('dialog')).toBeNull();
+    fireEvent.click(screen.getByRole('button', { name: 'Open modal' }));
+    expect(screen.getByRole('dialog', { name: 'Example' })).toBeTruthy();
+    fireEvent.click(screen.getByRole('button', { name: 'Close dialog' }));
+    await waitFor(() => expect(screen.queryByRole('dialog')).toBeNull());
+  });
+});
+
+describe('Lingua shell, sidebar, and routing', () => {
+  test('renders all eight navigation links, skip link, and active state', () => {
+    const { router } = renderApp(['/']);
+
+    const nav = screen.getByRole('navigation', { name: 'Primary navigation' });
+    const expected = [
+      'Dashboard',
+      'Start English Test',
+      'My Results',
+      'Learning Recommendations',
+      'CEFR Guide',
+      'IELTS Guide',
+      'Settings',
+      'About Lingua',
+    ];
+    for (const label of expected) {
+      expect(within(nav).getByRole('link', { name: label })).toBeTruthy();
+    }
+    expect(within(nav).getByRole('link', { name: 'Dashboard' }).getAttribute('aria-current')).toBe('page');
+    expect(screen.getByRole('link', { name: 'Skip to main content' }).getAttribute('href')).toBe('#main-content');
+    expect(document.getElementById('main-content').tagName).toBe('MAIN');
+    expect(document.querySelector('.app-shell').dataset.collapsed).toBe('false');
+
+    fireEvent.click(within(nav).getByRole('link', { name: 'Settings' }));
+    expect(router.state.location.pathname).toBe('/settings');
+    expect(within(nav).getByRole('link', { name: 'Settings' }).getAttribute('aria-current')).toBe('page');
+  });
+
+  test('collapses the sidebar and persists the preference', () => {
+    const first = renderApp(['/']);
+    fireEvent.click(screen.getByRole('button', { name: 'Collapse sidebar' }));
+    expect(document.querySelector('.app-shell').dataset.collapsed).toBe('true');
+    expect(window.localStorage.getItem(STORAGE_KEYS.sidebar)).toBe('collapsed');
+    const expand = screen.getByRole('button', { name: 'Expand sidebar' });
+    expect(expand.getAttribute('aria-pressed')).toBe('true');
+
+    first.unmount();
+    renderApp(['/']);
+    expect(document.querySelector('.app-shell').dataset.collapsed).toBe('true');
+    expect(screen.getByRole('button', { name: 'Expand sidebar' })).toBeTruthy();
+
+    fireEvent.click(screen.getByRole('button', { name: 'Expand sidebar' }));
+    expect(document.querySelector('.app-shell').dataset.collapsed).toBe('false');
+    expect(window.localStorage.getItem(STORAGE_KEYS.sidebar)).toBe('expanded');
+  });
+
+  test('mobile drawer traps focus, closes on Escape, and restores focus', async () => {
+    window.matchMedia = makeMedia({ mobile: true });
+    renderApp(['/']);
+
+    const sidebar = document.getElementById('app-sidebar');
+    const toggle = screen.getByRole('button', { name: 'Open navigation menu' });
+    expect(toggle.getAttribute('aria-expanded')).toBe('false');
+    expect(sidebar.className).not.toContain('app-sidebar--open');
+    expect(sidebar.inert).toBe(true);
+
+    fireEvent.click(toggle);
+    await waitFor(() => expect(sidebar.className).toContain('app-sidebar--open'));
+    const closeToggle = screen.getByRole('button', { name: 'Close navigation menu' });
+    expect(closeToggle.getAttribute('aria-expanded')).toBe('true');
+    expect(sidebar.inert).toBe(false);
+    expect(document.body.style.overflow).toBe('hidden');
+
+    const focusable = Array.from(sidebar.querySelectorAll('a[href], button:not([disabled])'));
+    const firstNavLink = within(sidebar).getByRole('link', { name: 'Dashboard' });
+    expect(document.activeElement).toBe(firstNavLink);
+    const first = focusable[0];
+    const last = focusable[focusable.length - 1];
+
+    last.focus();
+    fireEvent.keyDown(document, { key: 'Tab' });
+    expect(document.activeElement).toBe(first);
+
+    first.focus();
+    fireEvent.keyDown(document, { key: 'Tab', shiftKey: true });
+    expect(document.activeElement).toBe(last);
+
+    fireEvent.keyDown(document, { key: 'Escape' });
+    await waitFor(() => expect(sidebar.className).not.toContain('app-sidebar--open'));
+    expect(sidebar.inert).toBe(true);
+    expect(document.body.style.overflow).not.toBe('hidden');
+    expect(document.activeElement).toBe(screen.getByRole('button', { name: 'Open navigation menu' }));
+  });
+
+  test('mobile drawer closes when a destination is chosen', async () => {
+    window.matchMedia = makeMedia({ mobile: true });
+    const { router } = renderApp(['/']);
+    fireEvent.click(screen.getByRole('button', { name: 'Open navigation menu' }));
+    const nav = screen.getByRole('navigation', { name: 'Primary navigation' });
+    fireEvent.click(within(nav).getByRole('link', { name: 'About Lingua' }));
+    await waitFor(() => expect(router.state.location.pathname).toBe('/about'));
+    expect(document.getElementById('app-sidebar').className).not.toContain('app-sidebar--open');
+    expect(document.body.style.overflow).not.toBe('hidden');
+  });
+
+  test('every route renders without legacy branding', () => {
+    const expectedHeadings = [
+      ['/', 'Your English, clearly measured'],
+      ['/test', 'Begin your 50-question assessment'],
+      ['/results', 'Saved attempts and progress'],
+      ['/recommendations', 'Your next steps will appear here'],
+      ['/cefr', 'Six levels from beginner to proficient'],
+      ['/ielts', /What Lingua can .* and cannot .* say about IELTS/],
+      ['/settings', 'Appearance, motion, timer, and local data'],
+      ['/about', 'A transparent, local-first English assessment'],
+    ];
+    for (const [path, heading] of expectedHeadings) {
+      const { unmount } = renderApp([path]);
+      expect(screen.getByRole('heading', { level: 1, name: heading })).toBeTruthy();
+      expect(document.body.textContent).not.toMatch(/English Level Test/);
+      expect(document.body.textContent).not.toMatch(/robot/i);
+      unmount();
+    }
+  });
+
+  test('redirects legacy /history to /results and unknown routes to the dashboard', async () => {
+    const first = renderApp(['/history']);
+    await waitFor(() => expect(first.router.state.location.pathname).toBe('/results'));
+    first.unmount();
+
+    const second = renderApp(['/does-not-exist']);
+    await waitFor(() => expect(second.router.state.location.pathname).toBe('/'));
+    expect(screen.getByRole('heading', { level: 1, name: 'Your English, clearly measured' })).toBeTruthy();
+  });
+});
+
+describe('Dashboard, About, and guides', () => {
+  test('dashboard shows empty states before any attempt', () => {
+    renderApp(['/']);
+    expect(screen.getByText('Take your first assessment')).toBeTruthy();
+    expect(screen.getByText('Your per-level evidence will appear here after your first completed test.')).toBeTruthy();
+    const main = document.getElementById('main-content');
+    expect(within(main).getAllByRole('link', { name: /Start English Test/i }).length).toBeGreaterThanOrEqual(1);
+    expect(screen.queryByText(/Fayyaz Khan/)).toBeNull();
+    expect(screen.queryByText(/fayazkhanisf@gmail\.com/)).toBeNull();
+  });
+
+  test('dashboard summarises the latest result and offers draft resume', () => {
+    const result = buildResult({
+      id: 'dash-1',
+      seed: 'dash',
+      submittedAt: '2026-02-01T09:30:00.000Z',
+      correct: () => 'correct',
+    });
+    saveHistoryEntry(result);
+    saveLastResult(result);
+    expect(saveDraft(makeDraft({ seed: 'draft-resume' }))).toBe(true);
+
+    renderApp(['/']);
+    expect(screen.getByText('Latest result')).toBeTruthy();
+    expect(screen.getByText('Recommended next: C2')).toBeTruthy();
+    expect(screen.getAllByText(/8\.5–9\.0/).length).toBeGreaterThanOrEqual(1);
+    expect(screen.getByRole('link', { name: 'Open result' }).getAttribute('href')).toBe('/results/dash-1');
+    expect(screen.getByRole('link', { name: /Resume test \(0\/50\)/ }).getAttribute('href')).toBe('/exam');
+    expect(screen.getByText(/unfinished 50-question test with 0 answers saved/i)).toBeTruthy();
+  });
+
+  test('About page carries owner, contact, and purpose; these appear nowhere else', () => {
+    const { unmount } = renderApp(['/about']);
+    expect(screen.getByText('Fayyaz Khan')).toBeTruthy();
+    const mail = screen.getByRole('link', { name: 'fayazkhanisf@gmail.com' });
+    expect(mail.getAttribute('href')).toBe('mailto:fayazkhanisf@gmail.com');
+    expect(screen.getByRole('heading', { name: 'Why Lingua exists' })).toBeTruthy();
+    expect(screen.getByText(/not an accredited certification body/i)).toBeTruthy();
+    unmount();
+
+    for (const path of ['/', '/test', '/results', '/recommendations', '/cefr', '/ielts', '/settings']) {
+      const view = renderApp([path]);
+      expect(document.body.textContent).not.toMatch(/Fayyaz Khan/);
+      expect(document.body.textContent).not.toMatch(/fayazkhanisf@gmail\.com/);
+      expect(document.body.textContent).not.toMatch(/Why Lingua exists/);
+      view.unmount();
+    }
+  });
+
+  test('CEFR Guide tabs support click and arrow-key selection', () => {
+    renderApp(['/cefr']);
+    const b1 = screen.getByRole('tab', { name: /B1/ });
+    const b2 = screen.getByRole('tab', { name: /B2/ });
+    expect(b1.getAttribute('aria-selected')).toBe('true');
+    expect(b2.getAttribute('aria-selected')).toBe('false');
+
+    fireEvent.click(b2);
+    expect(b2.getAttribute('aria-selected')).toBe('true');
+    expect(screen.getByRole('tabpanel').id).toBe('cefr-panel-B2');
+
+    fireEvent.keyDown(b2, { key: 'ArrowRight' });
+    expect(screen.getByRole('tab', { name: /C1/ }).getAttribute('aria-selected')).toBe('true');
+
+    fireEvent.keyDown(screen.getByRole('tab', { name: /C1/ }), { key: 'Home' });
+    expect(screen.getByRole('tab', { name: /A1/ }).getAttribute('aria-selected')).toBe('true');
+
+    fireEvent.keyDown(screen.getByRole('tab', { name: /A1/ }), { key: 'ArrowLeft' });
+    expect(screen.getByRole('tab', { name: /C2/ }).getAttribute('aria-selected')).toBe('true');
+  });
+
+  test('IELTS Guide shows explicit ranges, limitations, and Not assessed skills', () => {
+    renderApp(['/ielts']);
+    for (const range of ['4.0–5.0', '5.5–6.5', '7.0–8.0', '8.5–9.0']) {
+      expect(screen.getAllByText(range).length).toBeGreaterThan(0);
+    }
+    expect(screen.getAllByText('Not estimated').length).toBeGreaterThanOrEqual(2);
+    expect(screen.getAllByText('Not assessed').length).toBeGreaterThanOrEqual(4);
+    for (const skill of ['Listening', 'Reading', 'Writing', 'Speaking']) {
+      expect(screen.getAllByText(skill).length).toBeGreaterThan(0);
+    }
+    expect(screen.getByText(/not an official IELTS score/i)).toBeTruthy();
+    expect(screen.getAllByText(/Skill evidence/i).length).toBeGreaterThanOrEqual(1);
+  });
+});
+
+describe('Settings, theme, motion, timer, and local data', () => {
+  test('persists theme, animation, and timer preferences and applies them', () => {
+    window.matchMedia = makeMedia({ dark: true });
+    renderApp(['/settings']);
+
+    expect(document.documentElement.dataset.themePreference).toBe('system');
+    expect(document.documentElement.dataset.theme).toBe('midnight');
+    expect(document.documentElement.dataset.motion).toBe('full');
+
+    const light = screen.getByRole('radio', { name: /^Light/ });
+    const dark = screen.getByRole('radio', { name: /^Dark/ });
+    const system = screen.getByRole('radio', { name: /^System/ });
+    expect(system.checked).toBe(true);
+
+    fireEvent.click(light);
+    expect(document.documentElement.dataset.theme).toBe('daylight');
+    expect(JSON.parse(window.localStorage.getItem(SETTINGS_STORAGE_KEY)).theme).toBe('light');
+    expect(screen.getByText('Theme set to Light.')).toBeTruthy();
+
+    fireEvent.click(dark);
+    expect(document.documentElement.dataset.theme).toBe('midnight');
+    expect(JSON.parse(window.localStorage.getItem(SETTINGS_STORAGE_KEY)).theme).toBe('dark');
+    expect(dark.checked).toBe(true);
+
+    fireEvent.click(system);
+    expect(document.documentElement.dataset.theme).toBe('midnight');
+    expect(JSON.parse(window.localStorage.getItem(SETTINGS_STORAGE_KEY)).theme).toBe('system');
+
+    const animations = screen.getByRole('checkbox', { name: /Enable interface animations/i });
+    expect(animations.checked).toBe(true);
+    fireEvent.click(animations);
+    expect(animations.checked).toBe(false);
+    expect(document.documentElement.dataset.motion).toBe('reduced');
+    expect(JSON.parse(window.localStorage.getItem(SETTINGS_STORAGE_KEY)).animations).toBe(false);
+    expect(screen.getByText('Reduced motion enabled.')).toBeTruthy();
+
+    const extended = screen.getByRole('radio', { name: /^Extended/ });
+    fireEvent.click(extended);
+    expect(extended.checked).toBe(true);
+    expect(JSON.parse(window.localStorage.getItem(SETTINGS_STORAGE_KEY)).timerMode).toBe('extended');
+    expect(screen.getByText('Timer mode set to Extended.')).toBeTruthy();
+
+    fireEvent.click(screen.getByRole('button', { name: /Reset settings/i }));
+    expect(screen.getByText(/Settings restored to defaults/i)).toBeTruthy();
+    expect(screen.getByRole('radio', { name: /^System/ }).checked).toBe(true);
+    expect(screen.getByRole('checkbox', { name: /Enable interface animations/i }).checked).toBe(true);
+    expect(screen.getByRole('radio', { name: /^Standard/ }).checked).toBe(true);
+    expect(JSON.parse(window.localStorage.getItem(SETTINGS_STORAGE_KEY))).toEqual(DEFAULT_SETTINGS);
+    expect(document.documentElement.dataset.themePreference).toBe('system');
+    expect(document.documentElement.dataset.motion).toBe('full');
+  });
+
+  test('clear history from Settings requires confirmation and keeps settings and drafts', async () => {
+    saveHistoryEntry(buildResult({ id: 'one' }));
+    saveHistoryEntry(buildResult({ id: 'two', seed: 'two' }));
+    saveHistoryEntry(buildResult({ id: 'three', seed: 'three' }));
+    saveDraft(makeDraft());
+    const keepSettings = { theme: 'dark', animations: false, timerMode: 'extended' };
+    window.localStorage.setItem(SETTINGS_STORAGE_KEY, JSON.stringify(keepSettings));
+
+    renderApp(['/settings']);
+    expect(screen.getByText('3 saved results')).toBeTruthy();
+
+    fireEvent.click(screen.getByRole('button', { name: /^Clear history$/i }));
+    const dialog = screen.getByRole('dialog', { name: 'Clear all saved results?' });
+    expect(within(dialog).getByText(/permanently delete 3 saved attempts/i)).toBeTruthy();
+    fireEvent.click(within(dialog).getByRole('button', { name: 'Cancel' }));
+    expect(loadHistory()).toHaveLength(3);
+
+    fireEvent.click(screen.getByRole('button', { name: /^Clear history$/i }));
+    const confirmDialog = screen.getByRole('dialog', { name: 'Clear all saved results?' });
+    fireEvent.click(within(confirmDialog).getByRole('button', { name: 'Clear history' }));
+
+    await waitFor(() => expect(loadHistory()).toHaveLength(0));
+    expect(screen.getByText('Local result history cleared.')).toBeTruthy();
+    expect(screen.getByText('0 saved results')).toBeTruthy();
+    expect(screen.getByRole('button', { name: /^Clear history$/i }).disabled).toBe(true);
+    expect(loadDraft()).not.toBeNull();
+    expect(JSON.parse(window.localStorage.getItem(SETTINGS_STORAGE_KEY))).toEqual(keepSettings);
+  });
+
+  test('timer preference is applied to newly started tests and shown in the submit summary', () => {
+    window.localStorage.setItem('lingua:settings:v1', JSON.stringify({
+      theme: 'light',
+      animations: false,
+      timerMode: 'extended',
+    }));
+    const { router } = renderApp(['/test']);
+
+    expect(screen.getByText('Extended (2×)')).toBeTruthy();
+    expect(screen.getByText('42 minutes')).toBeTruthy();
+    const versionThree = screen.getByRole('button', { name: /Version 3/ });
+    fireEvent.click(versionThree);
+    expect(versionThree.getAttribute('aria-pressed')).toBe('true');
+    expect(screen.getByRole('heading', { level: 2, name: 'Version 3' })).toBeTruthy();
+
+    fireEvent.click(screen.getByRole('button', { name: /^Start test$/i }));
+    return waitFor(() => expect(router.state.location.pathname).toBe('/exam')).then(() => {
+      const draft = loadDraft();
+      expect(draft).not.toBeNull();
+      expect(draft.timerMode).toBe('extended');
+      expect(draft.version).toBe(3);
+      expect(draft.questions).toHaveLength(50);
+      expect(draft.questions[0].timeLimitMs).toBe(40_000);
+      expect(draft.questions[16].timeLimitMs).toBe(50_000);
+      expect(draft.questions[34].timeLimitMs).toBe(60_000);
+
+      fireEvent.click(screen.getByRole('button', { name: /^Submit exam$/i }));
+      const dialog = screen.getByRole('dialog', { name: 'Submit this examination?' });
+      expect(within(dialog).getByText(/40 \/ 50 \/ 60 seconds/)).toBeTruthy();
+      expect(within(dialog).getByText(/0 of 50 answers are in/i)).toBeTruthy();
+    });
+  });
+});
+
+describe('My Results history', () => {
+  test('shows an empty state before any attempt', () => {
+    renderApp(['/results']);
+    expect(screen.getByText('No saved results yet')).toBeTruthy();
+    const main = document.getElementById('main-content');
+    const startLink = within(main).getAllByRole('link', { name: /Start English Test/i })
+      .find((link) => link.getAttribute('href') === '/test');
+    expect(startLink).toBeTruthy();
+  });
+
+  test('lists saved attempts and compares two selected records side by side', () => {
+    const mixed = buildResult({
+      id: 'attempt-a',
+      seed: 'mixed',
+      submittedAt: '2026-01-10T10:00:00.000Z',
+      correct: (question, index) => (index % 2 === 0 ? 'correct' : 'wrong'),
+    });
+    const perfect = buildResult({
+      id: 'attempt-b',
+      seed: 'perfect',
+      submittedAt: '2026-02-10T10:00:00.000Z',
+      correct: () => 'correct',
+    });
+    saveHistoryEntry(mixed);
+    saveHistoryEntry(perfect);
+
+    renderApp(['/results']);
+    const countCard = screen.getByText('saved attempts').closest('.results-count-card');
+    expect(within(countCard).getByText('2')).toBeTruthy();
+    expect(screen.getAllByRole('link', { name: 'Review' })).toHaveLength(2);
+    expect(screen.getAllByRole('button', { name: /^Delete record from/ })).toHaveLength(2);
+
+    const checkboxes = screen.getAllByRole('checkbox');
+    expect(checkboxes).toHaveLength(2);
+    fireEvent.click(checkboxes[0]);
+    fireEvent.click(checkboxes[1]);
+
+    expect(screen.getByText('Ready to compare')).toBeTruthy();
+    const table = screen.getByRole('table', { name: /Side-by-side comparison of two attempts/i });
+    const accuracyRow = Array.from(table.querySelectorAll('tbody tr'))
+      .find((row) => row.textContent.includes('Accuracy'));
+    const cells = Array.from(accuracyRow.querySelectorAll('td')).map((cell) => cell.textContent);
+    // History is newest first, so Attempt A is the perfect attempt.
+    expect(cells[0]).toBe('100.0%');
+    expect(cells[1]).toBe('50.0%');
+
+    const ieltsRow = Array.from(table.querySelectorAll('tbody tr'))
+      .find((row) => row.textContent.includes('IELTS indicative range'));
+    expect(ieltsRow.textContent).toContain('8.5–9.0');
+
+    // A third selection replaces the oldest selection instead of overflowing the comparison.
+    expect(screen.getByRole('button', { name: 'Clear selection (2/2)' })).toBeTruthy();
+    fireEvent.click(screen.getByRole('button', { name: 'Clear selection (2/2)' }));
+    expect(screen.queryByRole('table', { name: /Side-by-side comparison/i })).toBeNull();
+  });
+
+  test('deletes one record and clears all history after confirmation', async () => {
+    saveHistoryEntry(buildResult({ id: 'keep', seed: 'keep', submittedAt: '2026-01-10T10:00:00.000Z' }));
+    saveHistoryEntry(buildResult({ id: 'remove', seed: 'remove', submittedAt: '2026-02-10T10:00:00.000Z' }));
+    saveLastResult(loadHistory()[0]);
+
+    renderApp(['/results']);
+    fireEvent.click(screen.getAllByRole('button', { name: /^Delete record from/ })[0]);
+    const deleteDialog = screen.getByRole('dialog', { name: 'Delete this record?' });
+    expect(within(deleteDialog).getByText(/Only this saved attempt will be deleted/i)).toBeTruthy();
+    fireEvent.click(within(deleteDialog).getByRole('button', { name: 'Delete record' }));
+
+    await waitFor(() => expect(loadHistory().map((entry) => entry.id)).toEqual(['keep']));
+    expect(screen.queryByRole('dialog', { name: 'Delete this record?' })).toBeNull();
+    const countCard = screen.getByText('saved attempt').closest('.results-count-card');
+    expect(within(countCard).getByText('1')).toBeTruthy();
+
+    fireEvent.click(screen.getByRole('button', { name: /^Clear all history$/i }));
+    const clearDialog = screen.getByRole('dialog', { name: 'Clear all local history?' });
+    expect(within(clearDialog).getByText(/delete all 1 saved attempt/i)).toBeTruthy();
+    fireEvent.click(within(clearDialog).getByRole('button', { name: 'Clear all' }));
+
+    await waitFor(() => expect(screen.getByText('No saved results yet')).toBeTruthy());
+    expect(loadHistory()).toEqual([]);
+    expect(loadLastResult()).toBeNull();
+  });
+
+  test('review page renders a saved attempt and handles an unknown id', () => {
+    const result = buildResult({ id: 'review-me', seed: 'review', correct: () => 'correct' });
+    saveHistoryEntry(result);
+
+    const first = renderApp(['/results/review-me']);
+    expect(screen.getByRole('heading', { level: 1, name: 'Your English proficiency result' })).toBeTruthy();
+    expect(screen.getByText('Estimated CEFR level')).toBeTruthy();
+    expect(screen.getByText('Indicative IELTS range')).toBeTruthy();
+    expect(screen.getByText('8.5–9.0')).toBeTruthy();
+    expect(screen.getByText('Review every answer')).toBeTruthy();
+    expect(screen.getByText('Performance by level and category')).toBeTruthy();
+    expect(screen.getByText('Strongest and weakest areas')).toBeTruthy();
+    expect(screen.getAllByText('Not assessed').length).toBeGreaterThanOrEqual(4);
+    first.unmount();
+
+    const second = renderApp(['/results/missing-id']);
+    expect(screen.getByText('Result not found')).toBeTruthy();
+    expect(second.router.state.location.pathname).toBe('/results/missing-id');
+  });
+});
+
+describe('Recommendations page', () => {
+  test('shows an empty state without a result and a data-driven plan with one', () => {
+    const first = renderApp(['/recommendations']);
+    expect(screen.getByText('No result to build recommendations from')).toBeTruthy();
+    first.unmount();
+
+    const result = buildResult({
+      id: 'rec-1',
+      seed: 'rec',
+      correct: (question, index) => (index % 3 === 0 ? 'wrong' : 'correct'),
+    });
+    saveHistoryEntry(result);
+    saveLastResult(result);
+
+    renderApp(['/recommendations']);
+    expect(screen.getByRole('heading', { level: 1, name: 'What to focus on next' })).toBeTruthy();
+    expect(screen.getByText('Recommended learning plan')).toBeTruthy();
+    expect(screen.getByText('Current estimate')).toBeTruthy();
+    expect(screen.getByText('Where the sequence stopped')).toBeTruthy();
+    expect(screen.getAllByText(/priority/).length).toBeGreaterThan(0);
+    expect(screen.getByRole('link', { name: 'Open full result' }).getAttribute('href')).toBe('/results/rec-1');
+  });
+});
+
+describe('Exam runner', () => {
+  test('starts a test, saves answers, navigates, and submits exactly once', async () => {
+    const { router } = renderApp(['/test']);
+    fireEvent.click(screen.getByRole('button', { name: /^Start test$/i }));
+    await waitFor(() => expect(router.state.location.pathname).toBe('/exam'));
+
+    expect(screen.getByRole('heading', { level: 1, name: 'Lingua English test, question 1 of 50' })).toBeTruthy();
+    const draftAfterStart = loadDraft();
+    expect(draftAfterStart).not.toBeNull();
+    expect(draftAfterStart.status).toBe('in-progress');
+    expect(draftAfterStart.questions).toHaveLength(50);
+    expect(draftAfterStart.questions[0].deadline).toBeGreaterThan(Date.now() - 1000);
+
+    let radios = screen.getAllByRole('radio');
+    expect(radios).toHaveLength(4);
+    fireEvent.click(radios[0]);
+    expect(loadDraft().questions[0].selectedIndex).toBe(0);
+    expect(loadDraft().questions[0].answered).toBe(true);
+
+    // Changing an answer replaces the saved selection without creating duplicates.
+    radios = screen.getAllByRole('radio');
+    fireEvent.click(radios[2]);
+    expect(screen.getAllByRole('radio')[2].checked).toBe(true);
+    expect(screen.getAllByRole('radio')[0].checked).toBe(false);
+    expect(loadDraft().questions[0].selectedIndex).toBe(2);
+    expect(screen.getByText(/Answer saved/i)).toBeTruthy();
+
+    fireEvent.click(screen.getByRole('button', { name: /Next question/i }));
+    expect(screen.getByRole('heading', { level: 1, name: 'Lingua English test, question 2 of 50' })).toBeTruthy();
+
+    fireEvent.click(screen.getByRole('button', { name: /Previous/i }));
+    expect(screen.getByRole('heading', { level: 1, name: 'Lingua English test, question 1 of 50' })).toBeTruthy();
+    expect(screen.getAllByRole('radio')[2].checked).toBe(true);
+
+    fireEvent.click(screen.getByRole('button', { name: /Question map/i }));
+    const mapDialog = screen.getByRole('dialog', { name: 'Question map' });
+    fireEvent.click(within(mapDialog).getByRole('button', { name: /Go to question 5, unanswered/i }));
+    expect(screen.getByRole('heading', { level: 1, name: 'Lingua English test, question 5 of 50' })).toBeTruthy();
+
+    fireEvent.click(screen.getByRole('button', { name: /^Submit exam$/i }));
+    const submitDialog = screen.getByRole('dialog', { name: 'Submit this examination?' });
+    expect(within(submitDialog).getByText(/1 of 50 answers are in/i)).toBeTruthy();
+    expect(within(submitDialog).getByText('20 / 25 / 30 seconds')).toBeTruthy();
+    fireEvent.click(within(submitDialog).getByRole('button', { name: 'Submit exam' }));
+
+    await waitFor(
+      () => expect(screen.getByRole('heading', { level: 1, name: 'Your English proficiency result' })).toBeTruthy(),
+      { timeout: 3000 },
+    );
+    expect(router.state.location.pathname).toMatch(/^\/results\//);
+    expect(loadDraft()).toBeNull();
+    const history = loadHistory();
+    expect(history).toHaveLength(1);
+    expect(history[0].answered).toBe(1);
+    expect(history[0].unanswered).toBe(49);
+    expect(history[0].correct + history[0].incorrect).toBe(1);
+    expect(loadLastResult().id).toBe(history[0].id);
+
+    // Remounting the exam route after submission must not create a second record.
+    clearDraft();
+    const snapshot = JSON.stringify(loadHistory());
+    await act(async () => {
+      await router.navigate('/exam');
+    });
+    expect(screen.getByText('No active examination')).toBeTruthy();
+    expect(JSON.stringify(loadHistory())).toBe(snapshot);
+  });
+
+  test('moving to another route mid-test asks for confirmation and keeps the draft', async () => {
+    saveDraft(makeDraft({ seed: 'leave-guard' }));
+    const { router } = renderApp(['/exam']);
+    expect(screen.getByRole('heading', { level: 1, name: 'Lingua English test, question 1 of 50' })).toBeTruthy();
+
+    await act(async () => {
+      router.navigate('/settings').catch(() => {});
+    });
+    const dialog = await screen.findByRole('dialog', { name: 'Leave this test?' });
+    expect(within(dialog).getByText(/answers are saved as a draft/i)).toBeTruthy();
+    fireEvent.click(within(dialog).getByRole('button', { name: 'Stay on test' }));
+    expect(router.state.location.pathname).toBe('/exam');
+    expect(loadDraft()).not.toBeNull();
+
+    await act(async () => {
+      router.navigate('/settings').catch(() => {});
+    });
+    const secondDialog = await screen.findByRole('dialog', { name: 'Leave this test?' });
+    await act(async () => {
+      fireEvent.click(within(secondDialog).getByRole('button', { name: 'Leave test' }));
+    });
+    await waitFor(() => expect(router.state.location.pathname).toBe('/settings'));
+    expect(screen.getByRole('heading', { level: 1, name: 'Appearance, motion, timer, and local data' })).toBeTruthy();
+    expect(loadDraft()).not.toBeNull();
+  });
+
+  test('expired question is recorded as unanswered and the exam moves on', async () => {
+    saveDraft(makeDraft({
+      seed: 'expire-one',
+      mutate: (attempt) => {
+        const questions = attempt.questions.slice();
+        questions[0] = { ...questions[0], deadline: Date.now() - 1000 };
+        return { ...attempt, questions };
+      },
+    }));
+    renderApp(['/exam']);
+
+    await waitFor(
+      () => expect(screen.getByRole('heading', { level: 1, name: 'Lingua English test, question 2 of 50' })).toBeTruthy(),
+    );
+    const draft = loadDraft();
+    expect(draft.currentIndex).toBe(1);
+    expect(draft.questions[0].timedOut).toBe(true);
+    expect(draft.questions[0].answered).toBe(false);
+    expect(draft.questions[0].selectedIndex).toBeNull();
+    expect(draft.questions[1].deadline).toBeGreaterThan(Date.now());
+  });
+
+  test('last question expiry auto-submits once and stores one result', async () => {
+    saveDraft(makeDraft({
+      seed: 'expire-last',
+      mutate: (attempt) => {
+        const questions = attempt.questions.slice().map((question, index) => {
+          if (index === 49) return { ...question, deadline: Date.now() - 1000 };
+          return {
+            ...question,
+            selectedIndex: question.correctIndex,
+            answered: true,
+            answeredAt: '2026-01-01T00:00:10.000Z',
+          };
+        });
+        return { ...attempt, questions, currentIndex: 49 };
+      },
+    }));
+    const { router } = renderApp(['/exam']);
+
+    await waitFor(
+      () => expect(screen.getByRole('heading', { level: 1, name: 'Your English proficiency result' })).toBeTruthy(),
+      { timeout: 3000 },
+    );
+    expect(router.state.location.pathname).toMatch(/^\/results\//);
+    const history = loadHistory();
+    expect(history).toHaveLength(1);
+    expect(history[0].correct).toBe(49);
+    expect(history[0].unanswered).toBe(1);
+    expect(history[0].overallAccuracy).toBe(1);
+    expect(history[0].estimatedLevel).toBe('C2');
+    expect(loadDraft()).toBeNull();
+    expect(screen.getByText(/A1 mastery|C2 mastery established/i)).toBeTruthy();
+  });
+
+  test('shows an empty state when no draft exists', () => {
+    renderApp(['/exam']);
+    expect(screen.getByRole('heading', { level: 1, name: 'No active examination' })).toBeTruthy();
+    expect(screen.getByRole('link', { name: /Start a test/i }).getAttribute('href')).toBe('/test');
+  });
+
+  test('an unfinished draft survives a remount and restores the current question', async () => {
+    saveDraft(makeDraft({
+      seed: 'resume-draft',
+      mutate: (attempt) => {
+        const questions = attempt.questions.slice();
+        questions[2] = {
+          ...questions[2],
+          selectedIndex: 1,
+          answered: true,
+          answeredAt: '2026-01-01T00:00:05.000Z',
+        };
+        return { ...attempt, questions, currentIndex: 2 };
+      },
+    }));
+    const first = renderApp(['/exam']);
+    expect(screen.getByRole('heading', { level: 1, name: 'Lingua English test, question 3 of 50' })).toBeTruthy();
+    expect(screen.getAllByRole('radio')[1].checked).toBe(true);
+    expect(screen.getByText('1 answered')).toBeTruthy();
+    first.unmount();
+
+    renderApp(['/exam']);
+    expect(screen.getByRole('heading', { level: 1, name: 'Lingua English test, question 3 of 50' })).toBeTruthy();
+    expect(screen.getAllByRole('radio')[1].checked).toBe(true);
+    expect(loadDraft().questions[2].selectedIndex).toBe(1);
+  });
+});

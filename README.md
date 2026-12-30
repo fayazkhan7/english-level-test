@@ -1,0 +1,97 @@
+# Lingua — English Proficiency Assessment
+
+Lingua is a static, local-first English assessment built with React and Vite. It asks 50 stratified
+questions across CEFR A1–C2, estimates a CEFR level with an explicit difficulty-aware mastery rule,
+reports an indicative IELTS band range with limitations, and generates data-driven learning
+recommendations. Everything runs in the browser; there is no backend, API, database, or account system.
+
+Created and maintained by **Fayyaz Khan** — [fayazkhanisf@gmail.com](mailto:fayazkhanisf@gmail.com).
+
+## Features
+
+- 50-question stratified assessment (A1–C2), per-question countdown timers (20/25/30 s default, 40/50/60 s extended), draft persistence, and leave-test confirmation.
+- CEFR placement: each level needs at least 5 answered items and 70% accuracy (`correct / answered`); lower levels are prerequisites; unanswered items never count as correct.
+- Indicative IELTS mapping only for B1–C2 (`4.0–5.0`, `5.5–6.5`, `7.0–8.0`, `8.5–9.0`); A1/A2 receive no fabricated band. Listening, Reading, Writing, and Speaking are reported as **Not assessed**.
+- Review every answer, per-level and per-category breakdown, strongest/weakest areas, confidence and evidence coverage.
+- Local versioned history (up to 50 attempts) with side-by-side comparison, delete, and clear.
+- Learning recommendations generated from the result's level and category evidence.
+- CEFR Guide, IELTS Guide, Settings (light/dark/system theme, animation preference, timer mode, clear history, reset), and About pages.
+- Custom SPA fallback for static GitHub Pages hosting.
+
+## Getting started
+
+```bash
+npm install
+npm run dev        # local development server
+npm test           # Vitest unit + UI tests
+npm run validate:questions
+npm run build      # production build in dist/
+npm run preview    # preview the production build
+npm run check      # validate questions + tests + build
+```
+
+## Scoring and psychometrics
+
+Scoring is split into small modules under `src/engine/`: `questionEvaluator`, `scoreCalculator`,
+`cefrEstimator`, `itemDifficulty`, `psychometricEngine`, `ieltsEstimator`, and `resultFormatter`.
+
+- **Overall accuracy** = correct ÷ answered. Unanswered items are excluded and never marked correct.
+- **CEFR mastery** at a level requires `answered ≥ 5` and `correct / answered ≥ 0.70`, evaluated with integer-safe arithmetic.
+- **Placement** is the highest level whose entire prefix of levels meets the mastery rule. If A1 mastery is not established, the result is reported at the A1 floor as explicitly *not yet mastered*.
+- **Difficulty parameters** in the question bank (`difficultyParameter`) are provisional design priors derived from CEFR level and author difficulty labels. They are **not calibrated IRT/Rasch parameters**; the supplementary ability estimate is uncalibrated and does not override the mastery rule.
+- **IELTS confidence** combines answered count (30%), difficulty coverage (25%), consistency (25%), and skill evidence (20%). Because no direct IELTS skill tasks exist, skill evidence is always 0, so high confidence is unreachable.
+
+## Deployment to GitHub Pages
+
+The project is configured for a project site at `https://<user>.github.io/english-level-test/`.
+
+1. Push the repository to GitHub with the default branch `main`.
+2. In the repository settings, open **Pages** and set **Source** to **GitHub Actions**.
+3. The included workflow (`.github/workflows/deploy.yml`) validates the bank, runs tests, builds with `npm run build`, and deploys `dist/` on every push to `main`.
+4. To deploy manually: run `npm run build`, then publish the contents of `dist/` to a `gh-pages` branch (or any static host) at the `/english-level-test/` path.
+
+### Base path
+
+- `vite.config.js` sets `base` to `/english-level-test/` for production builds and `/` for development/test.
+- `index.html` uses `%BASE_URL%` for the favicon and the SPA redirect restore script.
+- `public/404.html` handles GitHub Pages' 404 response for deep links (for example `/english-level-test/results/<id>`), redirecting to `index.html?redirect=<path>`, which `index.html` restores before React boots. `public/.nojekyll` prevents Jekyll processing.
+
+If you deploy at the domain root or rename the repository, update the production `base` in
+`vite.config.js` and the redirect assumptions in `public/404.html` accordingly.
+
+## Storage keys
+
+Lingua stores data only in the current browser under versioned keys:
+
+- `lingua:history:v1` — saved attempts (max 50)
+- `lingua:draft:v1` — the single unfinished attempt
+- `lingua:last-result:v1` — latest result shortcut
+- `lingua:settings:v1` — theme, animations, timer mode
+- `lingua:attempt-versions:v1` — version selection
+- `lingua:sidebar:v1` — sidebar collapsed state
+
+Legacy `english-level-test:*` entries are migrated on first load.
+
+## Project structure
+
+```
+src/
+  components/   brand, layout (sidebar shell), and UI primitives
+  data/         CEFR metadata and the stratified question bank (JSON)
+  engine/       scoring, CEFR, IELTS, difficulty, recommendations, formatters
+  hooks/        useExamSession (timers, drafts, submission)
+  pages/        Dashboard, TestSetup, Exam, Results, MyResults, Recommendations, guides, Settings, About
+  services/     storageService (versioned localStorage)
+  settings/     SettingsProvider (theme, motion, timer preferences)
+  styles/       tokens, base, components, pages, animations, lingua shell
+tests/          engine, storage, and UI/functional tests
+scripts/        question bank validation
+public/         favicon, 404 fallback, .nojekyll
+```
+
+## Limitations
+
+- Lingua is a self-assessment and learning tool, not an accredited certification or an official CEFR/IELTS score.
+- The 50-question bank covers grammar, vocabulary, sentence structure, and sentence-level comprehension only; listening, speaking, writing, and IELTS-style reading are not assessed.
+- Item difficulty parameters are provisional design priors, not empirically calibrated IRT parameters.
+- Results and settings live in browser localStorage and do not sync between devices or browsers.
