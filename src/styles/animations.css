@@ -102,6 +102,18 @@
   to { background-position: 100% 50%; }
 }
 
+@keyframes hero-mesh-flow {
+  0% { transform: translate3d(-3%, -2%, 0) scale(1.02) rotate(0deg); }
+  50% { transform: translate3d(2%, 2.5%, 0) scale(1.08) rotate(1.5deg); }
+  100% { transform: translate3d(-1.5%, 1.5%, 0) scale(1.04) rotate(-1.5deg); }
+}
+
+@keyframes hero-mesh-drift {
+  0% { transform: translate3d(2.5%, 1.5%, 0) scale(1.06) rotate(0deg); }
+  50% { transform: translate3d(-2.5%, -2%, 0) scale(1.12) rotate(-2deg); }
+  100% { transform: translate3d(1%, -1%, 0) scale(1.07) rotate(1.5deg); }
+}
+
 @keyframes spin {
   to { transform: rotate(360deg); }
 }
@@ -242,6 +254,10 @@ body,
   scroll-behavior: auto !important;
 }
 
+:root[data-motion='reduced'] .hero-backdrop__flow {
+  animation: none !important;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -255,5 +271,9 @@ body,
     animation-delay: 0ms !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+  }
+
+  .hero-backdrop__flow {
+    animation: none !important;
   }
 }

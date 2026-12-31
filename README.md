@@ -16,7 +16,7 @@ Created and maintained by **Fayyaz Khan** — [fayazkhanisf@gmail.com](mailto:fa
 - Local history (up to 50 attempts) with side-by-side comparison, delete, and clear.
 - Learning recommendations generated from the result's level and category evidence.
 - Top navigation across all eight destinations: Dashboard, Start English Test, My Results, Learning Recommendations, CEFR Guide, IELTS Guide, Settings, and About Lingua. The collapsed mobile menu traps focus, closes on Escape or route change, locks background scroll, and restores focus.
-- Home page with a pointer- and touch-reactive "word constellation" canvas hero, a single primary start/resume action, a labelled sample question kept outside the exam bank, an interactive A1–C2 level explorer, a three-step explanation, and real saved progress only.
+- Home page with a layered gradient-mesh, 3D wireframe-wave, and glowing-particle hero backdrop, a single primary start/resume action, a labelled sample question kept outside the exam bank, an interactive A1–C2 level explorer, a three-step explanation, and real saved progress only.
 - CEFR Guide, IELTS Guide, Settings (Light, Sepia, Dark, or System theme, animation preference, timer mode, clear history, reset), and About pages.
 - Custom SPA fallback for static GitHub Pages hosting.
 

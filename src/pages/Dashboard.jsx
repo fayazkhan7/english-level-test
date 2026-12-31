@@ -23,7 +23,7 @@ import { LevelScale } from '../components/ui/LevelScale.jsx';
 import { LevelCard } from '../components/ui/LevelCard.jsx';
 import { CountUp } from '../components/ui/CountUp.jsx';
 import { Reveal } from '../components/ui/Reveal.jsx';
-import { WordConstellation } from '../components/ui/WordConstellation.jsx';
+import { HeroBackdrop } from '../components/ui/HeroBackdrop.jsx';
 import { SampleQuestion } from '../components/ui/SampleQuestion.jsx';
 import {
   ESTIMATED_EXAM_MINUTES,
@@ -190,7 +190,7 @@ export default function Dashboard() {
   return (
     <div className="page home-page">
       <section className="home-hero" aria-labelledby="home-title">
-        <WordConstellation />
+        <HeroBackdrop />
         <div className="container home-hero__inner">
           <div className="home-hero__content">
             <p className="eyebrow">CEFR English assessment</p>
