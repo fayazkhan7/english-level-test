@@ -41,7 +41,7 @@
   z-index: 2;
   display: flex;
   align-items: center;
-  gap: var(--space-3);
+  gap: var(--space-2);
   min-height: var(--header-height);
 }
 
@@ -51,6 +51,17 @@
   gap: var(--space-2);
   margin-left: auto;
   flex-shrink: 0;
+}
+
+.site-logout {
+  gap: 6px;
+}
+
+.site-logout__label {
+  display: none;
+  font-size: var(--text-14);
+  font-weight: 600;
+  white-space: nowrap;
 }
 
 .lingua-logo {
@@ -122,7 +133,7 @@
   align-items: center;
   gap: 6px;
   min-height: 40px;
-  padding: 0 9px;
+  padding: 0 8px;
   border-radius: var(--radius-pill);
   font-size: 12.5px;
   font-weight: 600;
@@ -176,8 +187,17 @@
 
 @media (min-width: 1280px) {
   .site-nav__link {
-    padding: 0 12px;
-    font-size: var(--text-13);
+    padding: 0 6px;
+    font-size: 12.5px;
+  }
+
+  .site-logout {
+    width: auto;
+    padding: 0 10px;
+  }
+
+  .site-logout__label {
+    display: inline;
   }
 }
 

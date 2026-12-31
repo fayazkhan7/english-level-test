@@ -3,7 +3,8 @@
 Lingua is a static, local-first English assessment built with React and Vite. It asks 50 stratified
 questions across CEFR A1–C2, estimates a CEFR level with an explicit difficulty-aware mastery rule,
 reports an indicative IELTS band range with limitations, and generates data-driven learning
-recommendations. Everything runs in the browser; there is no backend, API, database, or account system.
+recommendations. Everything runs in the browser; there is no backend, API, database, or real account system.
+A client-side demo login gate sits in front of the app.
 
 Created and maintained by **Fayyaz Khan** — [fayazkhanisf@gmail.com](mailto:fayazkhanisf@gmail.com).
 
@@ -16,15 +17,24 @@ Created and maintained by **Fayyaz Khan** — [fayazkhanisf@gmail.com](mailto:fa
 - Local history (up to 50 attempts) with side-by-side comparison, delete, and clear.
 - Learning recommendations generated from the result's level and category evidence.
 - Top navigation across all eight destinations: Dashboard, Start English Test, My Results, Learning Recommendations, CEFR Guide, IELTS Guide, Settings, and About Lingua. The collapsed mobile menu traps focus, closes on Escape or route change, locks background scroll, and restores focus.
+- Demo login page with a split layout: a 3D letters-to-FLUENCY artwork (FLUENCY assembled from scattered letters above A1–C2 steps) and a minimal sign-in card with show/hide password, error, loading, and theme toggle. Session-only access control; see [Demo login and access gate](#demo-login-and-access-gate).
 - Home page with a layered gradient-mesh, 3D wireframe-wave, and glowing-particle hero backdrop, a single primary start/resume action, a labelled sample question kept outside the exam bank, an interactive A1–C2 level explorer, a three-step explanation, and real saved progress only.
 - CEFR Guide, IELTS Guide, Settings (Light, Sepia, Dark, or System theme, animation preference, timer mode, clear history, reset), and About pages.
 - Custom SPA fallback for static GitHub Pages hosting.
+
+## Demo login and access gate
+
+- Demo credentials: **Username `admin`**, **Password `12345`**. The login card shows them below the button.
+- Every route is protected. Unauthenticated visits (direct links, refresh, typed URLs, or browser Back) render only the login page; app navigation and protected content are never mounted first. After sign-in, Lingua opens the originally requested route, or the Dashboard when there is no saved destination.
+- **Log out** in the top navigation clears only the demo session and returns to `/login`.
+- **This is a client-side demo gate, not real security.** The credentials ship in frontend code and anyone with access to the browser or bundle can bypass the gate. Do not use it to protect sensitive data or as a real account system.
+- The session marker lives in `sessionStorage` under `lingua:demo-session:v1`. It is not written to `localStorage`; existing history, draft, and settings data are untouched.
 
 ## Design system
 
 - **Spectrum palette** with three themes: Daylight (warm paper, deep ink, vermilion accent), Midnight (deep ink canvas, warm paper type, ember accent), and Sepia (parchment and burnt sienna). Tokens live in `src/styles/tokens.css` and no third-party assets are requested at runtime.
 - **Typography**: self-hosted Inter Variable for text and Bricolage Grotesque for display, both bundled as woff2 files under `src/assets/fonts/` with system fallbacks.
-- **Stylesheets**: `tokens.css` (variables and themes), `base.css` (reset, typography, tables, mobile cards), `components.css` (buttons, cards, badges, progress, level scale, modal), `pages.css` (setup, exam, results, guides, settings, about), `lingua.css` (shell, top navigation, footer, home), and `animations.css` (motion layer).
+- **Stylesheets**: `tokens.css` (variables and themes), `base.css` (reset, typography, tables, mobile cards), `components.css` (buttons, cards, badges, progress, level scale, modal), `pages.css` (setup, exam, results, guides, settings, about), `lingua.css` (shell, top navigation, footer, home), `login.css` (login gate and 3D artwork), and `animations.css` (motion layer).
 - **Motion**: short page and scroll reveals, hover/press feedback, chart growth, score ring draw and number count-up. Motion is disabled under `prefers-reduced-motion` and the in-app reduced-motion setting, and pauses while the tab is hidden. Exam options respond instantly (opacity-only transitions capped at 120 ms, no stagger).
 - **Accessibility**: semantic landmarks, skip link, visible focus styles, 44 px minimum touch targets, responsive stacked tables on small screens, and no horizontal overflow from 360 px to 1440 px.
 
@@ -80,21 +90,22 @@ Lingua stores data only in the current browser under versioned keys:
 - `lingua:attempt-versions:v1` — version selection
 - `lingua:sidebar:v1` — legacy sidebar state, kept so existing data is not orphaned (the sidebar was replaced by top navigation)
 
-Legacy `english-level-test:*` entries are migrated on first load.
+Session-only demo login state lives separately in `sessionStorage` under `lingua:demo-session:v1` and is cleared by **Log out** or when the browser tab closes. Legacy `english-level-test:*` entries are migrated on first load.
 
 ## Project structure
 
 ```
 src/
   assets/fonts/ self-hosted Inter Variable and Bricolage Grotesque (woff2)
-  components/   brand, layout (top navigation shell + footer), home components, UI primitives
+  auth/         AuthProvider (session-only demo gate) and route guards
+  components/   brand, layout (top navigation shell + footer), auth artwork, home components, UI primitives
   data/         CEFR metadata and the stratified question bank (JSON)
   engine/       scoring, CEFR, IELTS, difficulty, recommendations, formatters
   hooks/        useExamSession (timers, drafts, submission)
-  pages/        Dashboard, TestSetup, Exam, Results, MyResults, Recommendations, guides, Settings, About
+  pages/        Login, Dashboard, TestSetup, Exam, Results, MyResults, Recommendations, guides, Settings, About
   services/     storageService (versioned localStorage)
   settings/     SettingsProvider (theme, motion, timer preferences)
-  styles/       tokens, base, components, pages, lingua shell, animations
+  styles/       tokens, base, components, pages, lingua shell, login, animations
 tests/          engine, storage, and UI/functional tests
 scripts/        question bank validation
 public/         favicon, 404 fallback, .nojekyll
@@ -106,3 +117,4 @@ public/         favicon, 404 fallback, .nojekyll
 - The 50-question bank covers grammar, vocabulary, sentence structure, and sentence-level comprehension only; listening, speaking, writing, and IELTS-style reading are not assessed.
 - Item difficulty parameters are provisional design priors, not empirically calibrated IRT parameters.
 - Results and settings live in browser localStorage and do not sync between devices or browsers.
+- The login gate is only a front-end demo overlay with fixed credentials in the bundle; it provides no real authentication, authorization, or data protection.

@@ -3,6 +3,7 @@ import { createRoot } from 'react-dom/client';
 import { RouterProvider } from 'react-router-dom';
 import './styles/globals.css';
 import { router } from './router.jsx';
+import { AuthProvider } from './auth/AuthProvider.jsx';
 import { SettingsProvider } from './settings/SettingsProvider.jsx';
 
 if (typeof document !== 'undefined') {
@@ -16,7 +17,9 @@ if (typeof document !== 'undefined') {
 createRoot(document.getElementById('root')).render(
   <React.StrictMode>
     <SettingsProvider>
-      <RouterProvider router={router} />
+      <AuthProvider>
+        <RouterProvider router={router} />
+      </AuthProvider>
     </SettingsProvider>
   </React.StrictMode>,
 );

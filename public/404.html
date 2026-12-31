@@ -6,7 +6,7 @@
     <title>Lingua — Redirecting</title>
     <script>
       (function () {
-        var knownRoutes = ['test', 'results', 'recommendations', 'cefr', 'ielts', 'settings', 'about', 'exam', 'history'];
+        var knownRoutes = ['login', 'test', 'results', 'recommendations', 'cefr', 'ielts', 'settings', 'about', 'exam', 'history'];
         var path = window.location.pathname || '/';
         var segments = path.split('/').filter(Boolean);
         var isRootDeployment = segments.length === 0 || knownRoutes.indexOf(segments[0]) !== -1;

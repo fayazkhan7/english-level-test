@@ -130,7 +130,10 @@ body,
 .option,
 .accordion__item,
 .modal,
-.site-header {
+.site-header,
+.login-card,
+.login-panel,
+.login-demo {
   transition:
     background-color var(--dur-slow) ease,
     border-color var(--dur-slow) ease,
@@ -254,7 +257,11 @@ body,
   scroll-behavior: auto !important;
 }
 
-:root[data-motion='reduced'] .hero-backdrop__flow {
+:root[data-motion='reduced'] .hero-backdrop__flow,
+:root[data-motion='reduced'] .login-art::before,
+:root[data-motion='reduced'] .login-art__orb,
+:root[data-motion='reduced'] .fluency-letter,
+:root[data-motion='reduced'] .fluency-step {
   animation: none !important;
 }
 
@@ -273,7 +280,11 @@ body,
     scroll-behavior: auto !important;
   }
 
-  .hero-backdrop__flow {
+  .hero-backdrop__flow,
+  .login-art::before,
+  .login-art__orb,
+  .fluency-letter,
+  .fluency-step {
     animation: none !important;
   }
 }

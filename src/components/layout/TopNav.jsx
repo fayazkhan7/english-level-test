@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { NavLink, useLocation } from 'react-router-dom';
+import { NavLink, useLocation, useNavigate } from 'react-router-dom';
 import {
   BarChart3,
   ClipboardCheck,
@@ -8,10 +8,12 @@ import {
   Info,
   Layers3,
   LayoutDashboard,
+  LogOut,
   Menu,
   Settings,
   X,
 } from 'lucide-react';
+import { useAuth } from '../../auth/AuthProvider.jsx';
 import { Logo } from '../brand/Logo.jsx';
 import { ThemeToggle } from '../ui/ThemeToggle.jsx';
 
@@ -51,6 +53,8 @@ function useIsMobileNav() {
 
 export function TopNav() {
   const { pathname } = useLocation();
+  const navigate = useNavigate();
+  const { logout } = useAuth();
   const isMobile = useIsMobileNav();
   const [open, setOpen] = useState(false);
   const navRef = useRef(null);
@@ -59,6 +63,10 @@ export function TopNav() {
   const wasOpenRef = useRef(false);
 
   const close = useCallback(() => setOpen(false), []);
+  const handleLogout = useCallback(() => {
+    logout();
+    navigate('/login', { replace: true });
+  }, [logout, navigate]);
 
   useEffect(() => {
     setOpen(false);
@@ -155,6 +163,16 @@ export function TopNav() {
 
         <div className="site-header__actions">
           <ThemeToggle />
+          <button
+            type="button"
+            className="icon-button site-logout"
+            aria-label="Log out"
+            title="Log out"
+            onClick={handleLogout}
+          >
+            <LogOut size={18} aria-hidden="true" />
+            <span className="site-logout__label" aria-hidden="true">Log out</span>
+          </button>
           <button
             ref={toggleRef}
             type="button"

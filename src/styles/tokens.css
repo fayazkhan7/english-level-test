@@ -108,6 +108,19 @@
     linear-gradient(180deg, rgba(238, 243, 255, 0.42) 0%, rgba(238, 243, 255, 0) 26%, rgba(223, 232, 255, 0.18) 78%, rgba(223, 232, 255, 0.4) 100%);
   --hero-shade-compact: linear-gradient(180deg, rgba(244, 247, 255, 0.88) 0%, rgba(238, 243, 255, 0.74) 58%, rgba(231, 238, 255, 0.58) 100%);
 
+  /* Login artwork: glass letters and steps on the icy daylight stage. */
+  --login-art-letter-face: linear-gradient(145deg, #ffffff 0%, #eef2ff 42%, #c7d2fe 100%);
+  --login-art-letter-ink: #1e1b4b;
+  --login-art-letter-border: rgba(255, 255, 255, 0.9);
+  --login-art-letter-edge: #818cf8;
+  --login-art-letter-edge-deep: #3730a3;
+  --login-art-letter-shadow: rgba(30, 27, 75, 0.3);
+  --login-art-letter-highlight: rgba(255, 255, 255, 0.95);
+  --login-art-step-bg: rgba(255, 255, 255, 0.68);
+  --login-art-step-border: rgba(79, 70, 229, 0.28);
+  --login-art-step-ink: #3730a3;
+  --login-art-step-shadow: rgba(49, 46, 129, 0.2);
+
   /* Spacing scale */
   --space-1: 4px;
   --space-2: 8px;
@@ -248,6 +261,19 @@
     linear-gradient(180deg, rgba(4, 7, 20, 0.5) 0%, rgba(4, 7, 20, 0) 24%, rgba(4, 7, 20, 0.18) 76%, rgba(4, 7, 20, 0.44) 100%);
   --hero-shade-compact: linear-gradient(180deg, rgba(4, 7, 20, 0.76) 0%, rgba(4, 7, 20, 0.54) 54%, rgba(4, 7, 20, 0.4) 100%);
 
+  /* Login artwork: luminous glass letters and steps on the deep navy stage. */
+  --login-art-letter-face: linear-gradient(145deg, #f8faff 0%, #dbe4ff 42%, #a5b4fc 100%);
+  --login-art-letter-ink: #17173a;
+  --login-art-letter-border: rgba(255, 255, 255, 0.68);
+  --login-art-letter-edge: #818cf8;
+  --login-art-letter-edge-deep: #3730a3;
+  --login-art-letter-shadow: rgba(0, 0, 0, 0.58);
+  --login-art-letter-highlight: rgba(255, 255, 255, 0.95);
+  --login-art-step-bg: rgba(17, 24, 58, 0.74);
+  --login-art-step-border: rgba(139, 156, 255, 0.38);
+  --login-art-step-ink: #c7d2fe;
+  --login-art-step-shadow: rgba(0, 0, 0, 0.55);
+
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.5), 0 2px 10px rgba(0, 0, 0, 0.3);
   --shadow-raised: 0 2px 4px rgba(0, 0, 0, 0.45), 0 14px 30px -14px rgba(0, 0, 0, 0.65);
   --shadow-hover: 0 10px 18px rgba(0, 0, 0, 0.45), 0 28px 56px -22px rgba(255, 106, 69, 0.32);
@@ -333,6 +359,19 @@
     radial-gradient(ellipse 72% 96% at 27% 48%, rgba(250, 245, 235, 0.96) 0%, rgba(247, 240, 228, 0.82) 40%, rgba(245, 238, 225, 0) 78%),
     linear-gradient(180deg, rgba(250, 245, 235, 0.4) 0%, rgba(245, 238, 225, 0) 26%, rgba(236, 225, 204, 0.2) 78%, rgba(236, 225, 204, 0.42) 100%);
   --hero-shade-compact: linear-gradient(180deg, rgba(249, 243, 232, 0.9) 0%, rgba(245, 238, 225, 0.78) 58%, rgba(238, 229, 211, 0.62) 100%);
+
+  /* Login artwork: warm pearl glass letters and steps on the parchment stage. */
+  --login-art-letter-face: linear-gradient(145deg, #fffaf0 0%, #f5ead6 42%, #dfc9a6 100%);
+  --login-art-letter-ink: #2a2014;
+  --login-art-letter-border: rgba(255, 250, 240, 0.86);
+  --login-art-letter-edge: #b7a07e;
+  --login-art-letter-edge-deep: #6b5132;
+  --login-art-letter-shadow: rgba(43, 33, 21, 0.26);
+  --login-art-letter-highlight: rgba(255, 255, 255, 0.86);
+  --login-art-step-bg: rgba(255, 248, 235, 0.72);
+  --login-art-step-border: rgba(138, 90, 15, 0.28);
+  --login-art-step-ink: #6b3c0d;
+  --login-art-step-shadow: rgba(43, 33, 21, 0.2);
 
   --shadow-sm: 0 1px 2px rgba(43, 33, 21, 0.08), 0 2px 8px rgba(43, 33, 21, 0.05);
   --shadow-raised: 0 2px 4px rgba(43, 33, 21, 0.07), 0 12px 26px -14px rgba(43, 33, 21, 0.24);
