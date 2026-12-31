@@ -12,6 +12,7 @@ import {
 import { MemoryRouter } from 'react-router-dom';
 import { createMemoryRouter, RouterProvider } from 'react-router-dom';
 import { appRoutes } from '../src/routes.jsx';
+import { AuthProvider, AUTH_SESSION_KEY } from '../src/auth/AuthProvider.jsx';
 import { Button } from '../src/components/ui/Button.jsx';
 import { Accordion } from '../src/components/ui/Accordion.jsx';
 import { Modal } from '../src/components/ui/Modal.jsx';
@@ -59,11 +60,15 @@ function makeMedia(queryMatches = {}) {
   });
 }
 
-function renderApp(initialEntries = ['/']) {
+function renderApp(initialEntries = ['/'], { authenticated = true } = {}) {
+  if (authenticated) window.sessionStorage.setItem(AUTH_SESSION_KEY, 'active');
+  else window.sessionStorage.removeItem(AUTH_SESSION_KEY);
   const router = createMemoryRouter(appRoutes, { initialEntries });
   const utils = render(
     <SettingsProvider>
-      <RouterProvider router={router} />
+      <AuthProvider>
+        <RouterProvider router={router} />
+      </AuthProvider>
     </SettingsProvider>,
   );
   return { router, ...utils };
@@ -984,5 +989,71 @@ describe('Exam runner', () => {
     expect(screen.getByRole('heading', { level: 1, name: 'Lingua English test, question 3 of 50' })).toBeTruthy();
     expect(screen.getAllByRole('radio')[1].checked).toBe(true);
     expect(loadDraft().questions[2].selectedIndex).toBe(1);
+  });
+});
+
+describe('Demo login gate', () => {
+  test('unauthenticated deep links render only the login page', () => {
+    renderApp(['/settings'], { authenticated: false });
+    expect(screen.getByRole('heading', { level: 1, name: 'Welcome back' })).toBeTruthy();
+    expect(screen.queryByRole('navigation', { name: 'Primary navigation' })).toBeNull();
+    expect(screen.queryByRole('heading', { name: 'Appearance, motion, timer, and local data' })).toBeNull();
+    expect(document.querySelector('.login-demo').textContent.replace(/\s+/g, ' ').trim())
+      .toBe('Demo login: Username admin | Password 12345');
+    expect(window.sessionStorage.getItem(AUTH_SESSION_KEY)).toBeNull();
+  });
+
+  test('valid credentials open the originally requested route and keep the session', async () => {
+    const { router } = renderApp(['/settings'], { authenticated: false });
+
+    fireEvent.change(screen.getByLabelText('Username'), { target: { value: 'admin' } });
+    fireEvent.change(screen.getByLabelText('Password'), { target: { value: '12345' } });
+    fireEvent.click(screen.getByRole('button', { name: 'Sign in' }));
+
+    expect(screen.getByRole('button', { name: /Signing in/i }).disabled).toBe(true);
+    await waitFor(
+      () => expect(screen.getByRole('heading', { level: 1, name: 'Appearance, motion, timer, and local data' })).toBeTruthy(),
+      { timeout: 3000 },
+    );
+    expect(router.state.location.pathname).toBe('/settings');
+    expect(window.sessionStorage.getItem(AUTH_SESSION_KEY)).toBe('active');
+  });
+
+  test('invalid credentials show an error and do not start a session', async () => {
+    renderApp(['/'], { authenticated: false });
+
+    fireEvent.change(screen.getByLabelText('Username'), { target: { value: 'admin' } });
+    fireEvent.change(screen.getByLabelText('Password'), { target: { value: 'wrong' } });
+    fireEvent.click(screen.getByRole('button', { name: 'Sign in' }));
+
+    await waitFor(
+      () => expect(screen.getByRole('alert').textContent).toMatch(/Incorrect username or password/i),
+      { timeout: 3000 },
+    );
+    expect(screen.getByRole('heading', { level: 1, name: 'Welcome back' })).toBeTruthy();
+    expect(window.sessionStorage.getItem(AUTH_SESSION_KEY)).toBeNull();
+  });
+
+  test('password visibility can be toggled from the keyboard-accessible control', () => {
+    renderApp(['/'], { authenticated: false });
+    const password = screen.getByLabelText('Password');
+    expect(password.type).toBe('password');
+
+    const toggle = screen.getByRole('button', { name: 'Show password' });
+    expect(toggle.getAttribute('aria-pressed')).toBe('false');
+    fireEvent.click(toggle);
+    expect(password.type).toBe('text');
+    expect(screen.getByRole('button', { name: 'Hide password' }).getAttribute('aria-pressed')).toBe('true');
+  });
+
+  test('logging out clears only the demo session and returns to the login gate', async () => {
+    const { router } = renderApp(['/settings']);
+    expect(window.sessionStorage.getItem(AUTH_SESSION_KEY)).toBe('active');
+
+    fireEvent.click(screen.getByRole('button', { name: 'Log out' }));
+    await waitFor(() => expect(router.state.location.pathname).toBe('/login'));
+    expect(screen.getByRole('heading', { level: 1, name: 'Welcome back' })).toBeTruthy();
+    expect(screen.queryByRole('navigation', { name: 'Primary navigation' })).toBeNull();
+    expect(window.sessionStorage.getItem(AUTH_SESSION_KEY)).toBeNull();
   });
 });
