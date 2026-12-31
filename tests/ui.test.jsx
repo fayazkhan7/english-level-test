@@ -15,6 +15,7 @@ import { appRoutes } from '../src/routes.jsx';
 import { Button } from '../src/components/ui/Button.jsx';
 import { Accordion } from '../src/components/ui/Accordion.jsx';
 import { Modal } from '../src/components/ui/Modal.jsx';
+import { LevelScale } from '../src/components/ui/LevelScale.jsx';
 import {
   DEFAULT_SETTINGS,
   SettingsProvider,
@@ -207,8 +208,8 @@ describe('UI primitives', () => {
   });
 });
 
-describe('Lingua shell, sidebar, and routing', () => {
-  test('renders all eight navigation links, skip link, and active state', () => {
+describe('Lingua shell, top navigation, and routing', () => {
+  test('renders all eight navigation links, skip link, theme toggle, and active state', () => {
     const { router } = renderApp(['/']);
 
     const nav = screen.getByRole('navigation', { name: 'Primary navigation' });
@@ -228,51 +229,72 @@ describe('Lingua shell, sidebar, and routing', () => {
     expect(within(nav).getByRole('link', { name: 'Dashboard' }).getAttribute('aria-current')).toBe('page');
     expect(screen.getByRole('link', { name: 'Skip to main content' }).getAttribute('href')).toBe('#main-content');
     expect(document.getElementById('main-content').tagName).toBe('MAIN');
-    expect(document.querySelector('.app-shell').dataset.collapsed).toBe('false');
+    expect(screen.getByRole('button', { name: /Switch to .* theme/ })).toBeTruthy();
+    expect(document.querySelector('.app-shell')).toBeTruthy();
+    expect(document.getElementById('app-sidebar')).toBeNull();
 
     fireEvent.click(within(nav).getByRole('link', { name: 'Settings' }));
     expect(router.state.location.pathname).toBe('/settings');
     expect(within(nav).getByRole('link', { name: 'Settings' }).getAttribute('aria-current')).toBe('page');
+    expect(within(nav).getByRole('link', { name: 'Dashboard' }).getAttribute('aria-current')).toBeNull();
   });
 
-  test('collapses the sidebar and persists the preference', () => {
-    const first = renderApp(['/']);
-    fireEvent.click(screen.getByRole('button', { name: 'Collapse sidebar' }));
-    expect(document.querySelector('.app-shell').dataset.collapsed).toBe('true');
-    expect(window.localStorage.getItem(STORAGE_KEYS.sidebar)).toBe('collapsed');
-    const expand = screen.getByRole('button', { name: 'Expand sidebar' });
-    expect(expand.getAttribute('aria-pressed')).toBe('true');
+  test('active navigation matches every exact route, result details, and the exam shell', () => {
+    const cases = [
+      ['/', 'Dashboard'],
+      ['/test', 'Start English Test'],
+      ['/results', 'My Results'],
+      ['/recommendations', 'Learning Recommendations'],
+      ['/cefr', 'CEFR Guide'],
+      ['/ielts', 'IELTS Guide'],
+      ['/settings', 'Settings'],
+      ['/about', 'About Lingua'],
+    ];
+    for (const [path, activeLabel] of cases) {
+      const view = renderApp([path]);
+      const nav = screen.getByRole('navigation', { name: 'Primary navigation' });
+      for (const [, label] of cases) {
+        const current = within(nav).getByRole('link', { name: label }).getAttribute('aria-current');
+        expect(current, `${path} should mark only ${activeLabel}`).toBe(label === activeLabel ? 'page' : null);
+      }
+      view.unmount();
+    }
 
-    first.unmount();
-    renderApp(['/']);
-    expect(document.querySelector('.app-shell').dataset.collapsed).toBe('true');
-    expect(screen.getByRole('button', { name: 'Expand sidebar' })).toBeTruthy();
+    const result = buildResult({ id: 'detail-1' });
+    saveHistoryEntry(result);
+    const detail = renderApp(['/results/detail-1']);
+    const detailNav = screen.getByRole('navigation', { name: 'Primary navigation' });
+    expect(within(detailNav).getByRole('link', { name: 'My Results' }).getAttribute('aria-current')).toBe('page');
+    expect(within(detailNav).getByRole('link', { name: 'Dashboard' }).getAttribute('aria-current')).toBeNull();
+    detail.unmount();
 
-    fireEvent.click(screen.getByRole('button', { name: 'Expand sidebar' }));
-    expect(document.querySelector('.app-shell').dataset.collapsed).toBe('false');
-    expect(window.localStorage.getItem(STORAGE_KEYS.sidebar)).toBe('expanded');
+    saveDraft(makeDraft({ seed: 'exam-nav' }));
+    renderApp(['/exam']);
+    expect(screen.queryByRole('navigation', { name: 'Primary navigation' })).toBeNull();
   });
 
-  test('mobile drawer traps focus, closes on Escape, and restores focus', async () => {
+  test('mobile menu traps focus, closes on Escape, and restores focus', async () => {
     window.matchMedia = makeMedia({ mobile: true });
     renderApp(['/']);
 
-    const sidebar = document.getElementById('app-sidebar');
+    const nav = document.getElementById('site-nav');
     const toggle = screen.getByRole('button', { name: 'Open navigation menu' });
     expect(toggle.getAttribute('aria-expanded')).toBe('false');
-    expect(sidebar.className).not.toContain('app-sidebar--open');
-    expect(sidebar.inert).toBe(true);
+    expect(nav.className).not.toContain('site-nav--open');
+    expect(nav.inert).toBe(true);
+    expect(nav.getAttribute('aria-hidden')).toBe('true');
 
     fireEvent.click(toggle);
-    await waitFor(() => expect(sidebar.className).toContain('app-sidebar--open'));
+    await waitFor(() => expect(document.getElementById('site-nav').className).toContain('site-nav--open'));
     const closeToggle = screen.getByRole('button', { name: 'Close navigation menu' });
     expect(closeToggle.getAttribute('aria-expanded')).toBe('true');
-    expect(sidebar.inert).toBe(false);
+    expect(nav.inert).toBe(false);
+    expect(nav.getAttribute('aria-hidden')).toBeNull();
     expect(document.body.style.overflow).toBe('hidden');
 
-    const focusable = Array.from(sidebar.querySelectorAll('a[href], button:not([disabled])'));
-    const firstNavLink = within(sidebar).getByRole('link', { name: 'Dashboard' });
+    const firstNavLink = within(nav).getByRole('link', { name: 'Dashboard' });
     expect(document.activeElement).toBe(firstNavLink);
+    const focusable = Array.from(nav.querySelectorAll('a[href]'));
     const first = focusable[0];
     const last = focusable[focusable.length - 1];
 
@@ -285,21 +307,22 @@ describe('Lingua shell, sidebar, and routing', () => {
     expect(document.activeElement).toBe(last);
 
     fireEvent.keyDown(document, { key: 'Escape' });
-    await waitFor(() => expect(sidebar.className).not.toContain('app-sidebar--open'));
-    expect(sidebar.inert).toBe(true);
+    await waitFor(() => expect(document.getElementById('site-nav').className).not.toContain('site-nav--open'));
+    expect(document.getElementById('site-nav').inert).toBe(true);
     expect(document.body.style.overflow).not.toBe('hidden');
     expect(document.activeElement).toBe(screen.getByRole('button', { name: 'Open navigation menu' }));
   });
 
-  test('mobile drawer closes when a destination is chosen', async () => {
+  test('mobile menu closes when a destination is chosen', async () => {
     window.matchMedia = makeMedia({ mobile: true });
     const { router } = renderApp(['/']);
     fireEvent.click(screen.getByRole('button', { name: 'Open navigation menu' }));
-    const nav = screen.getByRole('navigation', { name: 'Primary navigation' });
+    const nav = await screen.findByRole('navigation', { name: 'Primary navigation' });
     fireEvent.click(within(nav).getByRole('link', { name: 'About Lingua' }));
     await waitFor(() => expect(router.state.location.pathname).toBe('/about'));
-    expect(document.getElementById('app-sidebar').className).not.toContain('app-sidebar--open');
+    expect(document.getElementById('site-nav').className).not.toContain('site-nav--open');
     expect(document.body.style.overflow).not.toBe('hidden');
+    expect(document.getElementById('site-nav').inert).toBe(true);
   });
 
   test('every route renders without legacy branding', () => {
@@ -415,6 +438,102 @@ describe('Dashboard, About, and guides', () => {
     }
     expect(screen.getByText(/not an official IELTS score/i)).toBeTruthy();
     expect(screen.getAllByText(/Skill evidence/i).length).toBeGreaterThanOrEqual(1);
+  });
+});
+
+describe('Regression fixes and home interactions', () => {
+  test('only the summary card is sticky and scoring sits outside its sticky container', () => {
+    renderApp(['/test']);
+    const summary = document.querySelector('.setup-summary');
+    const sticky = document.querySelector('.setup-sticky');
+    const aside = document.querySelector('.setup-aside');
+    const layout = document.querySelector('.setup-layout');
+    const support = document.querySelector('.setup-support');
+    expect(summary).toBeTruthy();
+    expect(sticky).toBeTruthy();
+    expect(aside.contains(sticky)).toBe(true);
+    expect(sticky.contains(summary)).toBe(true);
+    expect(Array.from(sticky.children)).toEqual([summary]);
+    expect(sticky.contains(support)).toBe(false);
+    expect(sticky.contains(screen.getByRole('heading', { name: 'How scoring works' }))).toBe(false);
+    expect(layout.nextElementSibling).toBe(support);
+    expect(support.textContent).toMatch(/How scoring works/);
+    expect(support.textContent).toMatch(/Running out of time is part of the assessment/);
+  });
+
+  test('CEFR bar heights follow real question counts instead of level index', () => {
+    const { container } = render(<LevelScale showCounts />);
+    const steps = Array.from(container.querySelectorAll('.level-scale__step'));
+    const ratios = steps.map((step) => Number(step.style.getPropertyValue('--level-ratio')));
+    expect(ratios).toEqual([8 / 9, 8 / 9, 1, 1, 8 / 9, 8 / 9].map((value) => Number(value.toFixed(4))));
+    expect(steps.map((step) => step.getAttribute('data-count'))).toEqual(['8', '8', '9', '9', '8', '8']);
+    expect(Math.max(...ratios)).toBe(1);
+  });
+
+  test('home renders a single primary Start CTA and no developer jargon', () => {
+    renderApp(['/']);
+    const main = document.getElementById('main-content');
+    expect(within(main).getAllByRole('link', { name: /Start English Test/i })).toHaveLength(1);
+    expect(document.body.textContent).not.toMatch(/localStorage|versioned keys|Vite base paths|SPA fallback|prefers-reduced-motion/i);
+  });
+
+  test('draft state promotes exactly one Resume CTA in place of Start', () => {
+    saveDraft(makeDraft({ seed: 'resume-only' }));
+    renderApp(['/']);
+    const main = document.getElementById('main-content');
+    expect(within(main).queryAllByRole('link', { name: /Start English Test/i })).toHaveLength(0);
+    expect(within(main).getAllByRole('link', { name: /Resume test \(0\/50\)/ })).toHaveLength(1);
+    expect(screen.getByText(/unfinished 50-question test with 0 answers saved/i)).toBeTruthy();
+  });
+
+  test('About and Settings describe storage and motion in plain language', () => {
+    const about = renderApp(['/about']);
+    expect(document.body.textContent).not.toMatch(/localStorage|versioned keys|versioned local storage|Vite base paths|SPA fallback/i);
+    about.unmount();
+
+    renderApp(['/settings']);
+    expect(document.body.textContent).not.toMatch(/versioned local storage|prefers-reduced-motion/i);
+  });
+
+  test('home sample question saves an answer, reveals the explanation, and resets', () => {
+    renderApp(['/']);
+    expect(screen.getByText(/Sample · not in the test/i)).toBeTruthy();
+    const show = screen.getByRole('button', { name: 'Show answer' });
+    expect(show.disabled).toBe(true);
+
+    fireEvent.click(screen.getByRole('radio', { name: /She has been working here since 2019\./ }));
+    expect(screen.getByText('Answer saved')).toBeTruthy();
+    expect(screen.queryByText('Correct. The answer is A.')).toBeNull();
+    expect(screen.getByRole('button', { name: 'Show answer' }).disabled).toBe(false);
+
+    fireEvent.click(screen.getByRole('button', { name: 'Show answer' }));
+    expect(screen.getByText('Correct. The answer is A.')).toBeTruthy();
+    expect(screen.getByText(/Present perfect continuous/i)).toBeTruthy();
+
+    fireEvent.click(screen.getByRole('button', { name: /Try again/i }));
+    expect(screen.getByRole('button', { name: 'Show answer' }).disabled).toBe(true);
+    expect(screen.queryByText(/Present perfect continuous/i)).toBeNull();
+  });
+
+  test('home level explorer supports click and arrow keys; canvas is hero-only', () => {
+    const view = renderApp(['/']);
+    expect(document.querySelector('.home-hero .hero-canvas')).toBeTruthy();
+
+    const b1 = screen.getByRole('tab', { name: /B1/ });
+    expect(b1.getAttribute('aria-selected')).toBe('true');
+    fireEvent.click(screen.getByRole('tab', { name: /C1/ }));
+    expect(screen.getByRole('tab', { name: /C1/ }).getAttribute('aria-selected')).toBe('true');
+    fireEvent.keyDown(screen.getByRole('tab', { name: /C1/ }), { key: 'ArrowLeft' });
+    expect(screen.getByRole('tab', { name: /B2/ }).getAttribute('aria-selected')).toBe('true');
+    fireEvent.keyDown(screen.getByRole('tab', { name: /B2/ }), { key: 'Home' });
+    expect(screen.getByRole('tab', { name: /A1/ }).getAttribute('aria-selected')).toBe('true');
+    expect(screen.getByRole('tabpanel').textContent).toMatch(/A1/);
+    view.unmount();
+
+    const testView = renderApp(['/test']);
+    expect(document.querySelector('.hero-canvas')).toBeNull();
+    expect(document.querySelector('.home-hero')).toBeNull();
+    testView.unmount();
   });
 });
 

@@ -1,10 +1,9 @@
 /*
- * Lightweight motion layer.
- * Only short, purposeful transitions are defined here: page fade, cards,
- * sidebar movement, buttons, progress bars, and loading skeletons.
- * Continuous decorative background effects and blur filters are intentionally
- * absent. All motion honours both prefers-reduced-motion and the user's
- * stored animation preference (`data-motion="reduced"`).
+ * Lingua motion layer.
+ * Short, purposeful motion only: page fade, card entrance, hover/press,
+ * chart growth, score ring draw, menu and accordion transitions. The exam
+ * runner uses opacity-only transitions capped at 120ms with no stagger so
+ * answers appear instantly and timing is never delayed.
  */
 
 @keyframes fade-up {
@@ -19,12 +18,13 @@
 }
 
 @keyframes fade-in {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
-  }
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fade-out {
+  from { opacity: 1; }
+  to { opacity: 0; }
 }
 
 @keyframes page-in {
@@ -38,35 +38,15 @@
   }
 }
 
-@keyframes question-in {
-  from {
-    opacity: 0;
-    transform: translateY(10px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-@keyframes option-in {
-  from {
-    opacity: 0;
-    transform: translateX(-6px);
-  }
-  to {
-    opacity: 1;
-    transform: translateX(0);
-  }
+@keyframes question-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
 }
 
 @keyframes check-pop {
   0% {
     opacity: 0;
-    transform: scale(0.6);
-  }
-  70% {
-    transform: scale(1.08);
+    transform: scale(0.7);
   }
   100% {
     opacity: 1;
@@ -76,26 +56,69 @@
 
 @keyframes skeleton-pulse {
   0%,
-  100% {
-    opacity: 0.55;
+  100% { opacity: 0.55; }
+  50% { opacity: 1; }
+}
+
+@keyframes bar-grow {
+  from { transform: scaleY(0); }
+  to { transform: scaleY(1); }
+}
+
+@keyframes bar-grow-x {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+@keyframes ring-draw {
+  from { stroke-dashoffset: var(--ring-start, var(--ring-target, 0)); }
+  to { stroke-dashoffset: var(--ring-target, 0); }
+}
+
+@keyframes modal-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.985);
   }
-  50% {
+  to {
     opacity: 1;
+    transform: translateY(0) scale(1);
   }
 }
 
-/* Theme-switching surfaces transition smoothly rather than snapping. */
+@keyframes modal-out {
+  from {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(6px) scale(0.985);
+  }
+}
+
+@keyframes headline-shift {
+  from { background-position: 0% 50%; }
+  to { background-position: 100% 50%; }
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Smooth theme switching on major surfaces. */
 body,
-.mobile-topbar,
 .exam-topbar,
 .question-card,
 .card,
 .setup-summary,
 .setup-latest,
+.info-item,
+.stat-card,
 .option,
-.accordion__panel,
+.accordion__item,
 .modal,
-.app-sidebar {
+.site-header {
   transition:
     background-color var(--dur-slow) ease,
     border-color var(--dur-slow) ease,
@@ -103,92 +126,70 @@ body,
     box-shadow var(--dur-slow) ease;
 }
 
-.page {
-  animation: page-in var(--dur-page) var(--ease-out) both;
-}
-
 .page-intro {
-  animation: fade-up 360ms var(--ease-out) both;
-}
-
-.section-heading {
-  animation: fade-up 360ms var(--ease-out) both;
-}
-
-.card,
-.info-item,
-.setup-block,
-.setup-latest,
-.staircase-panel,
-.version-card {
   animation: fade-up 320ms var(--ease-out) both;
 }
 
-.info-grid .info-item:nth-child(1) {
-  animation-delay: 30ms;
-}
-
-.info-grid .info-item:nth-child(2) {
-  animation-delay: 70ms;
-}
-
-.info-grid .info-item:nth-child(3) {
-  animation-delay: 110ms;
-}
-
-.info-grid .info-item:nth-child(4) {
-  animation-delay: 150ms;
-}
-
-.question-card {
-  animation: question-in 280ms var(--ease-out) both;
+.question-card,
+.exam-timer {
+  animation: question-fade 120ms ease both;
 }
 
 .option {
-  animation: option-in 220ms var(--ease-out) both;
-  animation-delay: calc(var(--option-index, 0) * 35ms + 40ms);
-}
-
-.option:hover {
-  transform: translateY(-1px);
-  box-shadow: var(--shadow-raised);
-}
-
-.option:active {
-  transform: scale(0.995);
-}
-
-.option--selected {
-  box-shadow: inset 0 0 0 1px var(--color-accent);
+  transition:
+    border-color 120ms ease,
+    background-color 120ms ease,
+    box-shadow 120ms ease;
 }
 
 .option__letter {
   transition:
-    background-color var(--dur-fast) ease,
-    border-color var(--dur-fast) ease,
-    color var(--dur-fast) ease,
-    transform var(--dur-fast) var(--ease-out);
-}
-
-.option--selected .option__letter {
-  transform: scale(1.04);
+    background-color 120ms ease,
+    color 120ms ease;
 }
 
 .option__check {
-  animation: check-pop 200ms var(--ease-out) both;
+  animation: check-pop 120ms var(--ease-out) both;
 }
 
-.exam-timer {
+.card,
+.level-card,
+.info-item,
+.step-card,
+.recommendation-card,
+.version-card {
   transition:
-    background-color var(--dur-base) ease,
-    border-color var(--dur-base) ease,
-    color var(--dur-base) ease;
+    transform var(--dur-base) var(--ease-out),
+    box-shadow var(--dur-base) ease,
+    border-color var(--dur-fast) ease,
+    background-color var(--dur-slow) ease;
 }
 
-.exam-timer--urgent {
-  border-color: var(--color-danger);
-  background: var(--color-danger-bg);
-  color: var(--color-danger-text);
+.card:hover,
+.level-card:hover {
+  box-shadow: var(--shadow-hover);
+}
+
+.btn {
+  transition:
+    background-color var(--dur-fast) ease,
+    border-color var(--dur-fast) ease,
+    color var(--dur-fast) ease,
+    transform var(--dur-fast) var(--ease-out),
+    box-shadow var(--dur-fast) ease,
+    filter var(--dur-fast) ease;
+}
+
+.btn svg {
+  transition: transform var(--dur-fast) var(--ease-out);
+}
+
+.btn:hover:not(:disabled) svg {
+  transform: translateX(3px);
+}
+
+.btn:active:not(:disabled) {
+  transform: scale(0.985);
 }
 
 .question-map__item {
@@ -203,24 +204,6 @@ body,
   transform: translateY(-1px);
 }
 
-.question-map__item--current {
-  box-shadow: 0 0 0 2px var(--color-accent);
-}
-
-.progress__bar {
-  background: var(--color-accent);
-  transition: width var(--dur-base) var(--ease-out);
-}
-
-.loading-state__skeleton span {
-  animation: skeleton-pulse 1.4s ease-in-out infinite;
-}
-
-.theme-toggle {
-  position: relative;
-  overflow: hidden;
-}
-
 .theme-toggle__icon {
   display: inline-flex;
   align-items: center;
@@ -232,73 +215,23 @@ body,
   transform: rotate(18deg);
 }
 
-.theme-toggle--night .theme-toggle__icon {
-  color: var(--color-accent);
-}
-
 .theme-toggle__label {
   font-size: var(--text-14);
   font-weight: 600;
 }
 
-.btn {
-  transition:
-    background-color var(--dur-fast) ease,
-    border-color var(--dur-fast) ease,
-    color var(--dur-fast) ease,
-    transform var(--dur-fast) ease,
-    box-shadow var(--dur-fast) ease;
+.loading-state__skeleton span {
+  animation: skeleton-pulse 1.4s ease-in-out infinite;
 }
 
-.btn svg {
-  transition: transform var(--dur-fast) var(--ease-out);
+/* Paused automatically while the tab is hidden. */
+:root[data-visibility='hidden'] *,
+:root[data-visibility='hidden'] *::before,
+:root[data-visibility='hidden'] *::after {
+  animation-play-state: paused !important;
 }
 
-.btn:hover:not(:disabled) svg {
-  transform: translateX(2px);
-}
-
-.level-card,
-.card,
-.info-item {
-  transition:
-    transform var(--dur-base) var(--ease-out),
-    box-shadow var(--dur-base) ease,
-    background-color var(--dur-slow) ease,
-    border-color var(--dur-slow) ease;
-}
-
-.level-card:hover {
-  box-shadow: var(--shadow-hover);
-}
-
-.version-card:active,
-.option:active,
-.btn:active:not(:disabled) {
-  transition-duration: 60ms;
-}
-
-/* Navigation link underline for legacy inline links (kept subtle). */
-.nav-link::after {
-  content: '';
-  position: absolute;
-  left: var(--space-3);
-  right: var(--space-3);
-  bottom: 6px;
-  height: 2px;
-  border-radius: var(--radius-pill);
-  background: var(--color-accent);
-  transform: scaleX(0);
-  transform-origin: left center;
-  transition: transform var(--dur-base) var(--ease-out);
-}
-
-.nav-link:hover::after,
-.nav-link--active::after {
-  transform: scaleX(1);
-}
-
-/* Stored animation preference. */
+/* Reduced motion: one consolidated block for both stored and system settings. */
 :root[data-motion='reduced'] *,
 :root[data-motion='reduced'] *::before,
 :root[data-motion='reduced'] *::after {
@@ -309,8 +242,11 @@ body,
   scroll-behavior: auto !important;
 }
 
-/* System reduced-motion preference always wins. */
 @media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
   *,
   *::before,
   *::after {

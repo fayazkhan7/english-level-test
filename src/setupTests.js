@@ -58,6 +58,11 @@ if (typeof window.matchMedia === 'undefined') {
 // jsdom does not implement scrolling; the shell scrolls to the top on route change.
 window.scrollTo = () => {};
 
+// jsdom has no 2D canvas; the constellation renders only in real browsers.
+if (typeof HTMLCanvasElement !== 'undefined') {
+  HTMLCanvasElement.prototype.getContext = () => null;
+}
+
 // React Router's data router builds a Request with jsdom's AbortSignal. Node's
 // undici Request rejects cross-realm signals, so use a small compatible shim in
 // tests. Production runs in a browser where Request and AbortSignal share a realm.

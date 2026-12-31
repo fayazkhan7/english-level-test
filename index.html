@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f5f1e8" />
+    <meta name="theme-color" content="#f5f0e6" />
     <title>Lingua — English Proficiency Assessment</title>
     <meta
       name="description"
@@ -39,7 +39,7 @@
           var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
           var resolved = theme === 'sepia' ? 'sepia' : theme === 'dark' || (theme === 'system' && prefersDark) ? 'dark' : 'light';
           var dataTheme = resolved === 'dark' ? 'midnight' : resolved === 'sepia' ? 'sepia' : 'daylight';
-          var themeColors = { light: '#f5f1e8', dark: '#131210', sepia: '#e9dcc3' };
+          var themeColors = { light: '#f5f0e6', dark: '#0d0e13', sepia: '#ecdfc6' };
           document.documentElement.dataset.theme = dataTheme;
           document.documentElement.dataset.motion = animations ? 'full' : 'reduced';
           document.documentElement.style.colorScheme = resolved === 'dark' ? 'dark' : 'light';

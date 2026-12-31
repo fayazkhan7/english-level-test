@@ -45,6 +45,7 @@ export function Accordion({ items, allowMultiple = false, defaultOpen = 0 }) {
               id={panelId}
               role="region"
               aria-labelledby={buttonId}
+              aria-hidden={!isOpen}
               className="accordion__panel"
             >
               <div className="accordion__panel-inner">

@@ -223,56 +223,60 @@ export default function TestSetup() {
           </div>
 
           <aside className="setup-aside" aria-label="Start test">
-            <div className="setup-summary">
-              <div>
-                <p className="eyebrow">Ready when you are</p>
-                <h2>Version {version}</h2>
+            <div className="setup-sticky">
+              <div className="setup-summary">
+                <div>
+                  <p className="eyebrow">Ready when you are</p>
+                  <h2>Version {version}</h2>
+                </div>
+                <dl className="setup-summary__facts">
+                  <div>
+                    <dt>Questions</dt>
+                    <dd>{TOTAL_QUESTIONS}</dd>
+                  </div>
+                  <div>
+                    <dt>Timer mode</dt>
+                    <dd>{timerMode === 'extended' ? 'Extended (2×)' : 'Standard'}</dd>
+                  </div>
+                  <div>
+                    <dt>Time schedule</dt>
+                    <dd>{timerSchedule}</dd>
+                  </div>
+                  <div>
+                    <dt>Estimated time</dt>
+                    <dd>{timerMode === 'extended' ? ESTIMATED_EXAM_MINUTES * 2 : ESTIMATED_EXAM_MINUTES} minutes</dd>
+                  </div>
+                </dl>
+                <Button onClick={handleStart} loading={submitting} fullWidth size="lg">
+                  {submitting ? 'Starting test…' : 'Start test'}
+                  {!submitting ? <ArrowRight size={18} aria-hidden="true" /> : null}
+                </Button>
+                <p className="setup-summary__note">
+                  Estimated time is based on the full limit. Timer preferences can be changed in Settings before starting.
+                </p>
               </div>
-              <dl className="setup-summary__facts">
-                <div>
-                  <dt>Questions</dt>
-                  <dd>{TOTAL_QUESTIONS}</dd>
-                </div>
-                <div>
-                  <dt>Timer mode</dt>
-                  <dd>{timerMode === 'extended' ? 'Extended (2×)' : 'Standard'}</dd>
-                </div>
-                <div>
-                  <dt>Time schedule</dt>
-                  <dd>{timerSchedule}</dd>
-                </div>
-                <div>
-                  <dt>Estimated time</dt>
-                  <dd>{timerMode === 'extended' ? ESTIMATED_EXAM_MINUTES * 2 : ESTIMATED_EXAM_MINUTES} minutes</dd>
-                </div>
-              </dl>
-              <Button onClick={handleStart} loading={submitting} fullWidth size="lg">
-                {submitting ? 'Starting test…' : 'Start test'}
-                {!submitting ? <ArrowRight size={18} aria-hidden="true" /> : null}
-              </Button>
-              <p className="setup-summary__note">
-                Estimated time is based on the full limit. Timer preferences can be changed in Settings before starting.
-              </p>
             </div>
-
-            <div className="setup-block">
-              <SectionHeading
-                eyebrow="Scoring"
-                title="How scoring works"
-                description="Overall accuracy is correct ÷ answered. A level is mastered with at least 5 answered items at 70% accuracy, and lower levels must be mastered before a higher level is awarded."
-              />
-              <Button variant="ghost" to="/about#scoring">
-                Read the methodology
-                <ArrowRight size={16} aria-hidden="true" />
-              </Button>
-            </div>
-
-            <InlineNotice tone="info">
-              Running out of time is part of the assessment. When the timer reaches zero, the question is
-              recorded as unanswered and the exam moves on automatically.
-            </InlineNotice>
           </aside>
         </div>
+
+        <section className="setup-support" aria-label="Scoring and timing">
+          <div className="setup-block">
+            <SectionHeading
+              eyebrow="Scoring"
+              title="How scoring works"
+              description="Overall accuracy is correct ÷ answered. A level is mastered with at least 5 answered items at 70% accuracy, and lower levels must be mastered before a higher level is awarded."
+            />
+            <Button variant="ghost" to="/about#scoring">
+              Read the methodology
+              <ArrowRight size={16} aria-hidden="true" />
+            </Button>
+          </div>
+
+          <InlineNotice tone="info">
+            Running out of time is part of the assessment. When the timer reaches zero, the question is
+            recorded as unanswered and the exam moves on automatically.
+          </InlineNotice>
+        </section>
       </div>
     </div>
   );

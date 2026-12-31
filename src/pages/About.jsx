@@ -167,15 +167,15 @@ export default function About() {
           </div>
           <div className="about-prose">
             <p>
-              Lingua is a static front-end application with no backend, database, account system, or API.
-              Your results, draft attempt, and settings are saved only in this browser's localStorage.
-              You can delete individual attempts or clear all history from My Results or Settings. No
-              personal information is collected or transmitted.
+              Lingua has no account system, no server, and no analytics. Your results, unfinished attempt,
+              and preferences are saved only in this browser on this device. You can delete individual
+              attempts or clear all history from My Results or Settings. No personal information is
+              collected or transmitted.
             </p>
           </div>
           <div className="guide-grid guide-grid--two">
             <Card>
-              <CardHeader icon={Database} title="Versioned local storage" description="Data is stored under Lingua-specific versioned keys." />
+              <CardHeader icon={Database} title="Saved in this browser" description="Your data stays on this device and is never uploaded." />
               <ul className="check-list">
                 <li><span><strong>History</strong> Up to 50 saved attempts for review and comparison.</span></li>
                 <li><span><strong>Draft</strong> One unfinished attempt so answers survive reloads.</span></li>
@@ -183,10 +183,10 @@ export default function About() {
               </ul>
             </Card>
             <Card>
-              <CardHeader icon={ShieldCheck} title="Static GitHub Pages hosting" description="No server-side processing is required." />
+              <CardHeader icon={ShieldCheck} title="Works fully in your browser" description="No server-side processing is required." />
               <p>
-                The production build uses Vite base paths and an SPA fallback so routes continue to work
-                on static hosting. All scoring runs in your browser.
+                Lingua is delivered as static files, and every score, level estimate, and recommendation is
+                calculated on your device. Pages and saved settings keep working when you return or refresh.
               </p>
               <div className="button-row">
                 <Button to="/test" size="sm">Start English Test <ArrowRight size={16} aria-hidden="true" /></Button>

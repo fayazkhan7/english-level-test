@@ -13,6 +13,7 @@ import {
   QUESTION_COUNTS,
   QUESTION_TIME_SCHEDULE_LABEL,
   TOTAL_QUESTIONS,
+  VERSION_COUNT,
 } from '../engine/constants.js';
 
 const TABLE_ROWS = LEVELS.map((level) => {
@@ -133,7 +134,7 @@ export default function CefrLevels() {
             description="A quick overview of the typical focus and capability at each level."
             id="comparison-heading"
           />
-          <div className="table-wrap">
+          <div className="table-wrap table-wrap--responsive">
             <table className="data-table">
               <caption className="sr-only">Comparison of CEFR levels, focus, and example capabilities</caption>
               <thead>
@@ -156,6 +157,24 @@ export default function CefrLevels() {
                 ))}
               </tbody>
             </table>
+          </div>
+          <div className="mobile-cards">
+            {TABLE_ROWS.map((row) => (
+              <article className="mobile-card" key={row.level}>
+                <div className="mobile-card__head">
+                  <span className={`table-level table-level--${row.level.toLowerCase()}`}>{row.level}</span>
+                  <strong>{row.name}</strong>
+                </div>
+                <dl className="mobile-card__row">
+                  <dt>Typical focus</dt>
+                  <dd>{row.focus}</dd>
+                </dl>
+                <dl className="mobile-card__row">
+                  <dt>Example capability</dt>
+                  <dd>{row.example}</dd>
+                </dl>
+              </article>
+            ))}
           </div>
         </section>
 
@@ -184,7 +203,7 @@ export default function CefrLevels() {
               </dd>
             </div>
             <div>
-              <dt>Ten test versions</dt>
+              <dt>{VERSION_COUNT} test versions</dt>
               <dd>
                 Each version draws a different set of single-sentence items from the bank while preserving
                 the level distribution and the staged time limits ({QUESTION_TIME_SCHEDULE_LABEL}).

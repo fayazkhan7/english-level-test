@@ -11,9 +11,9 @@ import { TIMER_MODE_INFO, TIMER_MODES } from '../engine/constants.js';
 import { clearHistory, loadHistory } from '../services/storageService.js';
 
 const THEME_OPTIONS = [
-  { id: 'light', label: 'Light', icon: Sun, description: 'Ivory paper, ink-black type, and an oxblood accent.' },
-  { id: 'sepia', label: 'Sepia', icon: BookOpen, description: 'Aged parchment, umber type, and a burnt-sienna accent.' },
-  { id: 'dark', label: 'Dark', icon: Moon, description: 'Warm charcoal, paper-white type, and a terracotta accent.' },
+  { id: 'light', label: 'Light', icon: Sun, description: 'Warm paper, deep ink, and a vivid vermilion accent.' },
+  { id: 'sepia', label: 'Sepia', icon: BookOpen, description: 'Parchment tones with umber ink and a burnt-sienna accent.' },
+  { id: 'dark', label: 'Dark', icon: Moon, description: 'Deep ink canvas with warm paper type and ember accents.' },
   { id: 'system', label: 'System', icon: Monitor, description: 'Follow your device appearance automatically.' },
 ];
 
@@ -40,7 +40,7 @@ export default function SettingsPage() {
       <PageIntro
         eyebrow="Settings"
         title="Appearance, motion, timer, and local data"
-        description="Preferences are stored on this device in a versioned local storage entry. Changes apply immediately."
+        description="Preferences are saved on this device and apply immediately."
       />
 
       <div className="container page-sections settings-layout">
@@ -90,7 +90,7 @@ export default function SettingsPage() {
             <span className="settings-switch__track" aria-hidden="true"><span /></span>
             <span className="settings-switch__text">
               <strong>Enable interface animations</strong>
-              <small>Lightweight fades, hover transitions, progress bars, and sidebar transitions. System <code>prefers-reduced-motion</code> is always respected.</small>
+              <small>Lightweight fades, hover transitions, progress bars, chart fills, and menu motion. If your device asks for reduced motion, animations turn off automatically.</small>
             </span>
           </label>
           <p className="settings-note">Current motion preference: <Badge tone={settings.animations ? 'success' : 'soft'}>{settings.animations ? 'Full (unless system requests reduced motion)' : 'Reduced'}</Badge></p>

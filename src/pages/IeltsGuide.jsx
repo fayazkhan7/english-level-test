@@ -64,7 +64,7 @@ export default function IeltsGuide() {
             description="The mapping gives a range with explicit uncertainty. A midpoint is rounded to the nearest half band only when the full range is shown alongside it."
             id="mapping-heading"
           />
-          <div className="table-wrap">
+          <div className="table-wrap table-wrap--responsive">
             <table className="data-table">
               <caption className="sr-only">Indicative IELTS ranges for CEFR levels</caption>
               <thead>
@@ -97,6 +97,33 @@ export default function IeltsGuide() {
                 })}
               </tbody>
             </table>
+          </div>
+          <div className="mobile-cards">
+            {RANGE_ROWS.map((row) => {
+              const hasRange = typeof row.min === 'number';
+              const midpoint = hasRange ? Math.round(((row.min + row.max) / 2 + Number.EPSILON) * 2) / 2 : null;
+              const uncertainty = hasRange ? (row.max - row.min) / 2 : null;
+              return (
+                <article className="mobile-card" key={row.level}>
+                  <div className="mobile-card__head">
+                    <span className={`table-level table-level--${row.level.toLowerCase()}`}>{row.level}</span>
+                    {hasRange ? (
+                      <Badge tone="info">{row.min.toFixed(1)}–{row.max.toFixed(1)}</Badge>
+                    ) : (
+                      <Badge tone="soft">Not estimated</Badge>
+                    )}
+                  </div>
+                  <dl className="mobile-card__row">
+                    <dt>Rounded midpoint</dt>
+                    <dd>{hasRange ? `${midpoint.toFixed(1)} ± ${uncertainty.toFixed(2)}` : '—'}</dd>
+                  </dl>
+                  <dl className="mobile-card__row">
+                    <dt>Notes</dt>
+                    <dd>{row.note}</dd>
+                  </dl>
+                </article>
+              );
+            })}
           </div>
         </section>
 

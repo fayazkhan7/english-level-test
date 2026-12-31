@@ -13,10 +13,20 @@ Created and maintained by **Fayyaz Khan** — [fayazkhanisf@gmail.com](mailto:fa
 - CEFR placement: each level needs at least 5 answered items and 70% accuracy (`correct / answered`); lower levels are prerequisites; unanswered items never count as correct.
 - Indicative IELTS mapping only for B1–C2 (`4.0–5.0`, `5.5–6.5`, `7.0–8.0`, `8.5–9.0`); A1/A2 receive no fabricated band. Listening, Reading, Writing, and Speaking are reported as **Not assessed**.
 - Review every answer, per-level and per-category breakdown, strongest/weakest areas, confidence and evidence coverage.
-- Local versioned history (up to 50 attempts) with side-by-side comparison, delete, and clear.
+- Local history (up to 50 attempts) with side-by-side comparison, delete, and clear.
 - Learning recommendations generated from the result's level and category evidence.
+- Top navigation across all eight destinations: Dashboard, Start English Test, My Results, Learning Recommendations, CEFR Guide, IELTS Guide, Settings, and About Lingua. The collapsed mobile menu traps focus, closes on Escape or route change, locks background scroll, and restores focus.
+- Home page with a pointer- and touch-reactive "word constellation" canvas hero, a single primary start/resume action, a labelled sample question kept outside the exam bank, an interactive A1–C2 level explorer, a three-step explanation, and real saved progress only.
 - CEFR Guide, IELTS Guide, Settings (Light, Sepia, Dark, or System theme, animation preference, timer mode, clear history, reset), and About pages.
 - Custom SPA fallback for static GitHub Pages hosting.
+
+## Design system
+
+- **Spectrum palette** with three themes: Daylight (warm paper, deep ink, vermilion accent), Midnight (deep ink canvas, warm paper type, ember accent), and Sepia (parchment and burnt sienna). Tokens live in `src/styles/tokens.css` and no third-party assets are requested at runtime.
+- **Typography**: self-hosted Inter Variable for text and Bricolage Grotesque for display, both bundled as woff2 files under `src/assets/fonts/` with system fallbacks.
+- **Stylesheets**: `tokens.css` (variables and themes), `base.css` (reset, typography, tables, mobile cards), `components.css` (buttons, cards, badges, progress, level scale, modal), `pages.css` (setup, exam, results, guides, settings, about), `lingua.css` (shell, top navigation, footer, home), and `animations.css` (motion layer).
+- **Motion**: short page and scroll reveals, hover/press feedback, chart growth, score ring draw and number count-up. Motion is disabled under `prefers-reduced-motion` and the in-app reduced-motion setting, and pauses while the tab is hidden. Exam options respond instantly (opacity-only transitions capped at 120 ms, no stagger).
+- **Accessibility**: semantic landmarks, skip link, visible focus styles, 44 px minimum touch targets, responsive stacked tables on small screens, and no horizontal overflow from 360 px to 1440 px.
 
 ## Getting started
 
@@ -53,7 +63,7 @@ The project is configured for a project site at `https://<user>.github.io/englis
 ### Base path
 
 - `vite.config.js` sets `base` to `/english-level-test/` for production builds and `/` for development/test.
-- `index.html` uses `%BASE_URL%` for the favicon and the SPA redirect restore script.
+- `index.html` uses `%BASE_URL%` for the favicon and the SPA redirect restore script, and applies the saved theme before first paint.
 - `public/404.html` handles GitHub Pages' 404 response for deep links (for example `/english-level-test/results/<id>`), redirecting to `index.html?redirect=<path>`, which `index.html` restores before React boots. `public/.nojekyll` prevents Jekyll processing.
 
 If you deploy at the domain root or rename the repository, update the production `base` in
@@ -68,7 +78,7 @@ Lingua stores data only in the current browser under versioned keys:
 - `lingua:last-result:v1` — latest result shortcut
 - `lingua:settings:v1` — theme, animations, timer mode
 - `lingua:attempt-versions:v1` — version selection
-- `lingua:sidebar:v1` — sidebar collapsed state
+- `lingua:sidebar:v1` — legacy sidebar state, kept so existing data is not orphaned (the sidebar was replaced by top navigation)
 
 Legacy `english-level-test:*` entries are migrated on first load.
 
@@ -76,14 +86,15 @@ Legacy `english-level-test:*` entries are migrated on first load.
 
 ```
 src/
-  components/   brand, layout (sidebar shell), and UI primitives
+  assets/fonts/ self-hosted Inter Variable and Bricolage Grotesque (woff2)
+  components/   brand, layout (top navigation shell + footer), home components, UI primitives
   data/         CEFR metadata and the stratified question bank (JSON)
   engine/       scoring, CEFR, IELTS, difficulty, recommendations, formatters
   hooks/        useExamSession (timers, drafts, submission)
   pages/        Dashboard, TestSetup, Exam, Results, MyResults, Recommendations, guides, Settings, About
   services/     storageService (versioned localStorage)
   settings/     SettingsProvider (theme, motion, timer preferences)
-  styles/       tokens, base, components, pages, animations, lingua shell
+  styles/       tokens, base, components, pages, lingua shell, animations
 tests/          engine, storage, and UI/functional tests
 scripts/        question bank validation
 public/         favicon, 404 fallback, .nojekyll

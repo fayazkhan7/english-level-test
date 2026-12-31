@@ -29,6 +29,7 @@ import { ProgressBar } from '../components/ui/ProgressBar.jsx';
 import { SectionHeading } from '../components/ui/SectionHeading.jsx';
 import { EmptyState, ErrorState, InlineNotice } from '../components/ui/States.jsx';
 import { HighlightedText } from '../components/ui/HighlightedText.jsx';
+import { CountUp } from '../components/ui/CountUp.jsx';
 import {
   CATEGORY_INFO,
   QUESTION_TIME_RANGE_LABEL,
@@ -254,7 +255,9 @@ export default function Results() {
           </div>
           <div className="results-hero__score">
             <ScoreRing value={result.percentage ?? 0} label={`Overall accuracy ${Math.round(result.percentage ?? 0)} percent`} size={200} stroke={14}>
-              <strong className="results-hero__percent">{Math.round(result.percentage ?? 0)}%</strong>
+              <strong className="results-hero__percent">
+                <CountUp value={Math.round(result.percentage ?? 0)} suffix="%" />
+              </strong>
               <span>accuracy</span>
             </ScoreRing>
           </div>
@@ -295,7 +298,7 @@ export default function Results() {
             {levelData.length > 0 ? (
               <details className="result-details">
                 <summary>How the level was estimated</summary>
-                <div className="table-wrap">
+                <div className="table-wrap table-wrap--responsive">
                   <table className="data-table data-table--compact">
                     <caption className="sr-only">CEFR level evidence, accuracy, and mastery</caption>
                     <thead>
@@ -325,6 +328,26 @@ export default function Results() {
                       ))}
                     </tbody>
                   </table>
+                </div>
+                <div className="mobile-cards result-details__cards">
+                  {levelData.map((entry) => (
+                    <article className="mobile-card" key={entry.level}>
+                      <div className="mobile-card__head">
+                        <span className={`table-level table-level--${entry.level.toLowerCase()}`}>{entry.level}</span>
+                        <Badge tone={entry.mastered ? 'success' : entry.sufficientEvidence ? 'warning' : 'soft'}>
+                          {entry.mastered ? 'Mastered' : entry.sufficientEvidence ? 'Not reached' : 'Insufficient items'}
+                        </Badge>
+                      </div>
+                      <dl className="mobile-card__row">
+                        <dt>Correct / answered / unanswered</dt>
+                        <dd>{entry.correct} / {entry.answered ?? 0} / {entry.unanswered ?? 0}</dd>
+                      </dl>
+                      <dl className="mobile-card__row">
+                        <dt>Accuracy</dt>
+                        <dd>{Math.round((entry.accuracy ?? 0) * 100)}%</dd>
+                      </dl>
+                    </article>
+                  ))}
                 </div>
               </details>
             ) : null}
@@ -423,7 +446,7 @@ export default function Results() {
 
             <Card>
               <CardHeader icon={CircleHelp} title="IELTS skills" description="Every IELTS skill is outside the scope of this assessment." />
-              <div className="table-wrap">
+              <div className="table-wrap table-wrap--responsive">
                 <table className="data-table data-table--compact">
                   <caption className="sr-only">IELTS skills assessment status</caption>
                   <thead>
@@ -439,6 +462,20 @@ export default function Results() {
                     ))}
                   </tbody>
                 </table>
+              </div>
+              <div className="mobile-cards">
+                {(ielts.skills ?? []).map((item) => (
+                  <article className="mobile-card" key={item.skill}>
+                    <div className="mobile-card__head">
+                      <strong>{item.skill}</strong>
+                      <Badge tone="soft">{item.status}</Badge>
+                    </div>
+                    <dl className="mobile-card__row">
+                      <dt>Why</dt>
+                      <dd>{item.note}</dd>
+                    </dl>
+                  </article>
+                ))}
               </div>
             </Card>
           </div>
