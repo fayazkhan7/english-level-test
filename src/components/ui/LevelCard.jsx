@@ -24,11 +24,11 @@ export function LevelCard({ level, expanded = false, to = '/cefr', showExamples 
 
       <div className="level-card__abilities">
         <div className="level-card__ability">
-          <h4>Grammar</h4>
+          <h3>Grammar</h3>
           <ul>{detail.grammar.slice(0, expanded ? detail.grammar.length : 2).map((item) => <li key={item}>{item}</li>)}</ul>
         </div>
         <div className="level-card__ability">
-          <h4>Vocabulary</h4>
+          <h3>Vocabulary</h3>
           <ul>{detail.vocabulary.slice(0, expanded ? detail.vocabulary.length : 2).map((item) => <li key={item}>{item}</li>)}</ul>
         </div>
       </div>
@@ -36,12 +36,12 @@ export function LevelCard({ level, expanded = false, to = '/cefr', showExamples 
       {expanded ? (
         <>
           <div className="level-card__ability">
-            <h4>Communication</h4>
+            <h3>Communication</h3>
             <ul>{detail.communication.map((item) => <li key={item}>{item}</li>)}</ul>
           </div>
           {showExamples ? (
             <div className="level-card__ability">
-              <h4>Example capabilities</h4>
+              <h3>Example capabilities</h3>
               <ul>{detail.examples.map((item) => <li key={item}>{item}</li>)}</ul>
             </div>
           ) : null}

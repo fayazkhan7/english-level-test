@@ -619,7 +619,7 @@
   }
 }
 
-.level-card__ability h4 {
+.level-card__ability h3 {
   margin-bottom: var(--space-2);
   font-family: var(--font-sans);
   font-size: var(--text-12);

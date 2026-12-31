@@ -2,17 +2,17 @@ import { describe, expect, test } from 'vitest';
 import {
   answerQuestion,
   createAttempt,
-  createExam,
   ensureDeadline,
   isEligibleExamQuestion,
   moveTo,
   nextQuestion,
   previousQuestion,
-  QUESTION_BANK,
   submitAttempt,
   timeoutQuestion,
   validateExam,
 } from '../src/engine/examinationEngine.js';
+import { createExam } from '../src/engine/examBuilder.js';
+import { QUESTION_BANK } from '../src/engine/questionBank.js';
 import { validateQuestionBank } from '../src/engine/validation.js';
 import {
   CATEGORIES,

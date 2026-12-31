@@ -35,9 +35,9 @@ import {
 import {
   answerQuestion,
   createAttempt,
-  createExam,
   submitAttempt,
 } from '../src/engine/examinationEngine.js';
+import { createExam } from '../src/engine/examBuilder.js';
 
 const originalMatchMedia = window.matchMedia;
 

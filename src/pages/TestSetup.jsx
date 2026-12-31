@@ -26,7 +26,7 @@ import {
   VERSION_COUNT,
   getTimerMultiplier,
 } from '../engine/constants.js';
-import { createAttempt, createExam } from '../engine/examinationEngine.js';
+import { createAttempt } from '../engine/examinationEngine.js';
 import {
   getAttemptVersions,
   loadDraft,
@@ -58,6 +58,7 @@ export default function TestSetup() {
     setError('');
     setSubmitting(true);
     try {
+      const { createExam } = await import('../engine/examBuilder.js');
       const rotation = attempts[version] ?? 0;
       const recentIds = new Set(
         loadHistory()
