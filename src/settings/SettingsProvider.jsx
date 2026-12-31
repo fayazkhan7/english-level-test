@@ -3,27 +3,48 @@ import { LEGACY_STORAGE_KEYS, STORAGE_KEYS } from '../services/storageService.js
 
 export const SETTINGS_STORAGE_KEY = STORAGE_KEYS.settings;
 export const THEME_STORAGE_KEY = SETTINGS_STORAGE_KEY;
-export const THEME_IDS = ['light', 'dark', 'system'];
+export const THEME_IDS = ['light', 'dark', 'sepia', 'system'];
 
 export const THEMES = {
   light: {
     id: 'light',
     label: 'Light',
-    description: 'Warm paper surfaces with a classic blue accent.',
+    description: 'Ivory paper, ink-black type, and an oxblood accent.',
     colorScheme: 'light',
+    dataTheme: 'daylight',
+    themeColor: '#f5f1e8',
   },
   dark: {
     id: 'dark',
     label: 'Dark',
-    description: 'Deep navy surfaces with violet and teal accents.',
+    description: 'Warm charcoal, paper-white type, and a terracotta accent.',
     colorScheme: 'dark',
+    dataTheme: 'midnight',
+    themeColor: '#131210',
+  },
+  sepia: {
+    id: 'sepia',
+    label: 'Sepia',
+    description: 'Aged parchment, umber type, and a burnt-sienna accent.',
+    colorScheme: 'light',
+    dataTheme: 'sepia',
+    themeColor: '#e9dcc3',
   },
   system: {
     id: 'system',
     label: 'System',
     description: 'Follow your device appearance setting.',
     colorScheme: 'system',
+    dataTheme: null,
+    themeColor: null,
   },
+};
+
+export const VISUAL_THEME_IDS = ['light', 'sepia', 'dark'];
+export const THEME_DATA_ATTRIBUTES = {
+  light: 'daylight',
+  dark: 'midnight',
+  sepia: 'sepia',
 };
 
 export const DEFAULT_SETTINGS = Object.freeze({
@@ -63,19 +84,26 @@ export function getSystemPrefersDark() {
 }
 
 export function resolveTheme(theme, systemPrefersDark = getSystemPrefersDark()) {
-  if (theme === 'light' || theme === 'dark') return theme;
+  if (theme === 'light' || theme === 'dark' || theme === 'sepia') return theme;
   return systemPrefersDark ? 'dark' : 'light';
+}
+
+export function getNextTheme(theme, resolvedTheme = resolveTheme(theme)) {
+  const current = theme === 'system' ? resolvedTheme : theme;
+  const index = VISUAL_THEME_IDS.indexOf(current);
+  return VISUAL_THEME_IDS[(index + 1) % VISUAL_THEME_IDS.length];
 }
 
 function applyToDocument(settings, systemPrefersDark) {
   if (typeof document === 'undefined') return;
   const resolved = resolveTheme(settings.theme, systemPrefersDark);
-  document.documentElement.dataset.theme = resolved === 'dark' ? 'midnight' : 'daylight';
+  const info = THEMES[resolved];
+  document.documentElement.dataset.theme = THEME_DATA_ATTRIBUTES[resolved];
   document.documentElement.dataset.themePreference = settings.theme;
   document.documentElement.dataset.motion = settings.animations ? 'full' : 'reduced';
-  document.documentElement.style.colorScheme = resolved === 'dark' ? 'dark' : 'light';
+  document.documentElement.style.colorScheme = info.colorScheme;
   const meta = document.querySelector('meta[name="theme-color"]');
-  if (meta) meta.setAttribute('content', resolved === 'dark' ? '#080b1a' : '#f7f5f0');
+  if (meta) meta.setAttribute('content', info.themeColor);
 }
 
 const SettingsContext = createContext({

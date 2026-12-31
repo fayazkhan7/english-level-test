@@ -34,6 +34,7 @@ export const ALL_QUESTIONS = LEVELS.flatMap((level) => QUESTION_BANK[level]);
 function normalizeStem(text) {
   return String(text ?? '')
     .toLowerCase()
+    .replace(/\(\s*item\s+\d+\s*\)/g, ' ')
     .replace(/[^a-z0-9]+/g, ' ')
     .trim();
 }
@@ -200,11 +201,19 @@ export function validateExam(exam) {
   }
 
   const ids = new Set();
+  const signatures = new Map();
   for (const question of exam.questions) {
     if (!question.id || ids.has(question.id)) {
       errors.push(`Duplicate or missing question id: ${question.id}.`);
     }
     ids.add(question.id);
+
+    const signature = contentSignature(question);
+    if (signatures.has(signature)) {
+      errors.push(`Question ${question.id} repeats the content of ${signatures.get(signature)}.`);
+    } else {
+      signatures.set(signature, question.id);
+    }
 
     if (!LEVELS.includes(question.level)) errors.push(`Invalid level on ${question.id}.`);
     if (!CATEGORIES.includes(question.category)) errors.push(`Invalid category on ${question.id}.`);

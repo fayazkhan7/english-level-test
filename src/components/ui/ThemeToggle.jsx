@@ -1,26 +1,39 @@
-import { Moon, Sun } from 'lucide-react';
+import { BookOpen, Moon, Sun } from 'lucide-react';
 import { IconButton } from './IconButton.jsx';
-import { useSettings } from '../../settings/SettingsProvider.jsx';
+import {
+  THEMES,
+  getNextTheme,
+  useSettings,
+} from '../../settings/SettingsProvider.jsx';
 import { cn } from '../../utils/cn.js';
 
+const THEME_ICONS = {
+  light: Sun,
+  sepia: BookOpen,
+  dark: Moon,
+};
+
 export function ThemeToggle({ className, showLabel = false }) {
-  const { resolvedTheme, setTheme } = useSettings();
-  const isDark = resolvedTheme === 'dark';
-  const nextTheme = isDark ? 'light' : 'dark';
-  const nextLabel = isDark ? 'Light' : 'Dark';
+  const { settings, resolvedTheme, setTheme } = useSettings();
+  const current = settings.theme === 'system' ? resolvedTheme : settings.theme;
+  const nextTheme = getNextTheme(settings.theme, resolvedTheme);
+  const nextLabel = THEMES[nextTheme].label;
+  const currentLabel = settings.theme === 'system'
+    ? `${THEMES[resolvedTheme].label} (system)`
+    : THEMES[current].label;
+  const Icon = THEME_ICONS[current] ?? Sun;
 
   return (
     <IconButton
       label={`Switch to ${nextLabel} theme`}
-      title={`Theme: ${isDark ? 'Dark' : 'Light'} — switch to ${nextLabel}`}
-      className={cn('theme-toggle', isDark && 'theme-toggle--night', className)}
+      title={`Theme: ${currentLabel} — switch to ${nextLabel}`}
+      className={cn('theme-toggle', `theme-toggle--${current}`, className)}
       onClick={() => setTheme(nextTheme)}
-      aria-pressed={isDark}
     >
       <span className="theme-toggle__icon" aria-hidden="true">
-        {isDark ? <Moon size={18} /> : <Sun size={18} />}
+        <Icon size={18} />
       </span>
-      {showLabel ? <span className="theme-toggle__label">{isDark ? 'Dark' : 'Light'}</span> : null}
+      {showLabel ? <span className="theme-toggle__label">{currentLabel}</span> : null}
     </IconButton>
   );
 }

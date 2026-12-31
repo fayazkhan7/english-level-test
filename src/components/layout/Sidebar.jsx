@@ -127,6 +127,9 @@ export function Sidebar({
                   aria-label={collapsed ? item.label : undefined}
                   className={({ isActive }) => `app-nav__link ${isActive ? 'app-nav__link--active' : ''}`.trim()}
                 >
+                  <span className="app-nav__index" aria-hidden="true">
+                    {String(index + 1).padStart(2, '0')}
+                  </span>
                   <Icon size={19} aria-hidden="true" className="app-nav__icon" />
                   <span className="app-nav__label">{item.label}</span>
                 </NavLink>
@@ -136,6 +139,7 @@ export function Sidebar({
         </ul>
       </nav>
 
+      <p className="app-sidebar__note">Local-first · stored on this device</p>
       <div className="app-sidebar__foot">
         <ThemeToggle />
         <IconButton

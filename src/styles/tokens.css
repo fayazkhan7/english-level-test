@@ -7,54 +7,58 @@
 }
 
 /*
- * Theme 1 — Daylight (default)
- * Warm paper surfaces, deep ink text, classic blue accent.
+ * Lingua design tokens.
+ * Three visual themes share one editorial system: warm paper, ink type, hairline
+ * rules, a serif display face, and a single restrained accent per theme.
+ *
+ * Theme 1 — Daylight (data-theme="daylight")
+ * Theme 2 — Midnight (data-theme="midnight")
+ * Theme 3 — Sepia (data-theme="sepia")
  */
 :root {
   color-scheme: light;
 
   /* Color tokens: Daylight */
-  --color-bg: #f7f5f0;
-  --color-surface: #ffffff;
-  --color-surface-muted: #efede6;
-  --color-text: #151a22;
-  --color-text-soft: #39424f;
-  --color-text-muted: #5b6675;
-  --color-border: #ddd8cd;
-  --color-border-strong: #bfb8a9;
-  --color-accent: #0a58ca;
-  --color-accent-hover: #0846a6;
-  --color-accent-soft: #e8f0fc;
-  --color-on-accent: #ffffff;
-  --color-accent-contrast: #0a58ca;
-  --color-success: #0f766e;
-  --color-success-bg: #e3f3ef;
-  --color-success-text: #0a5a54;
-  --color-warning: #b45309;
-  --color-warning-bg: #fbf0dc;
-  --color-warning-text: #7a3a05;
-  --color-danger: #b91c1c;
-  --color-danger-bg: #fbe9e7;
-  --color-danger-text: #8a1414;
-  --color-focus: #0a58ca;
-  --color-bg-glow-1: rgba(10, 88, 202, 0.12);
-  --color-bg-glow-2: rgba(180, 83, 9, 0.1);
-  --color-header-glass: rgba(255, 255, 255, 0.86);
+  --color-bg: #f5f1e8;
+  --color-surface: #fffdf8;
+  --color-surface-muted: #ece6d9;
+  --color-text: #1b1a17;
+  --color-text-soft: #38352f;
+  --color-text-muted: #625d53;
+  --color-border: #dcd4c3;
+  --color-border-strong: #b6ab96;
+  --color-accent: #9b2c1f;
+  --color-accent-hover: #7f2117;
+  --color-accent-soft: #f3e3de;
+  --color-on-accent: #fffdf8;
+  --color-accent-contrast: #9b2c1f;
+  --color-success: #2f6b4f;
+  --color-success-bg: #e3efe8;
+  --color-success-text: #1f5139;
+  --color-warning: #9a5b0b;
+  --color-warning-bg: #f7ecd8;
+  --color-warning-text: #6f4107;
+  --color-danger: #a1251b;
+  --color-danger-bg: #f6e2df;
+  --color-danger-text: #7a1a13;
+  --color-focus: #9b2c1f;
+  --color-header-glass: #fffdf8;
+  --color-overlay: rgba(27, 26, 23, 0.5);
 
   /* CEFR level colors */
-  --level-a1: #0369a1;
-  --level-a2: #0f766e;
-  --level-b1: #a64b08;
-  --level-b2: #b23a0b;
-  --level-c1: #6d28d9;
-  --level-c2: #b91c1c;
+  --level-a1: #2f6690;
+  --level-a2: #2f6b4f;
+  --level-b1: #94600d;
+  --level-b2: #a8451b;
+  --level-c1: #6f3d7f;
+  --level-c2: #9b2c1f;
 
   /* Chart colors */
-  --chart-1: #0f766e;
-  --chart-2: #b45309;
-  --chart-3: #0a58ca;
-  --chart-4: #6d28d9;
-  --chart-5: #9d174d;
+  --chart-1: #2f6b4f;
+  --chart-2: #94600d;
+  --chart-3: #2f6690;
+  --chart-4: #6f3d7f;
+  --chart-5: #9b2c1f;
 
   /* Spacing scale */
   --space-1: 4px;
@@ -75,85 +79,135 @@
   --text-24: 24px;
   --text-32: 32px;
   --text-48: 48px;
-  --leading-tight: 1.15;
-  --leading-snug: 1.35;
+  --leading-tight: 1.08;
+  --leading-snug: 1.32;
   --leading-body: 1.6;
 
   /* Radius and elevation */
-  --radius-sm: 8px;
-  --radius-md: 12px;
-  --radius-lg: 16px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
   --radius-pill: 999px;
-  --shadow-raised: 0 1px 2px rgba(21, 26, 34, 0.06), 0 4px 12px rgba(21, 26, 34, 0.05);
-  --shadow-hover: 0 10px 28px rgba(21, 26, 34, 0.12);
-  --shadow-overlay: 0 24px 64px rgba(21, 26, 34, 0.22);
+  --shadow-raised: 0 1px 2px rgba(27, 26, 23, 0.06);
+  --shadow-hover: 0 6px 18px rgba(27, 26, 23, 0.09);
+  --shadow-overlay: 0 22px 60px rgba(27, 26, 23, 0.24);
 
   /* Layout */
-  --container: 1160px;
+  --container: 1120px;
   --header-height: 64px;
 
   /* Motion */
   --dur-fast: 120ms;
   --dur-base: 180ms;
   --dur-slow: 280ms;
-  --dur-page: 420ms;
+  --dur-page: 360ms;
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-in: cubic-bezier(0.5, 0, 0.75, 0);
   --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
 
   /* Typography */
   --font-sans: 'Inter Variable', Inter, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif;
 }
 
 /*
  * Theme 2 — Midnight
- * Deep navy/indigo surfaces with violet and teal accents.
- * Applied when <html data-theme="midnight"> is set by ThemeProvider.
+ * Warm charcoal surfaces, paper-coloured ink, terracotta accent.
  */
 :root[data-theme='midnight'] {
   color-scheme: dark;
 
-  --color-bg: #080b1a;
-  --color-surface: #11162e;
-  --color-surface-muted: #1a2140;
-  --color-text: #f4f2ff;
-  --color-text-soft: #cfcbf0;
-  --color-text-muted: #9a97c4;
-  --color-border: #2b3160;
-  --color-border-strong: #434b83;
-  --color-accent: #a78bfa;
-  --color-accent-hover: #c4b5fd;
-  --color-accent-soft: #241c4d;
-  --color-on-accent: #0c0a1f;
-  --color-accent-contrast: #c4b5fd;
-  --color-success: #5eead4;
-  --color-success-bg: #0e2a2a;
-  --color-success-text: #99f6e4;
-  --color-warning: #fbbf24;
-  --color-warning-bg: #2d2210;
-  --color-warning-text: #fde68a;
-  --color-danger: #fb7185;
-  --color-danger-bg: #321724;
-  --color-danger-text: #fecdd3;
-  --color-focus: #c4b5fd;
-  --color-bg-glow-1: rgba(167, 139, 250, 0.22);
-  --color-bg-glow-2: rgba(45, 212, 191, 0.14);
-  --color-header-glass: rgba(17, 22, 46, 0.82);
+  --color-bg: #131210;
+  --color-surface: #1c1a17;
+  --color-surface-muted: #27241f;
+  --color-text: #f2ede2;
+  --color-text-soft: #d6cfc1;
+  --color-text-muted: #a69d8c;
+  --color-border: #35312a;
+  --color-border-strong: #554d41;
+  --color-accent: #e59a78;
+  --color-accent-hover: #f0b294;
+  --color-accent-soft: #3a2620;
+  --color-on-accent: #1c100b;
+  --color-accent-contrast: #f0b294;
+  --color-success: #7fc8a2;
+  --color-success-bg: #173025;
+  --color-success-text: #a9e2c3;
+  --color-warning: #e6b566;
+  --color-warning-bg: #33270f;
+  --color-warning-text: #f2d59d;
+  --color-danger: #ef8e80;
+  --color-danger-bg: #3a1c18;
+  --color-danger-text: #f6b7ae;
+  --color-focus: #f0b294;
+  --color-header-glass: #1c1a17;
+  --color-overlay: rgba(0, 0, 0, 0.62);
 
-  --level-a1: #38bdf8;
-  --level-a2: #2dd4bf;
-  --level-b1: #fbbf24;
-  --level-b2: #fb923c;
-  --level-c1: #c4b5fd;
-  --level-c2: #fb7185;
+  --level-a1: #7fb3d5;
+  --level-a2: #84c9a4;
+  --level-b1: #e0b25c;
+  --level-b2: #e89a6b;
+  --level-c1: #c3a0d6;
+  --level-c2: #e88f83;
 
-  --chart-1: #2dd4bf;
-  --chart-2: #fbbf24;
-  --chart-3: #38bdf8;
-  --chart-4: #c4b5fd;
-  --chart-5: #f472b6;
+  --chart-1: #84c9a4;
+  --chart-2: #e0b25c;
+  --chart-3: #7fb3d5;
+  --chart-4: #c3a0d6;
+  --chart-5: #e88f83;
 
-  --shadow-raised: 0 1px 2px rgba(0, 0, 0, 0.45), 0 6px 18px rgba(0, 0, 0, 0.35);
-  --shadow-hover: 0 14px 36px rgba(0, 0, 0, 0.48), 0 0 0 1px rgba(167, 139, 250, 0.12);
+  --shadow-raised: 0 1px 2px rgba(0, 0, 0, 0.45);
+  --shadow-hover: 0 10px 26px rgba(0, 0, 0, 0.42);
   --shadow-overlay: 0 24px 64px rgba(0, 0, 0, 0.6);
+}
+
+/*
+ * Theme 3 — Sepia
+ * Aged parchment surfaces, umber ink, burnt-sienna accent.
+ */
+:root[data-theme='sepia'] {
+  color-scheme: light;
+
+  --color-bg: #e9dcc3;
+  --color-surface: #f4ead6;
+  --color-surface-muted: #ddceb0;
+  --color-text: #2b2115;
+  --color-text-soft: #463829;
+  --color-text-muted: #6b5942;
+  --color-border: #c4b18e;
+  --color-border-strong: #9c855e;
+  --color-accent: #7a3e12;
+  --color-accent-hover: #5f2f0b;
+  --color-accent-soft: #e4cba8;
+  --color-on-accent: #fbf3e3;
+  --color-accent-contrast: #7a3e12;
+  --color-success: #3f6849;
+  --color-success-bg: #dbe3c6;
+  --color-success-text: #2c4c33;
+  --color-warning: #8a5a0f;
+  --color-warning-bg: #efdcae;
+  --color-warning-text: #62400a;
+  --color-danger: #9a2d1d;
+  --color-danger-bg: #ecd0c1;
+  --color-danger-text: #6f1e12;
+  --color-focus: #7a3e12;
+  --color-header-glass: #f4ead6;
+  --color-overlay: rgba(43, 33, 21, 0.52);
+
+  --level-a1: #3d677f;
+  --level-a2: #456b4c;
+  --level-b1: #8a5a0f;
+  --level-b2: #9d4218;
+  --level-c1: #6e3a5e;
+  --level-c2: #94281a;
+
+  --chart-1: #456b4c;
+  --chart-2: #8a5a0f;
+  --chart-3: #3d677f;
+  --chart-4: #6e3a5e;
+  --chart-5: #94281a;
+
+  --shadow-raised: 0 1px 2px rgba(43, 33, 21, 0.08);
+  --shadow-hover: 0 6px 18px rgba(43, 33, 21, 0.12);
+  --shadow-overlay: 0 22px 60px rgba(43, 33, 21, 0.26);
 }

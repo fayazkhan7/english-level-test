@@ -428,6 +428,7 @@ describe('Settings, theme, motion, timer, and local data', () => {
     expect(document.documentElement.dataset.motion).toBe('full');
 
     const light = screen.getByRole('radio', { name: /^Light/ });
+    const sepia = screen.getByRole('radio', { name: /^Sepia/ });
     const dark = screen.getByRole('radio', { name: /^Dark/ });
     const system = screen.getByRole('radio', { name: /^System/ });
     expect(system.checked).toBe(true);
@@ -436,6 +437,13 @@ describe('Settings, theme, motion, timer, and local data', () => {
     expect(document.documentElement.dataset.theme).toBe('daylight');
     expect(JSON.parse(window.localStorage.getItem(SETTINGS_STORAGE_KEY)).theme).toBe('light');
     expect(screen.getByText('Theme set to Light.')).toBeTruthy();
+
+    fireEvent.click(sepia);
+    expect(document.documentElement.dataset.theme).toBe('sepia');
+    expect(document.documentElement.style.colorScheme).toBe('light');
+    expect(JSON.parse(window.localStorage.getItem(SETTINGS_STORAGE_KEY)).theme).toBe('sepia');
+    expect(sepia.checked).toBe(true);
+    expect(screen.getByText('Theme set to Sepia.')).toBeTruthy();
 
     fireEvent.click(dark);
     expect(document.documentElement.dataset.theme).toBe('midnight');
@@ -468,6 +476,24 @@ describe('Settings, theme, motion, timer, and local data', () => {
     expect(JSON.parse(window.localStorage.getItem(SETTINGS_STORAGE_KEY))).toEqual(DEFAULT_SETTINGS);
     expect(document.documentElement.dataset.themePreference).toBe('system');
     expect(document.documentElement.dataset.motion).toBe('full');
+  });
+
+  test('theme toggle cycles Light, Sepia, and Dark and persists each choice', () => {
+    window.localStorage.setItem(SETTINGS_STORAGE_KEY, JSON.stringify({ ...DEFAULT_SETTINGS, theme: 'light' }));
+    renderApp(['/settings']);
+    expect(document.documentElement.dataset.theme).toBe('daylight');
+
+    fireEvent.click(screen.getAllByRole('button', { name: 'Switch to Sepia theme' })[0]);
+    expect(document.documentElement.dataset.theme).toBe('sepia');
+    expect(JSON.parse(window.localStorage.getItem(SETTINGS_STORAGE_KEY)).theme).toBe('sepia');
+
+    fireEvent.click(screen.getAllByRole('button', { name: 'Switch to Dark theme' })[0]);
+    expect(document.documentElement.dataset.theme).toBe('midnight');
+    expect(JSON.parse(window.localStorage.getItem(SETTINGS_STORAGE_KEY)).theme).toBe('dark');
+
+    fireEvent.click(screen.getAllByRole('button', { name: 'Switch to Light theme' })[0]);
+    expect(document.documentElement.dataset.theme).toBe('daylight');
+    expect(JSON.parse(window.localStorage.getItem(SETTINGS_STORAGE_KEY)).theme).toBe('light');
   });
 
   test('clear history from Settings requires confirmation and keeps settings and drafts', async () => {

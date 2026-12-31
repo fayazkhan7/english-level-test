@@ -1,11 +1,9 @@
 import { useMemo } from 'react';
+import { Link } from 'react-router-dom';
 import {
   ArrowRight,
-  BarChart3,
-  BookOpenCheck,
   ClipboardCheck,
   Compass,
-  FileText,
   Gauge,
   History,
   Layers3,
@@ -21,6 +19,45 @@ import { ProgressBar } from '../components/ui/ProgressBar.jsx';
 import { TOTAL_QUESTIONS, VERSION_COUNT } from '../engine/constants.js';
 import { loadDraft, loadHistory, loadLastResult } from '../services/storageService.js';
 import { formatDate, formatDuration } from '../utils/format.js';
+
+const DIRECTORY = [
+  {
+    to: '/results',
+    index: '01',
+    title: 'My Results',
+    description: 'Every saved attempt, side-by-side comparison, and deletion controls.',
+  },
+  {
+    to: '/recommendations',
+    index: '02',
+    title: 'Learning Recommendations',
+    description: 'What to study next, drawn from your weakest levels and skill areas.',
+  },
+  {
+    to: '/cefr',
+    index: '03',
+    title: 'CEFR Guide',
+    description: 'What each of the six levels means and how placement is decided.',
+  },
+  {
+    to: '/ielts',
+    index: '04',
+    title: 'IELTS Guide',
+    description: 'Indicative band ranges and the limits of a grammar and vocabulary test.',
+  },
+  {
+    to: '/settings',
+    index: '05',
+    title: 'Settings',
+    description: 'Light, Sepia, or Dark appearance, motion, timer length, and local data.',
+  },
+  {
+    to: '/about',
+    index: '06',
+    title: 'About Lingua',
+    description: 'Who made it, why it exists, and what it does not claim to be.',
+  },
+];
 
 function ieltsSummary(result) {
   if (!result?.ielts) return 'Not estimated';
@@ -194,39 +231,24 @@ export default function Dashboard() {
         <section aria-labelledby="dashboard-actions-heading">
           <div className="section-heading">
             <div className="section-heading__main">
-              <p className="eyebrow">Workspace</p>
-              <h2 id="dashboard-actions-heading">Explore Lingua</h2>
+              <p className="eyebrow">Index</p>
+              <h2 id="dashboard-actions-heading">More from Lingua</h2>
             </div>
           </div>
-          <div className="dashboard-links">
-            <Card as="article" className="dashboard-link-card">
-              <BarChart3 size={22} aria-hidden="true" />
-              <h3>My Results</h3>
-              <p>Review previous attempts, compare two records, and delete saved data.</p>
-              <Button to="/results" variant="secondary" size="sm">Open results</Button>
-            </Card>
-            <Card as="article" className="dashboard-link-card">
-              <Compass size={22} aria-hidden="true" />
-              <h3>Learning Recommendations</h3>
-              <p>See data-driven next steps based on your strongest and weakest areas.</p>
-              <Button to="/recommendations" variant="secondary" size="sm">View recommendations</Button>
-            </Card>
-            <Card as="article" className="dashboard-link-card">
-              <BookOpenCheck size={22} aria-hidden="true" />
-              <h3>CEFR & IELTS Guides</h3>
-              <p>Understand the six CEFR levels and the limits of the indicative IELTS range.</p>
-              <div className="button-row">
-                <Button to="/cefr" variant="secondary" size="sm">CEFR Guide</Button>
-                <Button to="/ielts" variant="ghost" size="sm">IELTS Guide</Button>
-              </div>
-            </Card>
-            <Card as="article" className="dashboard-link-card">
-              <FileText size={22} aria-hidden="true" />
-              <h3>Settings</h3>
-              <p>Choose light, dark, or system theme, motion preference, and timer mode.</p>
-              <Button to="/settings" variant="secondary" size="sm">Open settings</Button>
-            </Card>
-          </div>
+          <ul className="directory-list">
+            {DIRECTORY.map((item) => (
+              <li key={item.to}>
+                <Link to={item.to} className="directory-row">
+                  <span className="directory-row__index" aria-hidden="true">{item.index}</span>
+                  <span className="directory-row__body">
+                    <span className="directory-row__title">{item.title}</span>
+                    <span className="directory-row__description">{item.description}</span>
+                  </span>
+                  <ArrowRight size={18} aria-hidden="true" className="directory-row__arrow" />
+                </Link>
+              </li>
+            ))}
+          </ul>
         </section>
       </div>
     </div>

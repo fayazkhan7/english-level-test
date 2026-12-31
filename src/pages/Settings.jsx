@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Check, Database, Monitor, Moon, RotateCcw, Settings as SettingsIcon, Sun, Timer, Trash2, Wand2 } from 'lucide-react';
+import { BookOpen, Check, Database, Monitor, Moon, RotateCcw, Settings as SettingsIcon, Sun, Timer, Trash2, Wand2 } from 'lucide-react';
 import { Button } from '../components/ui/Button.jsx';
 import { Card, CardHeader } from '../components/ui/Card.jsx';
 import { Badge } from '../components/ui/Badge.jsx';
@@ -11,8 +11,9 @@ import { TIMER_MODE_INFO, TIMER_MODES } from '../engine/constants.js';
 import { clearHistory, loadHistory } from '../services/storageService.js';
 
 const THEME_OPTIONS = [
-  { id: 'light', label: 'Light', icon: Sun, description: 'Warm paper surfaces with a blue accent.' },
-  { id: 'dark', label: 'Dark', icon: Moon, description: 'Deep navy surfaces with violet and teal accents.' },
+  { id: 'light', label: 'Light', icon: Sun, description: 'Ivory paper, ink-black type, and an oxblood accent.' },
+  { id: 'sepia', label: 'Sepia', icon: BookOpen, description: 'Aged parchment, umber type, and a burnt-sienna accent.' },
+  { id: 'dark', label: 'Dark', icon: Moon, description: 'Warm charcoal, paper-white type, and a terracotta accent.' },
   { id: 'system', label: 'System', icon: Monitor, description: 'Follow your device appearance automatically.' },
 ];
 
@@ -46,7 +47,7 @@ export default function SettingsPage() {
         {status ? <InlineNotice tone="info">{status}</InlineNotice> : null}
 
         <Card>
-          <CardHeader icon={Wand2} title="Appearance" description="Choose a light, dark, or system-following theme." />
+          <CardHeader icon={Wand2} title="Appearance" description="Choose Light, Sepia, Dark, or a theme that follows your device." />
           <fieldset className="settings-fieldset">
             <legend className="sr-only">Theme preference</legend>
             <div className="settings-option-grid">

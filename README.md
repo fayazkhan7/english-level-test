@@ -15,7 +15,7 @@ Created and maintained by **Fayyaz Khan** — [fayazkhanisf@gmail.com](mailto:fa
 - Review every answer, per-level and per-category breakdown, strongest/weakest areas, confidence and evidence coverage.
 - Local versioned history (up to 50 attempts) with side-by-side comparison, delete, and clear.
 - Learning recommendations generated from the result's level and category evidence.
-- CEFR Guide, IELTS Guide, Settings (light/dark/system theme, animation preference, timer mode, clear history, reset), and About pages.
+- CEFR Guide, IELTS Guide, Settings (Light, Sepia, Dark, or System theme, animation preference, timer mode, clear history, reset), and About pages.
 - Custom SPA fallback for static GitHub Pages hosting.
 
 ## Getting started

@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f7f5f0" />
+    <meta name="theme-color" content="#f5f1e8" />
     <title>Lingua — English Proficiency Assessment</title>
     <meta
       name="description"
@@ -37,12 +37,14 @@
           var theme = settings && settings.theme ? settings.theme : 'system';
           var animations = !settings || settings.animations !== false;
           var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-          var resolved = theme === 'dark' || (theme === 'system' && prefersDark) ? 'dark' : 'light';
-          document.documentElement.dataset.theme = resolved === 'dark' ? 'midnight' : 'daylight';
+          var resolved = theme === 'sepia' ? 'sepia' : theme === 'dark' || (theme === 'system' && prefersDark) ? 'dark' : 'light';
+          var dataTheme = resolved === 'dark' ? 'midnight' : resolved === 'sepia' ? 'sepia' : 'daylight';
+          var themeColors = { light: '#f5f1e8', dark: '#131210', sepia: '#e9dcc3' };
+          document.documentElement.dataset.theme = dataTheme;
           document.documentElement.dataset.motion = animations ? 'full' : 'reduced';
-          document.documentElement.style.colorScheme = resolved;
+          document.documentElement.style.colorScheme = resolved === 'dark' ? 'dark' : 'light';
           var meta = document.querySelector('meta[name="theme-color"]');
-          if (meta) meta.setAttribute('content', resolved === 'dark' ? '#080b1a' : '#f7f5f0');
+          if (meta) meta.setAttribute('content', themeColors[resolved]);
         } catch (error) {
           // Keep default light theme if storage access is blocked.
         }

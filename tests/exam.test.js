@@ -182,6 +182,26 @@ describe('question bank metadata and validation', () => {
     expect(result.errors.some((error) => error.includes('Duplicate question id'))).toBe(true);
   });
 
+  test('validation catches near-duplicate content that differs only by an item-number suffix', () => {
+    const bank = ALL_QUESTIONS.map((question) => ({ ...question }));
+    bank[1] = { ...bank[0], id: 'DUP-001', question: `${bank[0].question} (item 2)` };
+    const result = validateQuestionBank(bank);
+    expect(result.valid).toBe(false);
+    expect(result.errors.some((error) => error.includes('duplicates the content'))).toBe(true);
+  });
+
+  test('C2 bank contains 90 unique items and no repeated non-comparison stems', () => {
+    expect(C2_QUESTIONS).toHaveLength(90);
+    const signatures = new Set(C2_QUESTIONS.map((question) => (
+      `${normalizeText(question.question)}|${question.options.map(normalizeText).join('|')}`
+    )));
+    expect(signatures.size).toBe(90);
+    const nonComparisonStems = C2_QUESTIONS
+      .filter((question) => question.type !== 'sentence-comparison')
+      .map((question) => normalizeText(question.question));
+    expect(new Set(nonComparisonStems).size).toBe(nonComparisonStems.length);
+  });
+
   test('validation catches missing active status, missing difficulty parameter, and invalid answers', () => {
     const bank = ALL_QUESTIONS.map((question) => ({ ...question }));
     delete bank[0].active;
@@ -316,6 +336,37 @@ describe('exam creation and lifecycle', () => {
     const recentIds = first.questions.map((question) => question.id);
     const second = createExam({ version: 1, seed: 'v1:0', excludeIds: recentIds });
     expect(second.questions.some((question) => recentIds.includes(question.id))).toBe(false);
+  });
+
+  test('selected exams never repeat question content and validateExam rejects cloned content', () => {
+    for (let version = 1; version <= 10; version += 1) {
+      for (let rotation = 0; rotation < 3; rotation += 1) {
+        const exam = createExam({ version, seed: `${version}:${rotation}` });
+        const signatures = exam.questions.map((question) => (
+          `${normalizeText(question.question)}|${question.options.map(normalizeText).join('|')}`
+        ));
+        expect(new Set(signatures).size).toBe(TOTAL_QUESTIONS);
+        const c2 = exam.questions.filter((question) => question.level === 'C2');
+        expect(new Set(c2.map((question) => normalizeText(question.question))).size).toBe(c2.length);
+      }
+    }
+
+    const exam = createExam({ version: 1, seed: 'duplicate-content' });
+    const cloned = {
+      ...exam,
+      questions: exam.questions.map((question, index) => (
+        index === 1
+          ? {
+            ...question,
+            question: `${exam.questions[0].question} (item 2)`,
+            options: exam.questions[0].options,
+          }
+          : question
+      )),
+    };
+    const result = validateExam(cloned);
+    expect(result.valid).toBe(false);
+    expect(result.errors.some((error) => error.includes('repeats the content'))).toBe(true);
   });
 
   test('rejects invalid versions and unknown timer modes', () => {

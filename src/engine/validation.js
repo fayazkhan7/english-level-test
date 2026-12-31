@@ -14,6 +14,7 @@ const MIN_PER_LEVEL = 80;
 function normalizeText(value) {
   return String(value ?? '')
     .toLowerCase()
+    .replace(/\(\s*item\s+\d+\s*\)/g, ' ')
     .replace(/[^a-z0-9]+/g, ' ')
     .trim();
 }

@@ -34,24 +34,24 @@ h2,
 h3,
 h4 {
   margin: 0;
-  font-family: var(--font-sans);
-  font-weight: 700;
+  font-family: var(--font-display);
+  font-weight: 600;
   line-height: var(--leading-tight);
-  letter-spacing: -0.02em;
+  letter-spacing: -0.012em;
   color: var(--color-text);
 }
 
 h1 {
-  font-size: clamp(var(--text-32), 24px + 2.2vw, var(--text-48));
-  letter-spacing: -0.03em;
+  font-size: clamp(34px, 30px + 3vw, 56px);
+  letter-spacing: -0.02em;
 }
 
 h2 {
-  font-size: clamp(var(--text-24), 20px + 1.4vw, var(--text-32));
+  font-size: clamp(26px, 22px + 1.6vw, 36px);
 }
 
 h3 {
-  font-size: var(--text-20);
+  font-size: var(--text-24);
   line-height: var(--leading-snug);
 }
 
@@ -227,13 +227,23 @@ textarea:focus-visible {
 }
 
 .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
   margin: 0;
-  font-size: var(--text-13);
-  font-weight: 600;
+  font-size: 11px;
+  font-weight: 700;
   line-height: 1.4;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--color-accent);
+}
+
+.eyebrow::before {
+  content: '';
+  width: 22px;
+  height: 1px;
+  background: currentColor;
 }
 
 mark {
