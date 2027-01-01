@@ -1,5 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "items": []
+  "updatedAt": "2027-01-01T11:49:39.132Z",
+  "items": [
+    {
+      "id": "pdf-mycxc804-nwwh6a",
+      "type": "pdf",
+      "level": "A1",
+      "title": "Expository writing",
+      "description": "A complete document for learning expository writing",
+      "url": "materials/pdf-mycxc804-nwwh6a.pdf",
+      "fileName": "Expository Writing.pdf",
+      "size": 645158,
+      "addedAt": "2027-01-01T11:43:21.220Z",
+      "updatedAt": "2027-01-01T11:43:21.220Z"
+    }
+  ]
 }
