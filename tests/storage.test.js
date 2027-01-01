@@ -165,18 +165,48 @@ describe('settings persistence', () => {
       animations: false,
       timerMode: 'extended',
     }));
-    expect(loadSettings()).toEqual({ theme: 'dark', animations: false, timerMode: 'extended' });
+    expect(loadSettings()).toEqual({ theme: 'black', animations: false, timerMode: 'extended' });
+
+    for (const theme of ['white', 'black', 'blue']) {
+      window.localStorage.setItem(SETTINGS_STORAGE_KEY, JSON.stringify({ theme }));
+      expect(loadSettings().theme).toBe(theme);
+    }
+  });
+
+  test('safely migrates every previous theme value to White, Black, or Blue', () => {
+    const expected = {
+      light: 'white',
+      daylight: 'white',
+      sepia: 'white',
+      dark: 'black',
+      midnight: 'black',
+      system: 'white',
+      white: 'white',
+      black: 'black',
+      blue: 'blue',
+    };
+    for (const [stored, migrated] of Object.entries(expected)) {
+      window.localStorage.setItem(SETTINGS_STORAGE_KEY, JSON.stringify({ theme: stored }));
+      expect(loadSettings().theme, `${stored} should migrate safely`).toBe(migrated);
+    }
   });
 
   test('migrates the legacy theme key', () => {
     window.localStorage.setItem(LEGACY_STORAGE_KEYS.theme, 'midnight');
-    expect(loadSettings().theme).toBe('dark');
+    expect(loadSettings().theme).toBe('black');
+
+    window.localStorage.removeItem(LEGACY_STORAGE_KEYS.theme);
+    window.localStorage.setItem(SETTINGS_STORAGE_KEY, JSON.stringify({ theme: 'sepia' }));
+    expect(loadSettings().theme).toBe('white');
   });
 
-  test('resolves system theme from the OS preference', () => {
-    expect(resolveTheme('light', true)).toBe('light');
-    expect(resolveTheme('dark', false)).toBe('dark');
-    expect(resolveTheme('system', true)).toBe('dark');
-    expect(resolveTheme('system', false)).toBe('light');
+  test('resolves the old system theme to the nearest supported theme', () => {
+    expect(resolveTheme('light', true)).toBe('white');
+    expect(resolveTheme('dark', false)).toBe('black');
+    expect(resolveTheme('system', true)).toBe('black');
+    expect(resolveTheme('system', false)).toBe('white');
+    expect(resolveTheme('sepia', true)).toBe('white');
+    expect(resolveTheme('daylight', false)).toBe('white');
+    expect(resolveTheme('blue', true)).toBe('blue');
   });
 });

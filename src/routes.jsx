@@ -11,6 +11,8 @@ import About from './pages/About.jsx';
 import CefrLevels from './pages/CefrLevels.jsx';
 import IeltsGuide from './pages/IeltsGuide.jsx';
 import SettingsPage from './pages/Settings.jsx';
+import LearningMaterials from './pages/LearningMaterials.jsx';
+import AdminMaterials from './pages/AdminMaterials.jsx';
 
 export const appRoutes = [
   { path: '/login', element: <LoginRoute /> },
@@ -26,6 +28,8 @@ export const appRoutes = [
           { path: 'test', element: <TestSetup /> },
           { path: 'results', element: <MyResults /> },
           { path: 'results/:id', element: <Results /> },
+          { path: 'materials', element: <LearningMaterials /> },
+          { path: 'admin', element: <AdminMaterials /> },
           { path: 'recommendations', element: <Recommendations /> },
           { path: 'cefr', element: <CefrLevels /> },
           { path: 'ielts', element: <IeltsGuide /> },

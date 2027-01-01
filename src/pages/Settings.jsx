@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { BookOpen, Check, Database, Monitor, Moon, RotateCcw, Settings as SettingsIcon, Sun, Timer, Trash2, Wand2 } from 'lucide-react';
+import { BookOpen, Check, Database, Droplets, Moon, RotateCcw, Settings as SettingsIcon, Sun, Timer, Trash2, Upload, Wand2 } from 'lucide-react';
 import { Button } from '../components/ui/Button.jsx';
 import { Card, CardHeader } from '../components/ui/Card.jsx';
 import { Badge } from '../components/ui/Badge.jsx';
@@ -11,10 +11,9 @@ import { TIMER_MODE_INFO, TIMER_MODES } from '../engine/constants.js';
 import { clearHistory, loadHistory } from '../services/storageService.js';
 
 const THEME_OPTIONS = [
-  { id: 'light', label: 'Light', icon: Sun, description: 'Warm paper, deep ink, and a vivid vermilion accent.' },
-  { id: 'sepia', label: 'Sepia', icon: BookOpen, description: 'Parchment tones with umber ink and a burnt-sienna accent.' },
-  { id: 'dark', label: 'Dark', icon: Moon, description: 'Deep ink canvas with warm paper type and ember accents.' },
-  { id: 'system', label: 'System', icon: Monitor, description: 'Follow your device appearance automatically.' },
+  { id: 'white', label: 'White', icon: Sun, description: 'Clean white surfaces, dark ink, and a calm blue accent.' },
+  { id: 'black', label: 'Black', icon: Moon, description: 'Near-black surfaces, crisp light ink, and a calm blue accent.' },
+  { id: 'blue', label: 'Blue', icon: Droplets, description: 'Blue-tinted surfaces, deep navy ink, and a cobalt accent.' },
 ];
 
 export default function SettingsPage() {
@@ -32,7 +31,7 @@ export default function SettingsPage() {
 
   const handleReset = () => {
     resetSettings();
-    setStatus('Settings restored to defaults: System theme, animations on, standard timer.');
+    setStatus('Settings restored to defaults: White theme, animations on, standard timer.');
   };
 
   return (
@@ -47,7 +46,7 @@ export default function SettingsPage() {
         {status ? <InlineNotice tone="info">{status}</InlineNotice> : null}
 
         <Card>
-          <CardHeader icon={Wand2} title="Appearance" description="Choose Light, Sepia, Dark, or a theme that follows your device." />
+          <CardHeader icon={Wand2} title="Appearance" description="Choose White, Black, or Blue. Your choice is saved on this device and applies to every page." />
           <fieldset className="settings-fieldset">
             <legend className="sr-only">Theme preference</legend>
             <div className="settings-option-grid">
@@ -127,6 +126,26 @@ export default function SettingsPage() {
         </Card>
 
         <Card>
+          <CardHeader icon={BookOpen} title="Learning materials" description="Browse the public PDF and video library, or open the admin page to stage and publish changes with a fine-grained GitHub token." />
+          <div className="settings-data-row">
+            <div>
+              <strong>Study library and publishing</strong>
+              <p>The public library is available to every signed-in visitor. Admin publishing requires a repository token pasted at runtime and kept only in memory.</p>
+            </div>
+            <div className="button-row">
+              <Button to="/materials" variant="secondary">
+                <BookOpen size={17} aria-hidden="true" />
+                Open materials
+              </Button>
+              <Button to="/admin" variant="ghost">
+                <Upload size={17} aria-hidden="true" />
+                Admin publishing
+              </Button>
+            </div>
+          </div>
+        </Card>
+
+        <Card>
           <CardHeader icon={Database} title="Local data" description="Lingua stores results, drafts, and settings only in this browser." />
           <div className="settings-data-row">
             <div>
@@ -145,7 +164,7 @@ export default function SettingsPage() {
           <div className="settings-data-row">
             <div>
               <strong>Default settings</strong>
-              <p>System theme, interface animations enabled, standard 20/25/30-second per-question timer.</p>
+              <p>White theme, interface animations enabled, standard 20/25/30-second per-question timer.</p>
             </div>
             <Button variant="secondary" onClick={handleReset}>
               <RotateCcw size={17} aria-hidden="true" />
@@ -166,7 +185,7 @@ export default function SettingsPage() {
             </>
           }
         >
-          <p>This cannot be undone. Settings, theme preference, and an unfinished test draft are not affected.</p>
+          <p>This cannot be undone. Settings, the selected theme, and an unfinished test draft are not affected.</p>
         </Modal>
       </div>
     </div>

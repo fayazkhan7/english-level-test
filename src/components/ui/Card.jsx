@@ -1,10 +1,15 @@
-export function Card({ as: Tag = 'section', className = '', children, ...rest }) {
+import { forwardRef } from 'react';
+
+export const Card = forwardRef(function Card(
+  { as: Tag = 'section', className = '', children, ...rest },
+  ref,
+) {
   return (
-    <Tag className={`card ${className}`.trim()} {...rest}>
+    <Tag ref={ref} className={`card ${className}`.trim()} {...rest}>
       {children}
     </Tag>
   );
-}
+});
 
 export function CardHeader({ icon: Icon, title, description, actions, className = '' }) {
   return (

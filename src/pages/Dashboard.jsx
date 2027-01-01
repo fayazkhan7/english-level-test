@@ -44,32 +44,38 @@ const DIRECTORY = [
     description: 'Every saved attempt, side-by-side comparison, and deletion controls.',
   },
   {
-    to: '/recommendations',
+    to: '/materials',
     index: '02',
+    title: 'Learning Materials',
+    description: 'PDF guides and YouTube videos grouped by CEFR level, with search and filters.',
+  },
+  {
+    to: '/recommendations',
+    index: '03',
     title: 'Learning Recommendations',
     description: 'What to study next, drawn from your weakest levels and skill areas.',
   },
   {
     to: '/cefr',
-    index: '03',
+    index: '04',
     title: 'CEFR Guide',
     description: 'What each of the six levels means and how placement is decided.',
   },
   {
     to: '/ielts',
-    index: '04',
+    index: '05',
     title: 'IELTS Guide',
     description: 'Indicative band ranges and the limits of a grammar and vocabulary test.',
   },
   {
     to: '/settings',
-    index: '05',
+    index: '06',
     title: 'Settings',
-    description: 'Light, Sepia, or Dark appearance, motion, timer length, and local data.',
+    description: 'White, Black, or Blue appearance, motion, timer length, and local data.',
   },
   {
     to: '/about',
-    index: '06',
+    index: '07',
     title: 'About Lingua',
     description: 'Who made it, why it exists, and what it does not claim to be.',
   },
@@ -196,7 +202,7 @@ export default function Dashboard() {
             <p className="eyebrow">CEFR English assessment</p>
             <h1 id="home-title" className="home-hero__title">
               Your English,{' '}
-              <span className="hero-gradient">clearly measured</span>
+              <span className="hero-accent">clearly measured</span>
             </h1>
             <p className="home-hero__lead">
               A {TOTAL_QUESTIONS}-question adaptive-style self-assessment across A1 to C2. Get a transparent

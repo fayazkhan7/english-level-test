@@ -1,23 +1,16 @@
 import { useEffect, useRef } from 'react';
 
 const LETTERS = [
-  { char: 'F', sx: '4.2em', sy: '2.05em', sz: '-80px', sr: '-16deg', rz: '-2deg' },
-  { char: 'L', sx: '0.8em', sy: '2.35em', sz: '30px', sr: '12deg', rz: '1deg' },
-  { char: 'U', sx: '1.3em', sy: '2.18em', sz: '-120px', sr: '-10deg', rz: '-1deg' },
-  { char: 'E', sx: '2.45em', sy: '2.44em', sz: '40px', sr: '18deg', rz: '2deg' },
-  { char: 'N', sx: '-2.2em', sy: '2.08em', sz: '80px', sr: '15deg', rz: '-1deg' },
-  { char: 'C', sx: '-2em', sy: '2.3em', sz: '-60px', sr: '-11deg', rz: '2deg' },
-  { char: 'Y', sx: '-0.5em', sy: '2.2em', sz: '10px', sr: '14deg', rz: '-2deg' },
+  { char: 'F', sx: '3.6em', sy: '1.8em', sz: '-70px', sr: '-14deg', rz: '-2deg' },
+  { char: 'L', sx: '0.7em', sy: '2.1em', sz: '26px', sr: '11deg', rz: '1deg' },
+  { char: 'U', sx: '1.1em', sy: '1.9em', sz: '-100px', sr: '-9deg', rz: '-1deg' },
+  { char: 'E', sx: '2.1em', sy: '2.15em', sz: '34px', sr: '15deg', rz: '2deg' },
+  { char: 'N', sx: '-1.9em', sy: '1.85em', sz: '70px', sr: '13deg', rz: '-1deg' },
+  { char: 'C', sx: '-1.7em', sy: '2.05em', sz: '-52px', sr: '-10deg', rz: '2deg' },
+  { char: 'Y', sx: '-0.4em', sy: '1.95em', sz: '8px', sr: '12deg', rz: '-2deg' },
 ];
 
-const STEPS = [
-  { label: 'A1', x: '2%', y: '4%' },
-  { label: 'A2', x: '8%', y: '9%' },
-  { label: 'B1', x: '14%', y: '15%' },
-  { label: 'B2', x: '20%', y: '21%' },
-  { label: 'C1', x: '26%', y: '26.5%' },
-  { label: 'C2', x: '32%', y: '32%' },
-];
+const STEPS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 
 function prefersReducedMotion() {
   if (typeof document !== 'undefined' && document.documentElement.dataset.motion === 'reduced') return true;
@@ -25,9 +18,9 @@ function prefersReducedMotion() {
 }
 
 /**
- * Decorative 3D alphabet stage: letters begin scattered near the floor and
- * assemble into FLUENCY above the A1-C2 steps. Pure CSS transforms plus slow
- * ambient glows; pointer parallax writes two CSS variables and stays off for
+ * Decorative 3D alphabet stage: letters assemble into FLUENCY above six
+ * ascending CEFR steps on one clean stage tone with soft lighting and a subtle
+ * depth grid. Pointer parallax writes two CSS variables and stays off for
  * touch devices, reduced motion, and the in-app animations-off setting.
  */
 export function LoginArtwork() {
@@ -89,24 +82,18 @@ export function LoginArtwork() {
 
   return (
     <aside ref={artRef} className="login-art" aria-hidden="true">
-      <span className="login-art__orb login-art__orb--cyan" />
-      <span className="login-art__orb login-art__orb--coral" />
+      <span className="login-art__light" />
 
-      <p className="login-art__title">From letters to fluency</p>
-      <p className="login-art__subtitle">A1 to C2, one step at a time.</p>
+      <header className="login-art__header">
+        <p className="login-art__eyebrow">Lingua · English assessment</p>
+        <p className="login-art__title">
+          From letters to <span className="login-art__title-accent">fluency</span>
+        </p>
+        <p className="login-art__subtitle">A1 to C2, one step at a time.</p>
+      </header>
 
       <div className="fluency-stage">
-        <div className="fluency-steps">
-          {STEPS.map((step, index) => (
-            <span
-              key={step.label}
-              className="fluency-step"
-              style={{ '--i': String(index), '--step-x': step.x, '--step-y': step.y }}
-            >
-              {step.label}
-            </span>
-          ))}
-        </div>
+        <span className="fluency-stage__floor" />
 
         <div className="fluency-word">
           {LETTERS.map((letter, index) => (
@@ -126,9 +113,26 @@ export function LoginArtwork() {
             </span>
           ))}
         </div>
+
+        <div className="fluency-ladder">
+          {STEPS.map((label, index) => (
+            <span
+              key={label}
+              className="fluency-step"
+              style={{ '--i': String(index), '--step-index': String(index) }}
+            >
+              <span className="fluency-step__label">{label}</span>
+            </span>
+          ))}
+        </div>
       </div>
 
-      <p className="login-art__foot">Six CEFR levels · one clear path</p>
+      <p className="login-art__foot">
+        <span className="login-art__foot-mark" aria-hidden="true" />
+        <span>Six CEFR levels</span>
+        <span className="login-art__foot-sep" aria-hidden="true">·</span>
+        <span>one clear path</span>
+      </p>
     </aside>
   );
 }

@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { NavLink, useLocation, useNavigate } from 'react-router-dom';
 import {
   BarChart3,
+  BookOpen,
   ClipboardCheck,
   Compass,
   GraduationCap,
@@ -19,16 +20,17 @@ import { ThemeToggle } from '../ui/ThemeToggle.jsx';
 
 export const NAV_ITEMS = [
   { to: '/', label: 'Dashboard', icon: LayoutDashboard, end: true },
-  { to: '/test', label: 'Start English Test', icon: ClipboardCheck, end: true },
+  { to: '/test', label: 'Start Test', icon: ClipboardCheck, end: true },
   { to: '/results', label: 'My Results', icon: BarChart3, end: false },
-  { to: '/recommendations', label: 'Learning Recommendations', icon: Compass, end: true },
+  { to: '/materials', label: 'Learning Materials', icon: BookOpen, end: true },
+  { to: '/recommendations', label: 'Recommendations', icon: Compass, end: true },
   { to: '/cefr', label: 'CEFR Guide', icon: Layers3, end: true },
   { to: '/ielts', label: 'IELTS Guide', icon: GraduationCap, end: true },
   { to: '/settings', label: 'Settings', icon: Settings, end: true },
-  { to: '/about', label: 'About Lingua', icon: Info, end: true },
+  { to: '/about', label: 'About', icon: Info, end: true },
 ];
 
-const MOBILE_QUERY = '(max-width: 1159px)';
+const MOBILE_QUERY = '(max-width: 1279px)';
 
 function useIsMobileNav() {
   const [isMobile, setIsMobile] = useState(() => (

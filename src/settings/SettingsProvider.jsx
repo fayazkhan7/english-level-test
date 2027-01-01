@@ -3,60 +3,84 @@ import { LEGACY_STORAGE_KEYS, STORAGE_KEYS } from '../services/storageService.js
 
 export const SETTINGS_STORAGE_KEY = STORAGE_KEYS.settings;
 export const THEME_STORAGE_KEY = SETTINGS_STORAGE_KEY;
-export const THEME_IDS = ['light', 'dark', 'sepia', 'system'];
+export const THEME_IDS = ['white', 'black', 'blue'];
 
 export const THEMES = {
-  light: {
-    id: 'light',
-    label: 'Light',
-    description: 'Warm paper, deep ink, and a vivid vermilion accent.',
+  white: {
+    id: 'white',
+    label: 'White',
+    description: 'Clean white surfaces, dark ink, and a calm blue accent.',
     colorScheme: 'light',
-    dataTheme: 'daylight',
-    themeColor: '#f5f0e6',
+    dataTheme: 'white',
+    themeColor: '#f6f7f9',
   },
-  dark: {
-    id: 'dark',
-    label: 'Dark',
-    description: 'Deep ink canvas with warm paper type and ember accents.',
+  black: {
+    id: 'black',
+    label: 'Black',
+    description: 'Near-black surfaces, crisp light ink, and a calm blue accent.',
     colorScheme: 'dark',
-    dataTheme: 'midnight',
-    themeColor: '#0d0e13',
+    dataTheme: 'black',
+    themeColor: '#0b0c0f',
   },
-  sepia: {
-    id: 'sepia',
-    label: 'Sepia',
-    description: 'Parchment tones with umber ink and a burnt-sienna accent.',
+  blue: {
+    id: 'blue',
+    label: 'Blue',
+    description: 'Blue-tinted surfaces, deep navy ink, and a cobalt accent.',
     colorScheme: 'light',
-    dataTheme: 'sepia',
-    themeColor: '#ecdfc6',
-  },
-  system: {
-    id: 'system',
-    label: 'System',
-    description: 'Follow your device appearance setting.',
-    colorScheme: 'system',
-    dataTheme: null,
-    themeColor: null,
+    dataTheme: 'blue',
+    themeColor: '#eaf1fc',
   },
 };
 
-export const VISUAL_THEME_IDS = ['light', 'sepia', 'dark'];
+export const VISUAL_THEME_IDS = ['white', 'black', 'blue'];
 export const THEME_DATA_ATTRIBUTES = {
-  light: 'daylight',
-  dark: 'midnight',
-  sepia: 'sepia',
+  white: 'white',
+  black: 'black',
+  blue: 'blue',
 };
 
 export const DEFAULT_SETTINGS = Object.freeze({
-  theme: 'system',
+  theme: 'white',
   animations: true,
   timerMode: 'standard',
 });
 
-function normalizeSettings(raw) {
+const LEGACY_THEME_MAP = {
+  light: 'white',
+  daylight: 'white',
+  sepia: 'white',
+  dark: 'black',
+  midnight: 'black',
+  blue: 'blue',
+  white: 'white',
+  black: 'black',
+};
+
+export function getSystemPrefersDark() {
+  if (typeof window === 'undefined') return false;
+  return Boolean(window.matchMedia?.('(prefers-color-scheme: dark)')?.matches);
+}
+
+export function migrateTheme(value, systemPrefersDark = getSystemPrefersDark()) {
+  if (value === 'system') return systemPrefersDark ? 'black' : 'white';
+  return LEGACY_THEME_MAP[value] ?? DEFAULT_SETTINGS.theme;
+}
+
+export function resolveTheme(theme, systemPrefersDark = getSystemPrefersDark()) {
+  if (THEME_IDS.includes(theme)) return theme;
+  return migrateTheme(theme, systemPrefersDark);
+}
+
+export function getNextTheme(theme) {
+  const current = resolveTheme(theme);
+  const index = VISUAL_THEME_IDS.indexOf(current);
+  return VISUAL_THEME_IDS[(index + 1) % VISUAL_THEME_IDS.length];
+}
+
+function normalizeSettings(raw, systemPrefersDark = getSystemPrefersDark()) {
   if (!raw || typeof raw !== 'object') return { ...DEFAULT_SETTINGS };
   return {
-    theme: THEME_IDS.includes(raw.theme) ? raw.theme : DEFAULT_SETTINGS.theme,
+    theme: resolveTheme(raw.theme, systemPrefersDark),
     animations: typeof raw.animations === 'boolean' ? raw.animations : DEFAULT_SETTINGS.animations,
     timerMode: raw.timerMode === 'extended' ? 'extended' : 'standard',
   };
@@ -64,13 +88,14 @@ function normalizeSettings(raw) {
 
 export function loadSettings() {
   if (typeof window === 'undefined') return { ...DEFAULT_SETTINGS };
+  const systemPrefersDark = getSystemPrefersDark();
   try {
     const raw = window.localStorage.getItem(SETTINGS_STORAGE_KEY);
-    if (raw) return normalizeSettings(JSON.parse(raw));
-    // One-time migration from the previous theme key.
+    if (raw) return normalizeSettings(JSON.parse(raw), systemPrefersDark);
+    // One-time migration from the previous standalone theme key.
     const legacyTheme = window.localStorage.getItem(LEGACY_STORAGE_KEYS.theme);
-    if (legacyTheme === 'daylight' || legacyTheme === 'midnight') {
-      return normalizeSettings({ ...DEFAULT_SETTINGS, theme: legacyTheme === 'midnight' ? 'dark' : 'light' });
+    if (legacyTheme) {
+      return normalizeSettings({ ...DEFAULT_SETTINGS, theme: legacyTheme }, systemPrefersDark);
     }
   } catch {
     // Storage can be unavailable in private or restricted contexts.
@@ -78,37 +103,20 @@ export function loadSettings() {
   return { ...DEFAULT_SETTINGS };
 }
 
-export function getSystemPrefersDark() {
-  if (typeof window === 'undefined') return false;
-  return Boolean(window.matchMedia?.('(prefers-color-scheme: dark)')?.matches);
-}
-
-export function resolveTheme(theme, systemPrefersDark = getSystemPrefersDark()) {
-  if (theme === 'light' || theme === 'dark' || theme === 'sepia') return theme;
-  return systemPrefersDark ? 'dark' : 'light';
-}
-
-export function getNextTheme(theme, resolvedTheme = resolveTheme(theme)) {
-  const current = theme === 'system' ? resolvedTheme : theme;
-  const index = VISUAL_THEME_IDS.indexOf(current);
-  return VISUAL_THEME_IDS[(index + 1) % VISUAL_THEME_IDS.length];
-}
-
-function applyToDocument(settings, systemPrefersDark) {
+function applyToDocument(settings) {
   if (typeof document === 'undefined') return;
-  const resolved = resolveTheme(settings.theme, systemPrefersDark);
-  const info = THEMES[resolved];
-  document.documentElement.dataset.theme = THEME_DATA_ATTRIBUTES[resolved];
-  document.documentElement.dataset.themePreference = settings.theme;
+  const theme = THEMES[settings.theme] ?? THEMES[DEFAULT_SETTINGS.theme];
+  document.documentElement.dataset.theme = theme.dataTheme;
+  document.documentElement.dataset.themePreference = theme.id;
   document.documentElement.dataset.motion = settings.animations ? 'full' : 'reduced';
-  document.documentElement.style.colorScheme = info.colorScheme;
+  document.documentElement.style.colorScheme = theme.colorScheme;
   const meta = document.querySelector('meta[name="theme-color"]');
-  if (meta) meta.setAttribute('content', info.themeColor);
+  if (meta) meta.setAttribute('content', theme.themeColor);
 }
 
 const SettingsContext = createContext({
   settings: DEFAULT_SETTINGS,
-  resolvedTheme: 'light',
+  resolvedTheme: DEFAULT_SETTINGS.theme,
   updateSettings: () => {},
   setTheme: () => {},
   setAnimations: () => {},
@@ -118,29 +126,15 @@ const SettingsContext = createContext({
 
 export function SettingsProvider({ children }) {
   const [settings, setSettings] = useState(loadSettings);
-  const [systemPrefersDark, setSystemPrefersDark] = useState(getSystemPrefersDark);
 
   useEffect(() => {
-    if (typeof window === 'undefined' || !window.matchMedia) return undefined;
-    const query = window.matchMedia('(prefers-color-scheme: dark)');
-    const handleChange = (event) => setSystemPrefersDark(Boolean(event.matches));
-    setSystemPrefersDark(Boolean(query.matches));
-    if (query.addEventListener) {
-      query.addEventListener('change', handleChange);
-      return () => query.removeEventListener('change', handleChange);
-    }
-    query.addListener?.(handleChange);
-    return () => query.removeListener?.(handleChange);
-  }, []);
-
-  useEffect(() => {
-    applyToDocument(settings, systemPrefersDark);
+    applyToDocument(settings);
     try {
       window.localStorage.setItem(SETTINGS_STORAGE_KEY, JSON.stringify(settings));
     } catch {
       // Ignore storage failures; settings still apply for this session.
     }
-  }, [settings, systemPrefersDark]);
+  }, [settings]);
 
   const updateSettings = useCallback((patch) => {
     setSettings((current) => normalizeSettings({ ...current, ...patch }));
@@ -164,13 +158,13 @@ export function SettingsProvider({ children }) {
 
   const value = useMemo(() => ({
     settings,
-    resolvedTheme: resolveTheme(settings.theme, systemPrefersDark),
+    resolvedTheme: settings.theme,
     updateSettings,
     setTheme,
     setAnimations,
     setTimerMode,
     resetSettings,
-  }), [settings, systemPrefersDark, updateSettings, setTheme, setAnimations, setTimerMode, resetSettings]);
+  }), [settings, updateSettings, setTheme, setAnimations, setTimerMode, resetSettings]);
 
   return <SettingsContext.Provider value={value}>{children}</SettingsContext.Provider>;
 }
@@ -185,7 +179,7 @@ export function useTheme() {
   return {
     theme: resolvedTheme,
     preference: settings.theme,
-    isDark: resolvedTheme === 'dark',
+    isDark: resolvedTheme === 'black',
     setTheme,
   };
 }

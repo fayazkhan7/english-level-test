@@ -41,6 +41,7 @@ import {
 import { createExam } from '../src/engine/examBuilder.js';
 
 const originalMatchMedia = window.matchMedia;
+const originalFetch = globalThis.fetch;
 
 function makeMedia(queryMatches = {}) {
   return vi.fn().mockImplementation((query) => {
@@ -113,12 +114,24 @@ function makeDraft({ seed = 'ui-exam', timerMode = 'standard', mutate } = {}) {
 beforeEach(() => {
   window.matchMedia = makeMedia({ dark: false, mobile: false });
   window.scrollTo = vi.fn();
+  globalThis.fetch = vi.fn(async (url) => {
+    if (String(url).endsWith('materials.json')) {
+      return {
+        ok: true,
+        status: 200,
+        json: async () => ({ version: 1, updatedAt: '2027-01-01T00:00:00.000Z', items: [] }),
+      };
+    }
+    throw new Error(`Unexpected fetch request: ${url}`);
+  });
 });
 
 afterEach(() => {
   cleanup();
   vi.useRealTimers();
   window.matchMedia = originalMatchMedia;
+  if (originalFetch === undefined) delete globalThis.fetch;
+  else globalThis.fetch = originalFetch;
 });
 
 describe('UI primitives', () => {
@@ -214,19 +227,20 @@ describe('UI primitives', () => {
 });
 
 describe('Lingua shell, top navigation, and routing', () => {
-  test('renders all eight navigation links, skip link, theme toggle, and active state', () => {
+  test('renders all nine navigation links, skip link, theme selector, and active state', () => {
     const { router } = renderApp(['/']);
 
     const nav = screen.getByRole('navigation', { name: 'Primary navigation' });
     const expected = [
       'Dashboard',
-      'Start English Test',
+      'Start Test',
       'My Results',
-      'Learning Recommendations',
+      'Learning Materials',
+      'Recommendations',
       'CEFR Guide',
       'IELTS Guide',
       'Settings',
-      'About Lingua',
+      'About',
     ];
     for (const label of expected) {
       expect(within(nav).getByRole('link', { name: label })).toBeTruthy();
@@ -234,7 +248,7 @@ describe('Lingua shell, top navigation, and routing', () => {
     expect(within(nav).getByRole('link', { name: 'Dashboard' }).getAttribute('aria-current')).toBe('page');
     expect(screen.getByRole('link', { name: 'Skip to main content' }).getAttribute('href')).toBe('#main-content');
     expect(document.getElementById('main-content').tagName).toBe('MAIN');
-    expect(screen.getByRole('button', { name: /Switch to .* theme/ })).toBeTruthy();
+    expect(screen.getByRole('button', { name: 'Theme: White. Choose theme' })).toBeTruthy();
     expect(document.querySelector('.app-shell')).toBeTruthy();
     expect(document.getElementById('app-sidebar')).toBeNull();
 
@@ -247,13 +261,14 @@ describe('Lingua shell, top navigation, and routing', () => {
   test('active navigation matches every exact route, result details, and the exam shell', () => {
     const cases = [
       ['/', 'Dashboard'],
-      ['/test', 'Start English Test'],
+      ['/test', 'Start Test'],
       ['/results', 'My Results'],
-      ['/recommendations', 'Learning Recommendations'],
+      ['/materials', 'Learning Materials'],
+      ['/recommendations', 'Recommendations'],
       ['/cefr', 'CEFR Guide'],
       ['/ielts', 'IELTS Guide'],
       ['/settings', 'Settings'],
-      ['/about', 'About Lingua'],
+      ['/about', 'About'],
     ];
     for (const [path, activeLabel] of cases) {
       const view = renderApp([path]);
@@ -323,7 +338,7 @@ describe('Lingua shell, top navigation, and routing', () => {
     const { router } = renderApp(['/']);
     fireEvent.click(screen.getByRole('button', { name: 'Open navigation menu' }));
     const nav = await screen.findByRole('navigation', { name: 'Primary navigation' });
-    fireEvent.click(within(nav).getByRole('link', { name: 'About Lingua' }));
+    fireEvent.click(within(nav).getByRole('link', { name: 'About' }));
     await waitFor(() => expect(router.state.location.pathname).toBe('/about'));
     expect(document.getElementById('site-nav').className).not.toContain('site-nav--open');
     expect(document.body.style.overflow).not.toBe('hidden');
@@ -338,6 +353,8 @@ describe('Lingua shell, top navigation, and routing', () => {
       ['/recommendations', 'Your next steps will appear here'],
       ['/cefr', 'Six levels from beginner to proficient'],
       ['/ielts', /What Lingua can .* and cannot .* say about IELTS/],
+      ['/materials', 'Learning Materials'],
+      ['/admin', 'Learning materials publishing'],
       ['/settings', 'Appearance, motion, timer, and local data'],
       ['/about', 'A transparent, local-first English assessment'],
     ];
@@ -401,7 +418,7 @@ describe('Dashboard, About, and guides', () => {
     expect(screen.getByText(/not an accredited certification body/i)).toBeTruthy();
     unmount();
 
-    for (const path of ['/', '/test', '/results', '/recommendations', '/cefr', '/ielts', '/settings']) {
+    for (const path of ['/', '/test', '/results', '/recommendations', '/cefr', '/ielts', '/materials', '/admin', '/settings']) {
       const view = renderApp([path]);
       expect(document.body.textContent).not.toMatch(/Fayyaz Khan/);
       expect(document.body.textContent).not.toMatch(/fayazkhanisf@gmail\.com/);
@@ -543,40 +560,38 @@ describe('Regression fixes and home interactions', () => {
 });
 
 describe('Settings, theme, motion, timer, and local data', () => {
-  test('persists theme, animation, and timer preferences and applies them', () => {
+  test('persists White, Black, and Blue theme, animation, and timer preferences and applies them', () => {
     window.matchMedia = makeMedia({ dark: true });
     renderApp(['/settings']);
 
-    expect(document.documentElement.dataset.themePreference).toBe('system');
-    expect(document.documentElement.dataset.theme).toBe('midnight');
+    expect(document.documentElement.dataset.themePreference).toBe('white');
+    expect(document.documentElement.dataset.theme).toBe('white');
     expect(document.documentElement.dataset.motion).toBe('full');
 
-    const light = screen.getByRole('radio', { name: /^Light/ });
-    const sepia = screen.getByRole('radio', { name: /^Sepia/ });
-    const dark = screen.getByRole('radio', { name: /^Dark/ });
-    const system = screen.getByRole('radio', { name: /^System/ });
-    expect(system.checked).toBe(true);
+    const white = screen.getByRole('radio', { name: /^White/ });
+    const black = screen.getByRole('radio', { name: /^Black/ });
+    const blue = screen.getByRole('radio', { name: /^Blue/ });
+    expect(white.checked).toBe(true);
+    expect(screen.queryByRole('radio', { name: /^(Light|Sepia|Dark|System)/ })).toBeNull();
 
-    fireEvent.click(light);
-    expect(document.documentElement.dataset.theme).toBe('daylight');
-    expect(JSON.parse(window.localStorage.getItem(SETTINGS_STORAGE_KEY)).theme).toBe('light');
-    expect(screen.getByText('Theme set to Light.')).toBeTruthy();
+    fireEvent.click(black);
+    expect(document.documentElement.dataset.theme).toBe('black');
+    expect(document.documentElement.style.colorScheme).toBe('dark');
+    expect(JSON.parse(window.localStorage.getItem(SETTINGS_STORAGE_KEY)).theme).toBe('black');
+    expect(black.checked).toBe(true);
+    expect(screen.getByText('Theme set to Black.')).toBeTruthy();
 
-    fireEvent.click(sepia);
-    expect(document.documentElement.dataset.theme).toBe('sepia');
+    fireEvent.click(blue);
+    expect(document.documentElement.dataset.theme).toBe('blue');
     expect(document.documentElement.style.colorScheme).toBe('light');
-    expect(JSON.parse(window.localStorage.getItem(SETTINGS_STORAGE_KEY)).theme).toBe('sepia');
-    expect(sepia.checked).toBe(true);
-    expect(screen.getByText('Theme set to Sepia.')).toBeTruthy();
+    expect(JSON.parse(window.localStorage.getItem(SETTINGS_STORAGE_KEY)).theme).toBe('blue');
+    expect(blue.checked).toBe(true);
+    expect(screen.getByText('Theme set to Blue.')).toBeTruthy();
 
-    fireEvent.click(dark);
-    expect(document.documentElement.dataset.theme).toBe('midnight');
-    expect(JSON.parse(window.localStorage.getItem(SETTINGS_STORAGE_KEY)).theme).toBe('dark');
-    expect(dark.checked).toBe(true);
-
-    fireEvent.click(system);
-    expect(document.documentElement.dataset.theme).toBe('midnight');
-    expect(JSON.parse(window.localStorage.getItem(SETTINGS_STORAGE_KEY)).theme).toBe('system');
+    fireEvent.click(white);
+    expect(document.documentElement.dataset.theme).toBe('white');
+    expect(JSON.parse(window.localStorage.getItem(SETTINGS_STORAGE_KEY)).theme).toBe('white');
+    expect(screen.getByText('Theme set to White.')).toBeTruthy();
 
     const animations = screen.getByRole('checkbox', { name: /Enable interface animations/i });
     expect(animations.checked).toBe(true);
@@ -594,30 +609,61 @@ describe('Settings, theme, motion, timer, and local data', () => {
 
     fireEvent.click(screen.getByRole('button', { name: /Reset settings/i }));
     expect(screen.getByText(/Settings restored to defaults/i)).toBeTruthy();
-    expect(screen.getByRole('radio', { name: /^System/ }).checked).toBe(true);
+    expect(screen.getByRole('radio', { name: /^White/ }).checked).toBe(true);
     expect(screen.getByRole('checkbox', { name: /Enable interface animations/i }).checked).toBe(true);
     expect(screen.getByRole('radio', { name: /^Standard/ }).checked).toBe(true);
     expect(JSON.parse(window.localStorage.getItem(SETTINGS_STORAGE_KEY))).toEqual(DEFAULT_SETTINGS);
-    expect(document.documentElement.dataset.themePreference).toBe('system');
+    expect(document.documentElement.dataset.themePreference).toBe('white');
     expect(document.documentElement.dataset.motion).toBe('full');
   });
 
-  test('theme toggle cycles Light, Sepia, and Dark and persists each choice', () => {
+  test('theme selector offers White, Black, and Blue and persists each choice', () => {
     window.localStorage.setItem(SETTINGS_STORAGE_KEY, JSON.stringify({ ...DEFAULT_SETTINGS, theme: 'light' }));
     renderApp(['/settings']);
-    expect(document.documentElement.dataset.theme).toBe('daylight');
+    expect(document.documentElement.dataset.theme).toBe('white');
 
-    fireEvent.click(screen.getAllByRole('button', { name: 'Switch to Sepia theme' })[0]);
-    expect(document.documentElement.dataset.theme).toBe('sepia');
-    expect(JSON.parse(window.localStorage.getItem(SETTINGS_STORAGE_KEY)).theme).toBe('sepia');
+    // The top-bar selector shows the current visual theme and opens a listbox.
+    const trigger = screen.getByRole('button', { name: 'Theme: White. Choose theme' });
+    fireEvent.click(trigger);
+    const listbox = screen.getByRole('listbox', { name: 'Theme' });
+    expect(within(listbox).getAllByRole('option').map((option) => option.textContent)).toEqual([
+      'White',
+      'Black',
+      'Blue',
+    ]);
+    expect(within(listbox).getByRole('option', { name: 'White' }).getAttribute('aria-selected')).toBe('true');
 
-    fireEvent.click(screen.getAllByRole('button', { name: 'Switch to Dark theme' })[0]);
-    expect(document.documentElement.dataset.theme).toBe('midnight');
-    expect(JSON.parse(window.localStorage.getItem(SETTINGS_STORAGE_KEY)).theme).toBe('dark');
+    fireEvent.click(within(listbox).getByRole('option', { name: 'Black' }));
+    expect(document.documentElement.dataset.theme).toBe('black');
+    expect(JSON.parse(window.localStorage.getItem(SETTINGS_STORAGE_KEY)).theme).toBe('black');
+    expect(screen.queryByRole('listbox', { name: 'Theme' })).toBeNull();
 
-    fireEvent.click(screen.getAllByRole('button', { name: 'Switch to Light theme' })[0]);
-    expect(document.documentElement.dataset.theme).toBe('daylight');
-    expect(JSON.parse(window.localStorage.getItem(SETTINGS_STORAGE_KEY)).theme).toBe('light');
+    fireEvent.click(screen.getByRole('button', { name: 'Theme: Black. Choose theme' }));
+    fireEvent.click(screen.getByRole('option', { name: 'Blue' }));
+    expect(document.documentElement.dataset.theme).toBe('blue');
+    expect(JSON.parse(window.localStorage.getItem(SETTINGS_STORAGE_KEY)).theme).toBe('blue');
+
+    fireEvent.click(screen.getByRole('button', { name: 'Theme: Blue. Choose theme' }));
+    fireEvent.click(screen.getByRole('option', { name: 'White' }));
+    expect(document.documentElement.dataset.theme).toBe('white');
+    expect(JSON.parse(window.localStorage.getItem(SETTINGS_STORAGE_KEY)).theme).toBe('white');
+  });
+
+  test('legacy stored themes migrate safely to White, Black, or Blue on settings load', () => {
+    const cases = [
+      ['sepia', 'white'],
+      ['daylight', 'white'],
+      ['dark', 'black'],
+      ['midnight', 'black'],
+      ['blue', 'blue'],
+    ];
+    for (const [stored, expected] of cases) {
+      window.localStorage.setItem(SETTINGS_STORAGE_KEY, JSON.stringify({ ...DEFAULT_SETTINGS, theme: stored }));
+      const view = renderApp(['/settings']);
+      expect(document.documentElement.dataset.theme, `${stored} should resolve to ${expected}`).toBe(expected);
+      expect(JSON.parse(window.localStorage.getItem(SETTINGS_STORAGE_KEY)).theme).toBe(expected);
+      view.unmount();
+    }
   });
 
   test('clear history from Settings requires confirmation and keeps settings and drafts', async () => {
@@ -625,7 +671,7 @@ describe('Settings, theme, motion, timer, and local data', () => {
     saveHistoryEntry(buildResult({ id: 'two', seed: 'two' }));
     saveHistoryEntry(buildResult({ id: 'three', seed: 'three' }));
     saveDraft(makeDraft());
-    const keepSettings = { theme: 'dark', animations: false, timerMode: 'extended' };
+    const keepSettings = { theme: 'black', animations: false, timerMode: 'extended' };
     window.localStorage.setItem(SETTINGS_STORAGE_KEY, JSON.stringify(keepSettings));
 
     renderApp(['/settings']);
